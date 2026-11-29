@@ -1,8 +1,18 @@
 {
   "app_version": 1,
   "phase": "night",
-  "generated_at_utc": "2026-11-28T22:14:39.960864+00:00",
+  "generated_at_utc": "2026-11-29T22:16:16.339741+00:00",
   "news": [
+    {
+      "headline": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
+      "summary": "New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent — irrespective of the strong GDP growth in Q2 — a report by SBI Research said on Sunday.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
+      "published": "Sun, 29 Nov 2026 15:04:44 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "India bonds slump as oil spike adds to RBI hike bets",
       "summary": "Indian government bonds experienced a decline this week, largely influenced by rising oil prices and US Treasury yields. The benchmark bond yield reached its highest point in a week at 7.2650% on Friday. Analysts are anticipating a potential increase in interest rates from the Reserve Bank of India in their upcoming policy decision. A surge in oil prices raises inflation concerns, especially since retail inflation exceeded the RBI's tolerance threshold.",
@@ -44,12 +54,32 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
+      "summary": "India's defence sector is witnessing strong execution, rising indigenisation and a growing order pipeline, keeping Bharat Electronics and Solar Industries in focus. Motilal Oswal highlights opportunities across missile electronics, counter-drone systems, ammunition and major defence platforms. The brokerage has set target prices of Rs 540 for BEL and Rs 24,000 for Solar Industries.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
+      "published": "Sun, 29 Nov 2026 11:52:18 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Binance secures in-principle nod to set up Asia hub in Bhutan",
+      "summary": "Binance has received in-principle approval from Bhutan’s Gelephu Central Bank to establish regulated digital-asset operations in the Himalayan kingdom. The move is part of the cryptocurrency exchange’s plans to expand into five Asian markets next year. The approval comes after a security breach linked to North Korea.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/binance-secures-in-principle-nod-to-set-up-asia-hub-in-bhutan/articleshow/136259627.cms",
+      "published": "Sun, 29 Nov 2026 09:59:58 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?",
       "summary": "LIC held its highest stakes in 10 listed companies as of September 2026, with IDBI Bank, LIC Housing Finance and ITC among its biggest holdings. Here's the full list.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/lic-portfolio-stocks-10-stocks-where-lic-had-the-highest-stake-in-q2-how-many-do-you-own/slideshow/136241053.cms",
       "published": "Sat, 28 Nov 2026 12:23:47 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -59,6 +89,26 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/bond-market-to-stay-cautious-ahead-of-rbi-policy-equirus/articleshow/136240295.cms",
       "published": "Sat, 28 Nov 2026 11:43:58 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+      "summary": "Jefferies sees opportunities across India's banking, oil refining, hospitality, textile and real estate sectors. Its stock recommendations include BPCL, Indian Oil, IDFC First Bank, Chalet Hotels and Welspun Living. The brokerage highlights attractive valuations, improving earnings prospects and business expansion as potential growth drivers across these companies.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
+      "published": "Sun, 29 Nov 2026 12:36:37 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Wall St nears $400M bond suit payout",
+      "summary": "Major Wall Street banks are nearing a settlement of more than $400 million in a long-running lawsuit alleging price-fixing in the municipal bond market. The case, led by municipalities including Philadelphia, involved several major lenders accused of manipulating interest rates. The banks have disputed the allegations.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-nears-400m-bond-suit-payout/articleshow/136259664.cms",
+      "published": "Sun, 29 Nov 2026 10:01:44 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -69,7 +119,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms",
       "published": "Sat, 28 Nov 2026 16:22:36 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -79,7 +129,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
       "published": "Sat, 28 Nov 2026 14:01:12 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -89,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
       "published": "Sat, 28 Nov 2026 09:21:52 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -99,58 +149,8 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
       "published": "Sat, 28 Nov 2026 09:18:20 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Copper sweeps higher as China offers stock market support",
-      "summary": "Copper prices experienced a notable increase after China's cabinet announced its support for the stock market, which positively impacted global equities. This rise follows a significant drop in copper prices earlier this month. Moreover, China's industrial profits recorded their highest growth in five months during October. The Yangshan premium for copper reflects a robust demand for imports, even in the face of recent downturns.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/copper-sweeps-higher-as-china-offers-stock-market-support/articleshow/136232015.cms",
-      "published": "Sat, 28 Nov 2026 00:13:45 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
-      "summary": "Nine BSE 500 stocks delivered gains in each of the five trading sessions between November 19 and 27, with PB Fintech leading the pack with a 16.66% return.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/136241215.cms",
-      "published": "Sat, 28 Nov 2026 12:36:28 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "POLICYBZR, BSE"
-    },
-    {
-      "headline": "Ion Exchange India among 6 stocks hitting 52-week low; shares slipped up to 20% in a month",
-      "summary": "Six BSE 1000 stocks, including Dishman Carbogen Amcis, Happiest Minds and TCI Express, touched fresh 52-week lows on Friday amid weakness in the broader market.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-india-among-6-stocks-hitting-52-week-low-shares-slipped-up-to-20-in-a-month/slideshow/136219516.cms",
-      "published": "Fri, 27 Nov 2026 16:31:59 +0530",
-      "freshness": "recent",
-      "news_type": "context",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "From war premium to demand concerns: What is driving the sharp fall in crude oil prices?",
-      "summary": "Crude oil prices have fallen sharply from their September highs as geopolitical risk premiums fade and concerns over oversupply and slowing demand take centre stage. Rising production from non-OPEC countries, resilient Middle Eastern exports and weaker consumption expectations are weighing on global benchmarks. Here's what is driving the correction.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/from-war-premium-to-demand-concerns-what-is-driving-the-sharp-fall-in-crude-oil-prices/articleshow/136238953.cms",
-      "published": "Sat, 28 Nov 2026 10:35:56 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
-      "summary": "Ten microcap stocks, led by Greaves Cotton, Thomas Cook India and Tanla Platforms, gained up to 50.21% over two months, outperforming the Nifty Microcap 250's broader decline.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/microcap-winners-greaves-cotton-thomas-cook-among-10-stocks-with-gains-of-up-to-50/slideshow/136238905.cms",
-      "published": "Sat, 28 Nov 2026 10:21:49 +0530",
-      "freshness": "new",
-      "news_type": "context",
       "symbols": "MARKET/SECTOR"
     }
   ],
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-28T22:14:49.440911+00:00",
+      "chain_fetched_at_utc": "2026-11-29T22:16:28.266565+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -176,14 +176,14 @@
       "symbol": "BEL",
       "price": 411.45001220703125,
       "change_pct": 1.72,
-      "setup_quality_score": 51.66,
+      "setup_quality_score": 57.66,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-28T22:14:49.832269+00:00",
+      "chain_fetched_at_utc": "2026-11-29T22:16:28.883450+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-28T22:14:50.211948+00:00",
+      "chain_fetched_at_utc": "2026-11-29T22:16:29.452181+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
