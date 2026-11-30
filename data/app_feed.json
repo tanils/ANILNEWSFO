@@ -1,8 +1,18 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-11-30T13:22:05.047250+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-11-30T16:03:32.669449+00:00",
   "news": [
+    {
+      "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
+      "summary": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore. Noteworthy investors like Bandhan Mutual Fund, Invesco Mutual Fund, and Discovery Capital Management participated in this acquisition. Following the transactions, Urban Company's stock surged by 7.29%, closing at Rs 187.75, underscoring the dynamic nature of the home and personal care services sector.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
+      "published": "Mon, 30 Nov 2026 20:46:51 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
       "summary": "Six BSE 100 stocks, including Bajaj Holdings, Divi's Laboratories and ICICI Bank, hit fresh 52-week highs as the Sensex rallied 1,682 points, with monthly gains reaching 24%.",
@@ -44,6 +54,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
+      "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity remained strong despite a moderation in overall fundraising, according to the Securities and Exchange Board of India's (SEBI) November bulletin.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
+      "published": "Mon, 30 Nov 2026 21:11:05 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
       "summary": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.",
       "source": "Economic Times Markets",
@@ -59,6 +79,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
       "published": "Mon, 30 Nov 2026 11:55:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
+      "summary": "Indian equities rebounded on strong global cues, foreign inflows and a stronger rupee. Technical analysts recommend five stocks for Tuesday: ICICI Prudential Life, Eternal, Oberoi Realty, Grasim and Bharti Airtel, with specified entry levels, stop losses and upside targets.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
+      "published": "Mon, 30 Nov 2026 20:39:17 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -94,6 +124,16 @@
       "symbols": "INFY"
     },
     {
+      "headline": "US stocks edge higher as AI recovery continues after choppy run: Stock Market Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
+      "published": "Mon, 30 Nov 2026 18:45:57 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
       "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceutical industry tempered overall market performance, highlighting the complexities shaped by domestic and global influences.",
       "source": "Economic Times Markets",
@@ -112,16 +152,6 @@
       "freshness": "new",
       "news_type": "context",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Smallcap mutual funds score big with old-economy stock bets",
-      "summary": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms",
-      "published": "Mon, 30 Nov 2026 11:30:01 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -137,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T13:22:21.730445+00:00",
+      "chain_fetched_at_utc": "2026-11-30T16:03:45.075960+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -153,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T13:22:22.311609+00:00",
+      "chain_fetched_at_utc": "2026-11-30T16:03:45.546852+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -169,20 +199,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T13:22:22.998069+00:00",
+      "chain_fetched_at_utc": "2026-11-30T16:03:46.048643+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
   ],
   "breakouts": [],
-  "ai_analyses": [
-    {
-      "provider": "GROQ",
-      "analysis": "**DAILY MARKET REPORT — 30 Nov 2026**\n\n---\n\n### 1. MARKET REGIME  \n**NIFTY** – 2.12 % up from previous close, trading **above EMA‑20 (25 049), EMA‑50 (24 281) and EMA‑200 (24 243)**. RSI = 67.5 (over‑bought but still rising).  \n**BANK NIFTY** – 2.77 % up, also **above EMA‑20 (61 148), EMA‑50 (58 763) and EMA‑200 (57 531)**. RSI = 72.7 (strong bullish momentum).  \n\n*Interpretation*: Both indices are in a **bullish, momentum‑driven regime** with strong price‑above‑trend‑line bias and high relative strength. No major volatility spikes are evident in the supplied data.\n\n---\n\n### 2. TOP CURRENT CATALYSTS  \n\n| Symbol | FACT (source) | NEWS IMPACT | ANALYST / BROKERAGE VIEW* | MARKET INTERPRETATION |\n|--------|---------------|------------|---------------------------|-----------------------|\n| **ICICIBANK** | “Bajaj Holdings and Investments among 6 stocks hitting 52‑week highs; stock rallies up to 24 % in a month” – Economic Times, 30 Nov 2026 17:55 IST. | Positive price momentum; bank joins a short‑list of 52‑week high achievers. | No explicit broker target supplied. | The rally + 5.75 % intraday gain suggests fresh buying interest; technicals (price > EMA‑20/50/200) confirm bullish bias. |\n| **TATA STEEL** | “Retail traders chase APL Apollo‑Tata Steel swings with leverage” – Economic Times, 30 Nov 2026 14:16 IST. | Retail leverage has surged (margin‑trading funding up 5‑fold for APL Apollo, 55 % for Tata Steel). | No broker view supplied. | Elevated speculative activity may increase short‑term volatility; price is currently 2.73 % up, above EMA‑20/50/200. |\n| **BSE (BSE Ltd.)** | Same “52‑week highs” story above; BSE index up 2.73 % intraday. | Broad‑market optimism; BSE index now 4 052.6, above all three EMAs. | No broker view supplied. | Strong technical set‑up; volume is below 20‑day average (0.73×), indicating a possible lag in participation. |\n| **Rupee** | “Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint” – Economic Times, 30 Nov 2026 16:07 IST. | Macro‑friendly; $16 bn foreign inflows into Indian equities. | No broker view supplied. | A stronger rupee can support foreign investor sentiment, indirectly buoying equities. |\n\n\\*No explicit analyst or brokerage price targets were provided in the source material.\n\n---\n\n### 3. GLOBAL / MACRO  \n* No direct global data supplied beyond the rupee story and European market note (which is not directly tied to Indian equities).  \n* The rupee’s appreciation and large foreign inflows are **bullish macro factors** for Indian equities.\n\n---\n\n### 4. INDIA GOVERNMENT / POLICY  \n* No policy‑specific news in the supplied evidence for today.\n\n---\n\n### 5. SECTOR / COMPANY NEWS  \n* **Banking sector** – ICICI Bank joins a list of 52‑week high performers; sector EMA‑20/50/200 levels are comfortably below current price.  \n* **Metals / Steel** – Retail leverage on Tata Steel is rising sharply, indicating heightened speculative interest.  \n* **Exchange (BSE)** – Index is making fresh 52‑week highs, confirming broad market strength.\n\n---\n\n### 6. RESULTS / EARNINGS  \n* No earnings releases or results data were supplied for the current session.\n\n---\n\n### 7. F&O / OI CONFIRMATION  \n* **Option‑chain data** for all listed candidates (ICICIBANK, BSE, INFY, NIFTY, BANKNIFTY) is **unavailable** – no expiry, OI, volume, or premium information is present.  \n* Consequently, **no OI‑price‑volume confirmation** can be performed.\n\n---\n\n### 8. TECHNICAL SETUPS  \n\n| Symbol | Price | EMA‑20 | EMA‑50 | EMA‑200 | RSI | ATR (14) | Volume vs 20‑day avg |\n|--------|-------|--------|--------|---------|-----|----------|----------------------|\n| **ICICIBANK** | 1 685.10 | 1 564.57 | 1 485.17 | 1 403.16 | 65.66 | 39.56 | 1.19× |\n| **BSE** | 4 052.60 | 3 782.6 | 3 612.35 | 3 430.67 | 66.72 | 119.68 | 0.73× |\n| **INFY** | 1 184.40 | 1 138.17 | 1 121.30 | 1 195.06 | 50.59 | 32.86 | 1.92× |\n| **NIFTY** | 26 150.55 | 25 049.71 | 24 281.38 | 24 243.23 | 67.47 | 360.0 | – |\n| **BANKNIFTY** | 64 787.15 | 61 147.6 | 58 763.02 | 57 530.66 | 72.69 | 1 227.91 | – |\n\n*All three stocks are trading **above** their short‑, medium‑ and long‑term EMAs, with RSI in the 50‑70+ range, indicating bullish momentum.*\n\n---\n\n### 9. BULLISH WATCHLIST  \n*(Based on technical strength and positive news; **no qualified option trade** due to missing chain data.)*  \n\n| Symbol | Reason |\n|--------|--------|\n| **ICICIBANK** | Price > EMA‑200, 5.75 % intraday gain, 52‑week high news. |\n| **BSE** | Index > all EMAs, fresh 52‑week high, strong momentum. |\n| **NIFTY** | Broad‑market up 2.12 %, above all EMAs, high RSI. |\n| **BANKNIFTY** | Up 2.77 %, above all EMAs, very high RSI (72). |\n| **INFY** | Near‑EMA‑20, volume 1.9× 20‑day avg, modest upside. |\n\n---\n\n### 10. BEARISH WATCHLIST  \n*No clear bearish setups are evident from the supplied data.*  \n\n---\n\n### 11. TRAP / PRICED‑IN CHECK  \n\n| Symbol | Trap Check | Priced‑In Assessment |\n|--------|------------|----------------------|\n| **ICICIBANK** | No obvious trap; price is firmly above trend lines with healthy volume. | **PARTIALLY PRICED‑IN** – 52‑week high news already reflected in the 5.75 % rise, but further upside possible if buying continues. |\n| **TATA STEEL** | Potential **trap**: high retail leverage could reverse sharply on a pull‑back. | **CANNOT DETERMINE** – insufficient OI/option data to gauge market positioning. |\n| **BSE** | No trap; price comfortably above EMAs. | **PARTIALLY PRICED‑IN** – 52‑week high news appears incorporated. |\n\n---\n\n### 12. QUALIFIED TRADE SETUPS  \n\n**Result:** *No qualified CE/PE trade can be presented.*  \n\n- The three highest‑ranked F&O candidates (ICICIBANK, BSE, INFY) have **setup‑quality scores of 62.64, 56.59 and 56.18**, all **below the 90/100 “SUPER SETUP” threshold**.  \n- **Option‑chain data is missing** (no expiry, OI, volume, premium, or liquidity information).  \n- Without OI/volume confirmation and a valid entry trigger, the **data‑quality gate fails**.\n\n**Conclusion:** **NO CLEAR F&O TRADE SETUP — WAIT FOR CONFIRMATION.**  \n\n---\n\n### 13. POSITION / RISK  \n\n| Item | Detail |\n|------|--------|\n| Capital available | ₹25,000 |\n| Proposed risk per trade | N/A (no trade) |\n| Max allowable loss (per guidelines) | ≤ ₹25,000 (but no position taken) |\n\n---\n\n### 14. NO‑TRADE CONDITIONS  \n\n- **Setup‑quality score** < 90 for all candidates.  \n- **Option‑chain unavailable** → cannot verify OI, volume, liquidity, or price‑action alignment.  \n- **Missing critical fields** (expiry, LTP, OI change) → **DATA INSUFFICIENT** for a qualified F&O entry.  \n\nHence, the system must **avoid opening any position** until a fully‑qualified setup with complete chain data appears.\n\n---\n\n### 15. FINAL SUMMARY  \n\n- The Indian market is in a **bullish momentum phase**; NIFTY and BANKNIFTY are comfortably above their EMAs with high RSI values.  \n- **ICICIBANK** leads the news‑driven rally, joining a group of stocks hitting 52‑week highs.  \n- **Tata Steel** shows heightened retail leverage, implying possible short‑term volatility.  \n- **Option‑chain data is unavailable** for all liquid candidates, and the highest‑ranked setups do not meet the 90/100 quality threshold.  \n\n**Action:** No trade is recommended at this time. Monitor the market for a future setup that provides a complete option‑chain snapshot, a setup‑quality score ≥ 90, and a clear entry trigger (e.g., a breakout above a resistance level with confirming OI increase). Until then, keep the ₹25,000 capital unallocated or consider low‑risk cash‑equivalent instruments."
-    }
-  ],
-  "ai_status": "SINGLE_AI_AVAILABLE",
-  "available_models": [
-    "GROQ"
-  ]
+  "ai_analyses": [],
+  "ai_status": "NO_AI_AVAILABLE",
+  "available_models": []
 }
