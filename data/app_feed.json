@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-11-30T17:25:01.014826+00:00",
+  "generated_at_utc": "2026-11-30T19:42:03.549564+00:00",
   "news": [
     {
       "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
@@ -104,7 +104,7 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Nasdaq jumps 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
+      "headline": "Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
       "summary": "",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "ICICIBANK",
-      "price": 1685.0999755859375,
-      "change_pct": 5.75,
-      "setup_quality_score": 62.64,
+      "symbol": "TATASTEEL",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T17:25:09.313232+00:00",
+      "chain_fetched_at_utc": "2026-11-30T19:42:14.987626+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "BSE",
-      "price": 4052.60009765625,
-      "change_pct": 2.73,
-      "setup_quality_score": 56.59,
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T17:25:09.722110+00:00",
+      "chain_fetched_at_utc": "2026-11-30T19:42:15.421894+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
       "symbol": "INFY",
-      "price": 1184.4000244140625,
-      "change_pct": 2.88,
-      "setup_quality_score": 56.18,
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T17:25:10.236546+00:00",
+      "chain_fetched_at_utc": "2026-11-30T19:42:16.056216+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
