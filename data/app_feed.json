@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-11-30T16:03:32.669449+00:00",
+  "generated_at_utc": "2026-11-30T17:25:01.014826+00:00",
   "news": [
     {
       "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
@@ -84,11 +84,31 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+      "summary": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired shares worth approximately Rs 400 crore. ITC Hotels operates over 150 hotels across the Indian subcontinent, holding significant shares by various institutional investors.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
+      "published": "Mon, 30 Nov 2026 22:18:14 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
       "summary": "Indian equities rebounded on strong global cues, foreign inflows and a stronger rupee. Technical analysts recommend five stocks for Tuesday: ICICI Prudential Life, Eternal, Oberoi Realty, Grasim and Bharti Airtel, with specified entry levels, stop losses and upside targets.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
       "published": "Mon, 30 Nov 2026 20:39:17 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Nasdaq jumps 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
+      "published": "Mon, 30 Nov 2026 18:45:57 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -124,31 +144,11 @@
       "symbols": "INFY"
     },
     {
-      "headline": "US stocks edge higher as AI recovery continues after choppy run: Stock Market Live Updates",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
-      "published": "Mon, 30 Nov 2026 18:45:57 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
       "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceutical industry tempered overall market performance, highlighting the complexities shaped by domestic and global influences.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
       "published": "Mon, 30 Nov 2026 14:04:50 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Wall Street moves to 23-hour trading from December 6. All you need to know",
-      "summary": "US stock exchanges Nasdaq and NYSE Arca are preparing to introduce 23-hour trading, five days a week, from December 6, 2026. The extended hours could allow Indian investors to trade US stocks during daytime hours. Here is how the new schedule will work and what it means for investors.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
-      "published": "Mon, 30 Nov 2026 13:51:18 +0530",
       "freshness": "new",
       "news_type": "context",
       "symbols": "MARKET/SECTOR"
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T16:03:45.075960+00:00",
+      "chain_fetched_at_utc": "2026-11-30T17:25:09.313232+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T16:03:45.546852+00:00",
+      "chain_fetched_at_utc": "2026-11-30T17:25:09.722110+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T16:03:46.048643+00:00",
+      "chain_fetched_at_utc": "2026-11-30T17:25:10.236546+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
