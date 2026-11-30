@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-11-30T20:30:23.232510+00:00",
+  "generated_at_utc": "2026-11-30T21:39:01.481408+00:00",
   "news": [
     {
       "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
@@ -104,16 +104,6 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
-      "published": "Mon, 30 Nov 2026 18:45:57 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
       "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature among the major unlocks.",
       "source": "Economic Times Markets",
@@ -144,6 +134,16 @@
       "symbols": "INFY"
     },
     {
+      "headline": "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
+      "published": "Mon, 30 Nov 2026 18:45:57 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
       "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceutical industry tempered overall market performance, highlighting the complexities shaped by domestic and global influences.",
       "source": "Economic Times Markets",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T20:30:41.418055+00:00",
+      "chain_fetched_at_utc": "2026-11-30T21:39:12.390628+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,13 +183,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T20:30:42.335014+00:00",
+      "chain_fetched_at_utc": "2026-11-30T21:39:12.790692+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ICICIBANK",
+      "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T20:30:42.889000+00:00",
+      "chain_fetched_at_utc": "2026-11-30T21:39:13.283519+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
