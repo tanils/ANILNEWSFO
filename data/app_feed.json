@@ -1,8 +1,28 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-11-30T22:51:45.827713+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-01T06:08:24.255174+00:00",
   "news": [
+    {
+      "headline": "ICICI Bank among 4 stocks showing White Marubozu Pattern",
+      "summary": "The pattern is represented by a long white (or green) candlestick with no upper shadow and little or no lower shadow. It reflects strong upward price movement during the session, with the price moving from the opening level toward the session high by the close. The pattern is commonly studied in technical analysis as an indicator of price momentum.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/icici-bank-among-4-stocks-showing-white-marubozu-pattern/slideshow/136312843.cms",
+      "published": "Tue, 01 Dec 2026 09:10:45 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "ICICIBANK"
+    },
+    {
+      "headline": "Stock Market Live Updates: Sensex drops over 650 pts, Nifty below 25,950; ICICI Bank, Infosys top drags",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
+      "published": "Tue, 01 Dec 2026 07:14:30 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "ICICIBANK, INFY, BEL"
+    },
     {
       "headline": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
       "summary": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore. Noteworthy investors like Bandhan Mutual Fund, Invesco Mutual Fund, and Discovery Capital Management participated in this acquisition. Following the transactions, Urban Company's stock surged by 7.29%, closing at Rs 187.75, underscoring the dynamic nature of the home and personal care services sector.",
@@ -42,6 +62,36 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "BSE"
+    },
+    {
+      "headline": "Reliance, Adani Power among 10 stocks with sharpest fall in promoter holdings in Q2. Own any?",
+      "summary": "The value of private promoter holdings declined 0.26% quarter-on-quarter to Rs 192.07 lakh crore as of September 30, 2026.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-adani-power-among-10-stocks-with-sharpest-fall-in-promoter-holdings-in-q2-own-any/slideshow/136313419.cms",
+      "published": "Tue, 01 Dec 2026 09:34:16 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "ADANIPOWER"
+    },
+    {
+      "headline": "Dollar hovers near 20-month high ahead of US labour data",
+      "summary": "With traders on edge for significant labor data and an upcoming Federal Reserve meeting, the US dollar is close to touching a 20-month high. The euro has fallen to its lowest level since early April 2025, now at $1.0885, while the Japanese yen is under significant strain, approaching the critical 160 mark prior to the anticipated Bank of Japan rate hike. The dollar index has surged by 2.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms",
+      "published": "Tue, 01 Dec 2026 07:36:57 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold eases as firm dollar, Fed-hike bets weigh",
+      "summary": "Gold prices edged lower as the dollar strengthened, seeing a decline of 0.4% in spot gold and 0.8% in futures, amidst fluctuating market conditions. Meanwhile, global stock markets ended November on a mildly optimistic note despite facing recent setbacks. The Bank of Japan's comments on inflation vigilance suggest forthcoming policy adjustments. Attention now turns to the upcoming US employment report, which could provide crucial insights into monetary policy directions.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms",
+      "published": "Tue, 01 Dec 2026 07:34:18 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
@@ -84,6 +134,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
+      "summary": "MSCI Inc.’s index for Asia Pacific shares rose 0.4%, led by gains in South Korean equities. Sentiment toward stocks remained firm as US equity-index futures climbed 0.2% early Tuesday. That came after the S&amp;P 500 Index and the Nasdaq 100 Index advanced, with a key gauge of semiconductor-related stocks rallying 2.7%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-update-asian-stocks-rise-on-ai-trade-bonds-hold-losses/articleshow/136310759.cms",
+      "published": "Tue, 01 Dec 2026 06:30:13 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
       "summary": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired shares worth approximately Rs 400 crore. ITC Hotels operates over 150 hotels across the Indian subcontinent, holding significant shares by various institutional investors.",
       "source": "Economic Times Markets",
@@ -92,114 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
-      "summary": "Indian equities rebounded on strong global cues, foreign inflows and a stronger rupee. Technical analysts recommend five stocks for Tuesday: ICICI Prudential Life, Eternal, Oberoi Realty, Grasim and Bharti Airtel, with specified entry levels, stop losses and upside targets.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
-      "published": "Mon, 30 Nov 2026 20:39:17 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
-      "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature among the major unlocks.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-      "published": "Mon, 30 Nov 2026 15:11:26 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
-      "summary": "Seven IPOs, including Encube Ethicals, Swara Baby Products and Integris Medtech, will open for subscription this week, seeking to raise a combined Rs 5,122 crore across mainboard and SME segments.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
-      "published": "Mon, 30 Nov 2026 13:38:49 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
-      "summary": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
-      "published": "Mon, 30 Nov 2026 11:32:25 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "INFY"
-    },
-    {
-      "headline": "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
-      "published": "Mon, 30 Nov 2026 18:45:57 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
-      "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceutical industry tempered overall market performance, highlighting the complexities shaped by domestic and global influences.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
-      "published": "Mon, 30 Nov 2026 14:04:50 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "INFY",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "SHRIRAMFIN",
+      "price": 920.0499877929688,
+      "change_pct": -2.06,
+      "setup_quality_score": 48.09,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T22:52:02.083201+00:00",
+      "chain_fetched_at_utc": "2026-12-01T06:08:32.365717+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "ICICIBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BSE",
+      "price": 4146.89990234375,
+      "change_pct": 2.33,
+      "setup_quality_score": 48.0,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T22:52:02.586418+00:00",
+      "chain_fetched_at_utc": "2026-12-01T06:08:32.704009+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "AXISBANK",
+      "price": 1410.5999755859375,
+      "change_pct": 1.41,
+      "setup_quality_score": 47.11,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-11-30T22:52:03.124730+00:00",
+      "chain_fetched_at_utc": "2026-12-01T06:08:33.088869+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
