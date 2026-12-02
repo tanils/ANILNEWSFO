@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-02T00:19:22.635735+00:00",
+  "generated_at_utc": "2026-12-02T03:30:14.408365+00:00",
   "news": [
     {
       "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
@@ -12,6 +12,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "December opens with a market correction, some lock in November gains",
+      "summary": "On Tuesday, Indian stock markets took a dip, with both the NSE Nifty 50 and BSE Sensex ending lower. Investors reacted by reducing their stakes in interest-sensitive sectors such as auto, banking, and real estate. The Nifty Auto index saw a decline of 2%, influenced by November sales figures indicating sluggish growth.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms",
+      "published": "Wed, 02 Dec 2026 07:32:11 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BSE"
     },
     {
       "headline": "Indian bonds inch up in thin trade ahead of RBI meet",
@@ -54,6 +64,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Global Market Today: Asian equities advance on AI rally, yen weakens",
+      "summary": "The advance in Asia followed a series of corporate announcements from Nvidia Corp. to OpenAI that bolstered confidence in the technology sector, sending a US gauge of semiconductor shares up 4.7%. Nvidia rose 2.7% as reinstated Chief Executive Officer Jensen Huang appeared before Congress and President Donald Trump reportedly floated the possibility of a US government stake in the company.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-advance-on-ai-rally-yen-weakens/articleshow/136353633.cms",
+      "published": "Wed, 02 Dec 2026 06:50:59 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
       "summary": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bullish momentum and potential upside from current levels.",
       "source": "Economic Times Markets",
@@ -79,6 +99,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/iifcl-provides-initial-price-guidance-for-debut-dollar-debt-sale-report/articleshow/136331654.cms",
       "published": "Tue, 01 Dec 2026 18:12:33 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold edges lower as dollar firms, focus shifts to US jobs data",
+      "summary": "Gold prices saw a decline as the dollar gained strength, dampening demand for metals that do not yield returns. The anticipation of a potential interest rate hike in the US next week further added pressure on gold prices. In contrast, US job openings rose, showcasing the labor market's resilience despite lower hiring rates.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms",
+      "published": "Wed, 02 Dec 2026 07:15:20 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -122,58 +152,28 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
-      "summary": "Bitcoin, Ethereum and major altcoins faced a turbulent 2026, with losses ranging from 30% to nearly 49%. While Bitcoin showed greater resilience amid institutional buying and ETF adoption, Ether and other tokens struggled with outflows and weaker demand. The divergence highlights changing investor preferences and challenges for crypto markets.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-and-altcoins-how-did-their-performance-compare-in-2026/articleshow/136317320.cms",
-      "published": "Tue, 01 Dec 2026 12:28:08 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "EG among 3 stocks hitting 52-week low; slipped up to 13% in a month",
-      "summary": "Three stocks from the BSE Total Market Index hit fresh 52-week lows as Sensex fell 538 points. HEG, Piccadily Agro Industries and VST Tillers Tractors declined up to 13% in a month.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eg-among-3-stocks-hitting-52-week-low-slipped-up-to-13-in-a-month/slideshow/136330665.cms",
-      "published": "Tue, 01 Dec 2026 17:45:35 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "Nasdaq, S&amp;P 500 hit two-week highs as AI stocks stabilise: Stock Market Highlights",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
-      "published": "Tue, 01 Dec 2026 18:51:22 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
       "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "price": 4080.0,
+      "change_pct": 0.68,
+      "setup_quality_score": 56.22,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T00:19:53.745675+00:00",
+      "chain_fetched_at_utc": "2026-12-02T03:30:24.070010+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HDFCBANK",
+      "symbol": "AXISBANK",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -183,23 +183,23 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T00:19:54.944512+00:00",
+      "chain_fetched_at_utc": "2026-12-02T03:30:24.471954+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "RELIANCE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "SHRIRAMFIN",
+      "price": 920.5999755859375,
+      "change_pct": -2.0,
+      "setup_quality_score": 48.8,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T00:19:56.162167+00:00",
+      "chain_fetched_at_utc": "2026-12-02T03:30:24.969366+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
