@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-01T23:02:09.289349+00:00",
+  "generated_at_utc": "2026-12-02T00:19:22.635735+00:00",
   "news": [
     {
       "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-01T23:02:20.999427+00:00",
+      "chain_fetched_at_utc": "2026-12-02T00:19:53.745675+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-01T23:02:21.468844+00:00",
+      "chain_fetched_at_utc": "2026-12-02T00:19:54.944512+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-01T23:02:21.882159+00:00",
+      "chain_fetched_at_utc": "2026-12-02T00:19:56.162167+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
