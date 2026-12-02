@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-02T04:59:27.094223+00:00",
+  "generated_at_utc": "2026-12-02T06:05:28.333384+00:00",
   "news": [
     {
       "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
@@ -9,7 +9,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
       "published": "Tue, 01 Dec 2026 11:28:03 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -44,22 +44,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,650; Kotak Bank, TCS slip up to 2%",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
-      "published": "Wed, 02 Dec 2026 07:30:49 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BEL"
-    },
-    {
       "headline": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
       "summary": "HDFC Bank, Max Healthcare and Mahindra &amp; Mahindra led the Nifty 50 gainers in November, with 10 index constituents delivering returns ranging from 16% to 26%.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
       "published": "Tue, 01 Dec 2026 11:24:35 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK"
     },
@@ -134,6 +124,26 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Nasdaq Listing: Can Zip unlock value through US business demerger?",
+      "summary": "Australian BNPL firm Zip plans to separate its US and Australian businesses, with the US unit pursuing a Nasdaq listing. The proposed demerger aims to unlock shareholder value, enable independent growth strategies and attract investors. Zip shares rallied following the announcement as the company reaffirmed its FY27 earnings outlook.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
+      "published": "Wed, 02 Dec 2026 10:59:04 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
+      "summary": "Warren Buffett, the chairman and CEO of Berkshire Hathaway, died at the age of 96. His approach to investing emphasized buying good companies at low prices and holding them. Buffett’s annual shareholder meetings drew large crowds who learned from his experiences and insights. He built a reputation for honesty and patience in investments, becoming a celebrated figure in finance.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
+      "published": "Wed, 02 Dec 2026 10:38:35 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
       "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
       "source": "Economic Times Markets",
@@ -142,64 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold, silver slip as dollar strengthens, Fed rate hike bets rise: Gold Silver Rates Live Updates",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
-      "published": "Wed, 02 Dec 2026 09:04:37 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "SHRIRAMFIN",
-      "price": 910.9500122070312,
-      "change_pct": -1.05,
-      "setup_quality_score": 46.58,
+      "symbol": "AXISBANK",
+      "price": 1399.0999755859375,
+      "change_pct": 0.58,
+      "setup_quality_score": 45.87,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T04:59:36.665690+00:00",
+      "chain_fetched_at_utc": "2026-12-02T06:05:37.544349+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "AXISBANK",
-      "price": 1401.5,
-      "change_pct": 0.75,
-      "setup_quality_score": 46.12,
+      "symbol": "TRENT",
+      "price": 3341.10009765625,
+      "change_pct": 0.48,
+      "setup_quality_score": 45.72,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T04:59:37.059871+00:00",
+      "chain_fetched_at_utc": "2026-12-02T06:05:38.099501+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "TRENT",
-      "price": 3339.300048828125,
-      "change_pct": 0.43,
-      "setup_quality_score": 45.64,
+      "symbol": "ADANIPORTS",
+      "price": 1902.5999755859375,
+      "change_pct": 1.87,
+      "setup_quality_score": 39.8,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T04:59:37.651982+00:00",
+      "chain_fetched_at_utc": "2026-12-02T06:05:38.507864+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
