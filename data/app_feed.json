@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-02T06:05:28.333384+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-02T07:12:50.960537+00:00",
   "news": [
     {
       "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
@@ -39,6 +39,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-up-in-thin-trade-ahead-of-rbi-meet/articleshow/136331785.cms",
       "published": "Tue, 01 Dec 2026 18:14:19 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+      "summary": "The Indian rupee has dipped near 93 to the dollar due to shifts in portfolio investments by foreign players. With state-run oil refiners back in the market, the demand for dollars surged. After hitting an eight-month peak, the rupee fell nearly 0.5%. Analysts are now anticipating a significant rate hike from the Reserve Bank of India in light of the upcoming monetary policy review.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
+      "published": "Wed, 02 Dec 2026 12:02:18 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -142,64 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-      "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-      "published": "Wed, 02 Dec 2026 09:54:28 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "AXISBANK",
-      "price": 1399.0999755859375,
-      "change_pct": 0.58,
-      "setup_quality_score": 45.87,
+      "symbol": "ADANIPORTS",
+      "price": 1914.0999755859375,
+      "change_pct": 2.49,
+      "setup_quality_score": 48.73,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T06:05:37.544349+00:00",
+      "chain_fetched_at_utc": "2026-12-02T07:13:00.291218+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "TRENT",
-      "price": 3341.10009765625,
-      "change_pct": 0.48,
-      "setup_quality_score": 45.72,
+      "price": 3372.39990234375,
+      "change_pct": 1.43,
+      "setup_quality_score": 47.14,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T06:05:38.099501+00:00",
+      "chain_fetched_at_utc": "2026-12-02T07:13:00.710155+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ADANIPORTS",
-      "price": 1902.5999755859375,
-      "change_pct": 1.87,
-      "setup_quality_score": 39.8,
+      "symbol": "AXISBANK",
+      "price": 1399.9000244140625,
+      "change_pct": 0.64,
+      "setup_quality_score": 45.96,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T06:05:38.507864+00:00",
+      "chain_fetched_at_utc": "2026-12-02T07:13:01.085843+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
