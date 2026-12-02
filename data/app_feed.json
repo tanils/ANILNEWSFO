@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-02T03:30:14.408365+00:00",
+  "generated_at_utc": "2026-12-02T04:59:27.094223+00:00",
   "news": [
     {
       "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
@@ -9,6 +9,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
       "published": "Tue, 01 Dec 2026 11:28:03 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "India bonds fall as Treasury selloff adds to caution before RBI decision",
+      "summary": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision. Analysts are increasingly suggesting a larger-than-usual interest rate hike in response to rising inflation pressures. Retail inflation in India surpassed 6% in October, potentially remaining elevated in the forthcoming quarters.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision/articleshow/136358616.cms",
+      "published": "Wed, 02 Dec 2026 10:04:34 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -32,6 +42,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,650; Kotak Bank, TCS slip up to 2%",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026/liveblog/136354615.cms",
+      "published": "Wed, 02 Dec 2026 07:30:49 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
     },
     {
       "headline": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
@@ -59,6 +79,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
       "published": "Tue, 01 Dec 2026 15:57:48 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Marvell stock falls after earnings: 6 key things investors need to know",
+      "summary": "Marvell Technology shares fell nearly 4% in extended trading despite reporting record third-quarter fiscal 2027 revenue growth of 52%. Strong data centre demand, declining gross margins, the proposed $115-billion Lumentum acquisition and fourth-quarter guidance are among six key developments investors are assessing following the chipmaker's latest earnings announcement.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms",
+      "published": "Wed, 02 Dec 2026 10:15:01 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -104,51 +134,21 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Gold edges lower as dollar firms, focus shifts to US jobs data",
-      "summary": "Gold prices saw a decline as the dollar gained strength, dampening demand for metals that do not yield returns. The anticipation of a potential interest rate hike in the US next week further added pressure on gold prices. In contrast, US job openings rose, showcasing the labor market's resilience despite lower hiring rates.",
+      "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
+      "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms",
-      "published": "Wed, 02 Dec 2026 07:15:20 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
+      "published": "Wed, 02 Dec 2026 09:54:28 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "S&amp;P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
-      "summary": "In a surprising turn, US stocks showcased their resilience as AI stocks regained confidence following last month's major selloff. The Dow Jones, S&amp;P 500, and Nasdaq Composite celebrated gains, marking a resurgence in investor enthusiasm. However, challenges including financing and regulatory worries persist for the AI sector as key meetings draw near. BlackRock's upgrade of U.S. equities to overweight indicates promising investment opportunities ahead.",
+      "headline": "Gold, silver slip as dollar strengthens, Fed rate hike bets rise: Gold Silver Rates Live Updates",
+      "summary": "",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
-      "published": "Tue, 01 Dec 2026 20:37:29 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
-      "summary": "Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
-      "published": "Tue, 01 Dec 2026 18:49:12 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
-      "summary": "Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters. The firm agreed to a settlement of Rs 21.94 lakh in light of allegations concerning delays in providing information about terminated Share Purchase Agreements and regulatory notices. The company sought closure without acknowledging any wrongdoing, leading to the formal conclusion of the adjudication process once payment was made.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
-      "published": "Tue, 01 Dec 2026 18:47:06 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks",
-      "summary": "From hotel stay discounts and jewellery offers to shopping vouchers and free meals, these seven listed companies offer shareholders exclusive perks beyond conventional returns from dividends and capital appreciation.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-dividends-7-stocks-that-offer-shareholders-exclusive-discounts-and-other-perks/slideshow/136321775.cms",
-      "published": "Tue, 01 Dec 2026 14:08:24 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
+      "published": "Wed, 02 Dec 2026 09:04:37 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BSE",
-      "price": 4080.0,
-      "change_pct": 0.68,
-      "setup_quality_score": 56.22,
+      "symbol": "SHRIRAMFIN",
+      "price": 910.9500122070312,
+      "change_pct": -1.05,
+      "setup_quality_score": 46.58,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T03:30:24.070010+00:00",
+      "chain_fetched_at_utc": "2026-12-02T04:59:36.665690+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "AXISBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "price": 1401.5,
+      "change_pct": 0.75,
+      "setup_quality_score": 46.12,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T03:30:24.471954+00:00",
+      "chain_fetched_at_utc": "2026-12-02T04:59:37.059871+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "SHRIRAMFIN",
-      "price": 920.5999755859375,
-      "change_pct": -2.0,
-      "setup_quality_score": 48.8,
+      "symbol": "TRENT",
+      "price": 3339.300048828125,
+      "change_pct": 0.43,
+      "setup_quality_score": 45.64,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T03:30:24.969366+00:00",
+      "chain_fetched_at_utc": "2026-12-02T04:59:37.651982+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
