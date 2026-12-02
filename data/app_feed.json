@@ -1,18 +1,8 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-02T07:12:50.960537+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-02T13:16:52.691978+00:00",
   "news": [
-    {
-      "headline": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
-      "summary": "Indian government bonds regained most initial losses due to falling oil prices and a strengthened rupee. The yield on the benchmark bond slightly decreased after rising earlier in the day. The rupee gained against the dollar on heavy foreign investment in Indian equities. Concerns about a central bank rate hike have fostered cautious sentiment among investors. Economic growth figures may influence the Reserve Bank of India's upcoming policy decisions.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
-      "published": "Tue, 01 Dec 2026 11:28:03 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
     {
       "headline": "India bonds fall as Treasury selloff adds to caution before RBI decision",
       "summary": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision. Analysts are increasingly suggesting a larger-than-usual interest rate hike in response to rising inflation pressures. Retail inflation in India surpassed 6% in October, potentially remaining elevated in the forthcoming quarters.",
@@ -26,7 +16,7 @@
     {
       "headline": "December opens with a market correction, some lock in November gains",
       "summary": "On Tuesday, Indian stock markets took a dip, with both the NSE Nifty 50 and BSE Sensex ending lower. Investors reacted by reducing their stakes in interest-sensitive sectors such as auto, banking, and real estate. The Nifty Auto index saw a decline of 2%, influenced by November sales figures indicating sluggish growth.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms",
       "published": "Wed, 02 Dec 2026 07:32:11 +0530",
       "freshness": "new",
@@ -34,14 +24,14 @@
       "symbols": "BSE"
     },
     {
-      "headline": "Indian bonds inch up in thin trade ahead of RBI meet",
-      "summary": "Indian government bonds saw a modest rise as investors awaited the Reserve Bank of India's upcoming decision. The benchmark 6.94% 2036 bond yield fell slightly, reflecting cautious trading activity. The rupee fluctuated after a strong start, showcasing additional investor hesitance. Economists remain divided on whether the RBI will implement a 25 or 50-basis-point rate hike. Banking-system liquidity turned surplus, adding a layer of support for sentiment in the market.",
+      "headline": "RBI Deputy Governor calls for broader bond market liquidity",
+      "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital. Strengthening repo and derivatives markets could yield more attractive liquidity solutions. Encouraging long-term investment and leveraging household savings is crucial for broadening market participation. Subsequent endeavors should concentrate on achieving measurable improvements in both liquidity stability and investor engagement.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-up-in-thin-trade-ahead-of-rbi-meet/articleshow/136331785.cms",
-      "published": "Tue, 01 Dec 2026 18:14:19 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
+      "published": "Wed, 02 Dec 2026 14:27:33 +0530",
       "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
+      "symbols": "BSE"
     },
     {
       "headline": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
@@ -49,36 +39,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
       "published": "Wed, 02 Dec 2026 12:02:18 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
-      "summary": "HDFC Bank, Max Healthcare and Mahindra &amp; Mahindra led the Nifty 50 gainers in November, with 10 index constituents delivering returns ranging from 16% to 26%.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
-      "published": "Tue, 01 Dec 2026 11:24:35 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "HDFCBANK"
-    },
-    {
-      "headline": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
-      "summary": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 billion rupees in equity. The Indian carrier previously announced a record annual loss, prompting the need for fresh equity funding. Singapore Airlines will fund the investment through its internal resources, ensuring the strategic partnership continues.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
-      "published": "Tue, 01 Dec 2026 20:38:51 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
-      "summary": "The Indian rupee closed at 92.50 per dollar after peaking at 91.56 during trading. This drop came after the Reserve Bank of India advised oil firms to acquire dollars from the open market and state-run banks. In November, the rupee saw its most significant monthly increase in eight years, driven by favorable market changes. The domestic economy demonstrated impressive growth of 7.9% last quarter, even amid rising oil costs.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
-      "published": "Tue, 01 Dec 2026 15:57:48 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -94,19 +54,9 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Global Market Today: Asian equities advance on AI rally, yen weakens",
-      "summary": "The advance in Asia followed a series of corporate announcements from Nvidia Corp. to OpenAI that bolstered confidence in the technology sector, sending a US gauge of semiconductor shares up 4.7%. Nvidia rose 2.7% as reinstated Chief Executive Officer Jensen Huang appeared before Congress and President Donald Trump reportedly floated the possibility of a US government stake in the company.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-advance-on-ai-rally-yen-weakens/articleshow/136353633.cms",
-      "published": "Wed, 02 Dec 2026 06:50:59 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
       "summary": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bullish momentum and potential upside from current levels.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
       "published": "Tue, 01 Dec 2026 21:17:02 +0530",
       "freshness": "new",
@@ -116,7 +66,7 @@
     {
       "headline": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
       "summary": "The Securities and Exchange Board of India has introduced new technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. This initiative is designed to improve technology risk management within the securities market framework. The established IT and Cybersecurity measures will now apply to these subsidiaries, ensuring thorough oversight. Certain exemptions may be available under specific conditions, while clearing corporations will continue under their existing regulatory frameworks.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
       "published": "Tue, 01 Dec 2026 19:24:03 +0530",
       "freshness": "new",
@@ -124,11 +74,31 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "IIFCL provides initial price guidance for debut dollar debt sale: Report",
-      "summary": "India Infrastructure Finance Company plans to issue its debut US dollar-denominated bonds to raise $300 million. The company has provided price guidance at 165 basis points above US Treasuries for these five-year bonds. This issuance is expected to close soon, ahead of the deadline for RBI's discounted swap window. In the past, other Indian firms have successfully raised dollar debt under similar terms.",
+      "headline": "Warren Buffett's biggest wins, boldest calls and costliest mistakes",
+      "summary": "",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/iifcl-provides-initial-price-guidance-for-debut-dollar-debt-sale-report/articleshow/136331654.cms",
-      "published": "Tue, 01 Dec 2026 18:12:33 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-biggest-wins-boldest-calls-and-costliest-mistakes/videoshow/136374205.cms",
+      "published": "Wed, 02 Dec 2026 17:40:03 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Warren Buffett’s biggest investing mistakes and a winning contrarian bet",
+      "summary": "Warren Buffett’s investment journey reveals costly mistakes in IBM, Kraft Heinz and Berkshire Hathaway, alongside a major American Express success. His experiences highlight the risks of misjudging competitive advantages and the rewards of contrarian investing.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-biggest-investing-mistakes-and-a-winning-contrarian-bet/slideshow/136374243.cms",
+      "published": "Wed, 02 Dec 2026 17:37:21 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+      "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX market. Additionally, the strength of the dollar and increasing US Treasury yields placed further pressure on market conditions. Asian currencies faced general weakness, with the Indonesian rupiah reaching a historic low.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
+      "published": "Wed, 02 Dec 2026 16:19:35 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -152,54 +122,84 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
+      "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
+      "published": "Wed, 02 Dec 2026 09:54:28 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
+      "published": "Wed, 02 Dec 2026 09:04:37 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
+      "summary": "Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
+      "published": "Tue, 01 Dec 2026 18:49:12 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "ADANIPORTS",
-      "price": 1914.0999755859375,
-      "change_pct": 2.49,
-      "setup_quality_score": 48.73,
+      "symbol": "TRENT",
+      "price": 3450.0,
+      "change_pct": 3.76,
+      "setup_quality_score": 54.64,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T07:13:00.291218+00:00",
+      "chain_fetched_at_utc": "2026-12-02T13:17:07.440211+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "TRENT",
-      "price": 3372.39990234375,
-      "change_pct": 1.43,
-      "setup_quality_score": 47.14,
+      "symbol": "MARUTI",
+      "price": 13640.0,
+      "change_pct": 0.29,
+      "setup_quality_score": 45.44,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T07:13:00.710155+00:00",
+      "chain_fetched_at_utc": "2026-12-02T13:17:07.997315+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "AXISBANK",
-      "price": 1399.9000244140625,
-      "change_pct": 0.64,
-      "setup_quality_score": 45.96,
+      "symbol": "ICICIBANK",
+      "price": 1650.0,
+      "change_pct": 0.24,
+      "setup_quality_score": 45.36,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T07:13:01.085843+00:00",
+      "chain_fetched_at_utc": "2026-12-02T13:17:08.467861+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
