@@ -1,8 +1,18 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-03T10:36:36.346998+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-03T11:59:41.797181+00:00",
   "news": [
+    {
+      "headline": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
+      "summary": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a hawkish rate hike from the Reserve Bank of India in its next meeting, while the dollar index climbed to a 21-month peak, reflecting anticipated hikes by the Federal Reserve.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
+      "published": "Thu, 03 Dec 2026 16:12:57 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "India bonds steady before RBI policy verdict",
       "summary": "Indian government bonds exhibited stability as traders prepared for the Reserve Bank of India's upcoming policy decision. The Reserve Bank is expected to raise rates for the second consecutive meeting in the near future. Global market conditions, including rising US Treasury yields and Brent crude prices, have kept traders cautious. A bond sale scheduled for Friday is anticipated to add supply pressure on the market.",
@@ -142,16 +152,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold eases after rally as focus shifts to US payrolls report",
-      "summary": "Gold prices dropped 0.4% while investors are anticipating the upcoming US nonfarm payrolls report. The report is expected to influence the Federal Reserve's interest-rate decisions for the near future. Economists predict that the Fed may raise interest rates at its meeting next week. Market participants are assessing the impact of recent US employment data on monetary policy. Other precious metals like silver, platinum, and palladium also experienced slight declines recently.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
-      "published": "Thu, 03 Dec 2026 07:31:00 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T10:36:46.399323+00:00",
+      "chain_fetched_at_utc": "2026-12-03T11:59:49.487183+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T10:36:46.854968+00:00",
+      "chain_fetched_at_utc": "2026-12-03T11:59:49.642355+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T10:36:47.391107+00:00",
+      "chain_fetched_at_utc": "2026-12-03T11:59:49.837021+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
