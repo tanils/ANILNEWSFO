@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-03T01:59:53.744896+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-03T04:12:43.904584+00:00",
   "news": [
     {
       "headline": "RBI Deputy Governor calls for broader bond market liquidity",
@@ -44,6 +44,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Dollar climbs as traders bet on US growth, interest rate hikes",
+      "summary": "The US dollar has surged to a 21-month high, driven by inflation and strong economic growth expectations. Market forecasts suggest the Federal Reserve will implement three interest rate hikes by mid-next year. The dollar's strength has affected other currencies, particularly the euro and yen, which have faced significant pressure. The Australian and New Zealand dollars have shown minor resilience amid improving market conditions.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes/articleshow/136397240.cms",
+      "published": "Thu, 03 Dec 2026 07:27:44 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Global Market Today: Asian stocks post modest gains, oil advances",
       "summary": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures declined after Salesforce Inc. issued a weaker-than-expected revenue forecast, sending its shares down 11% in extended trading. Contracts for the Nasdaq 100 Index slid as much as 0.8%.",
       "source": "Economic Times Markets",
@@ -79,6 +89,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms",
       "published": "Wed, 02 Dec 2026 10:15:01 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold eases after rally as focus shifts to US payrolls report",
+      "summary": "Gold prices dropped 0.4% while investors are anticipating the upcoming US nonfarm payrolls report. The report is expected to influence the Federal Reserve's interest-rate decisions for the near future. Economists predict that the Fed may raise interest rates at its meeting next week. Market participants are assessing the impact of recent US employment data on monetary policy. Other precious metals like silver, platinum, and palladium also experienced slight declines recently.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
+      "published": "Thu, 03 Dec 2026 07:31:00 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -132,74 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
-      "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX market. Additionally, the strength of the dollar and increasing US Treasury yields placed further pressure on market conditions. Asian currencies faced general weakness, with the Indonesian rupiah reaching a historic low.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
-      "published": "Wed, 02 Dec 2026 16:19:35 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Nasdaq Listing: Can Zip unlock value through US business demerger?",
-      "summary": "Australian BNPL firm Zip plans to separate its US and Australian businesses, with the US unit pursuing a Nasdaq listing. The proposed demerger aims to unlock shareholder value, enable independent growth strategies and attract investors. Zip shares rallied following the announcement as the company reaffirmed its FY27 earnings outlook.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
-      "published": "Wed, 02 Dec 2026 10:59:04 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
       "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "price": 3999.0,
+      "change_pct": 0.73,
+      "setup_quality_score": 53.59,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T02:00:05.470465+00:00",
+      "chain_fetched_at_utc": "2026-12-03T04:12:58.542427+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "price": 422.79998779296875,
+      "change_pct": 1.27,
+      "setup_quality_score": 51.41,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T02:00:06.065097+00:00",
+      "chain_fetched_at_utc": "2026-12-03T04:12:59.029687+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "RELIANCE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "HDFCBANK",
+      "price": 866.5999755859375,
+      "change_pct": 0.98,
+      "setup_quality_score": 46.47,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T02:00:06.546351+00:00",
+      "chain_fetched_at_utc": "2026-12-03T04:12:59.485813+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
