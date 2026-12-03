@@ -1,8 +1,18 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-03T11:59:41.797181+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-03T17:30:39.367600+00:00",
   "news": [
+    {
+      "headline": "India bonds end higher as bulls step in before RBI policy decision",
+      "summary": "Indian government bonds gained on Thursday, with bond bulls stepping up purchases a day ahead of the Reserve Bank of India's",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms",
+      "published": "Thu, 03 Dec 2026 18:39:34 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
       "summary": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a hawkish rate hike from the Reserve Bank of India in its next meeting, while the dollar index climbed to a 21-month peak, reflecting anticipated hikes by the Federal Reserve.",
@@ -24,22 +34,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "RBI Deputy Governor calls for broader bond market liquidity",
-      "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital. Strengthening repo and derivatives markets could yield more attractive liquidity solutions. Encouraging long-term investment and leveraging household savings is crucial for broadening market participation. Subsequent endeavors should concentrate on achieving measurable improvements in both liquidity stability and investor engagement.",
+      "headline": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+      "summary": "The Securities and Exchange Board of India (SEBI) on Thursday eased the unitholder approval norms for the conversion of privately listed Infrastructure Investment Trusts (InvITs) into public InvITs by making the mandatory 75 per cent approval requirement applicable to the total votes cast rather than the value of all outstanding units.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
-      "published": "Wed, 02 Dec 2026 14:27:33 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
-      "summary": "The Indian rupee has dipped near 93 to the dollar due to shifts in portfolio investments by foreign players. With state-run oil refiners back in the market, the demand for dollars surged. After hitting an eight-month peak, the rupee fell nearly 0.5%. Analysts are now anticipating a significant rate hike from the Reserve Bank of India in light of the upcoming monetary policy review.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
-      "published": "Wed, 02 Dec 2026 12:02:18 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
+      "published": "Thu, 03 Dec 2026 19:19:43 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -64,72 +64,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Why Warren Buffett largely stayed away from India's booming economy",
-      "summary": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually incurred losses for Berkshire Hathaway. Despite few direct engagements, his most significant connection was with Ajit Jain, who significantly contributed to Berkshire's profits. Buffet viewed India as a promising market but encountered obstacles like strict regulations and high valuations.",
+      "headline": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
+      "summary": "The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's share price after listing by routing multiple funds through multiple entities.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
-      "published": "Thu, 03 Dec 2026 05:59:29 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms",
+      "published": "Thu, 03 Dec 2026 19:18:11 +0530",
       "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
-      "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevelopment of economically weaker section settlements and stormwater drainage networks. The National Apex Committee confirmed the proposals aimed at easing traffic congestion and enhancing urban public spaces.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
-      "published": "Wed, 02 Dec 2026 21:28:09 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Dollar climbs as traders bet on US growth, interest rate hikes",
-      "summary": "The US dollar has surged to a 21-month high, driven by inflation and strong economic growth expectations. Market forecasts suggest the Federal Reserve will implement three interest rate hikes by mid-next year. The dollar's strength has affected other currencies, particularly the euro and yen, which have faced significant pressure. The Australian and New Zealand dollars have shown minor resilience amid improving market conditions.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes/articleshow/136397240.cms",
-      "published": "Thu, 03 Dec 2026 07:27:44 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Global Market Today: Asian stocks post modest gains, oil advances",
-      "summary": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures declined after Salesforce Inc. issued a weaker-than-expected revenue forecast, sending its shares down 11% in extended trading. Contracts for the Nasdaq 100 Index slid as much as 0.8%.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
-      "published": "Thu, 03 Dec 2026 06:21:35 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
-      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive underscores the critical need for virtual digital asset providers to maintain vigilant transaction records and comply with financial regulations.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
-      "published": "Wed, 02 Dec 2026 21:31:07 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
-      "summary": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misallocation of funds. NAREDCO's Parveen Jain called for government reforms to tackle the current housing deficit effectively. Niranjan Hiranandani forecasted robust growth in the real estate sector for the upcoming year, while NAREDCO leaders emphasized engaging the next generation in property development.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
-      "published": "Wed, 02 Dec 2026 19:13:49 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Marvell stock falls after earnings: 6 key things investors need to know",
-      "summary": "Marvell Technology shares fell nearly 4% in extended trading despite reporting record third-quarter fiscal 2027 revenue growth of 52%. Strong data centre demand, declining gross margins, the proposed $115-billion Lumentum acquisition and fourth-quarter guidance are among six key developments investors are assessing following the chipmaker's latest earnings announcement.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms",
-      "published": "Wed, 02 Dec 2026 10:15:01 +0530",
-      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -146,33 +86,77 @@
     {
       "headline": "Time to bet on pharma? Jefferies picks 5 turnaround plays for next 6 months",
       "summary": "Global brokerage Jefferies has identified 5 Indian pharmaceutical and contract development and manufacturing organisation (CDMO) stocks that could see an improvement in earnings over the next six months.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/time-to-bet-on-pharma-jefferies-picks-5-turnaround-plays-for-next-6-months/slideshow/136401325.cms",
       "published": "Thu, 03 Dec 2026 10:04:19 +0530",
       "freshness": "new",
       "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "IEX incorporates wholly-owned subsidiary for mineral trading",
+      "summary": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
+      "published": "Thu, 03 Dec 2026 19:23:20 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "BEL, BSE"
+    },
+    {
+      "headline": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
+      "summary": "Seven BSE 1000 stocks, including Navneet Education, CreditAccess Grameen and KEC International, hit fresh 52-week lows on Thursday, with shares declining up to 11% over the past month.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
+      "published": "Thu, 03 Dec 2026 17:32:59 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "BSE"
+    },
+    {
+      "headline": "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm",
+      "summary": "Bitcoin plunged 11% to a two-year low, falling below $54,000, while ether and other major cryptocurrencies also declined sharply. The sell-off followed a joint call by OpenAI, Anthropic, Microsoft and Google urging organisations to adopt post-quantum cryptography, fuelling concerns over blockchain security and the potential threat posed by advanced quantum computers.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
+      "published": "Thu, 03 Dec 2026 14:54:35 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "​Kalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
+      "summary": "Seven Nifty Midcap 150 stocks with market capitalisations above Rs 70,000 crore have recorded consistent sales growth over five years, including Kalyan Jewellers, Persistent Systems and Indian Hotels Company.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
+      "published": "Thu, 03 Dec 2026 11:14:43 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "PERSISTENT"
+    },
+    {
+      "headline": "Mapping the Market: Goldman shares ready to rebound",
+      "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
+      "published": "Thu, 03 Dec 2026 20:45:07 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "American Eagle falls as concerns around women's denim business linger",
+      "summary": "Shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday after the apparel retailer missed quarterly sales expectations, bogged down by weakness in its",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
+      "published": "Thu, 03 Dec 2026 20:42:59 +0530",
+      "freshness": "new",
+      "news_type": "context",
       "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BSE",
-      "price": 4078.60009765625,
-      "change_pct": 2.74,
-      "setup_quality_score": 56.77,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T11:59:49.487183+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 2,
       "symbol": "BEL",
       "price": 424.20001220703125,
       "change_pct": 1.6,
@@ -183,7 +167,23 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T11:59:49.642355+00:00",
+      "chain_fetched_at_utc": "2026-12-03T17:30:50.197537+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 2,
+      "symbol": "BSE",
+      "price": 4078.60009765625,
+      "change_pct": 2.74,
+      "setup_quality_score": 55.27,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-03T17:30:50.403484+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T11:59:49.837021+00:00",
+      "chain_fetched_at_utc": "2026-12-03T17:30:50.593896+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
