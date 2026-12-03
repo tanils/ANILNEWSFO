@@ -1,22 +1,22 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-03T05:33:51.833303+00:00",
+  "generated_at_utc": "2026-12-03T08:11:02.587244+00:00",
   "news": [
     {
-      "headline": "Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,600; PSU bank stocks slide",
-      "summary": "",
+      "headline": "India bonds steady before RBI policy verdict",
+      "summary": "Indian government bonds exhibited stability as traders prepared for the Reserve Bank of India's upcoming policy decision. The Reserve Bank is expected to raise rates for the second consecutive meeting in the near future. Global market conditions, including rising US Treasury yields and Brent crude prices, have kept traders cautious. A bond sale scheduled for Friday is anticipated to add supply pressure on the market.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms",
-      "published": "Thu, 03 Dec 2026 07:08:36 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
+      "published": "Thu, 03 Dec 2026 13:08:43 +0530",
       "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Stock Market Live Updates: Sensex falls over 300 pts, Nifty below 25,600; PSU bank stocks slide",
+      "headline": "Stock Market Live Updates: Sensex plunges over 300 pts, Nifty below 25,550; bank stocks slide",
       "summary": "",
-      "source": "Economic Times Stocks",
+      "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms",
       "published": "Thu, 03 Dec 2026 07:08:36 +0530",
       "freshness": "new",
@@ -39,6 +39,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
       "published": "Wed, 02 Dec 2026 12:02:18 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Snowflake stock jumps 8% after Q3 revenue beat: 8 key things to know",
+      "summary": "Snowflake shares surged 8% after better-than-expected quarterly results, 43% revenue growth and an upgraded annual forecast. An expanded multi-billion-dollar Microsoft Azure partnership and growing AI adoption further boosted investor confidence.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/snowflake-stock-jumps-8-after-q3-revenue-beat-8-key-things-to-know/slideshow/136403240.cms",
+      "published": "Thu, 03 Dec 2026 10:59:34 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -114,6 +124,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "State-owned Mahavitaran files DRHP for IPO worth up to Rs 10,000 crore",
+      "summary": "MSEDCL, Maharashtra’s state-run power distribution utility, has filed draft papers for a Rs 10,000 crore IPO. The proposed issue is entirely fresh equity, with proceeds earmarked largely for loan repayment.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/state-owned-mahavitaran-files-drhp-for-ipo-worth-up-to-rs-10000-crore/slideshow/136403174.cms",
+      "published": "Thu, 03 Dec 2026 10:48:35 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Time to bet on pharma? Jefferies picks 5 turnaround plays for next 6 months",
       "summary": "Global brokerage Jefferies has identified 5 Indian pharmaceutical and contract development and manufacturing organisation (CDMO) stocks that could see an improvement in earnings over the next six months.",
       "source": "Economic Times Markets",
@@ -132,74 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
-      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than $1 billion for each of the last three quarters.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
-      "published": "Wed, 02 Dec 2026 21:38:00 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
-      "summary": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks—Ipca Laboratories, Trent and V-Mart—with technical breakouts indicating potential upside.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
-      "published": "Wed, 02 Dec 2026 21:12:08 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
       "symbol": "BSE",
-      "price": 4083.0,
-      "change_pct": 2.85,
-      "setup_quality_score": 56.77,
+      "price": 4065.0,
+      "change_pct": 2.39,
+      "setup_quality_score": 56.09,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T05:34:01.728701+00:00",
+      "chain_fetched_at_utc": "2026-12-03T08:11:15.262005+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "BEL",
-      "price": 426.79998779296875,
-      "change_pct": 2.23,
-      "setup_quality_score": 55.84,
+      "price": 423.79998779296875,
+      "change_pct": 1.51,
+      "setup_quality_score": 55.88,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T05:34:02.340542+00:00",
+      "chain_fetched_at_utc": "2026-12-03T08:11:15.711102+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "HDFCBANK",
-      "price": 861.2000122070312,
-      "change_pct": 0.36,
-      "setup_quality_score": 45.54,
+      "symbol": "AXISBANK",
+      "price": 1414.0999755859375,
+      "change_pct": 0.38,
+      "setup_quality_score": 45.57,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T05:34:02.730813+00:00",
+      "chain_fetched_at_utc": "2026-12-03T08:11:16.183109+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
