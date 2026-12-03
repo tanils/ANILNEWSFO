@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-03T08:11:02.587244+00:00",
+  "generated_at_utc": "2026-12-03T09:26:27.496323+00:00",
   "news": [
     {
       "headline": "India bonds steady before RBI policy verdict",
@@ -14,9 +14,19 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Stock Market Live Updates: Sensex plunges over 300 pts, Nifty below 25,550; bank stocks slide",
+      "headline": "Stock Market Live Updates: Sensex plunges over 200 pts, Nifty below 25,650; bank stocks slide",
       "summary": "",
       "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms",
+      "published": "Thu, 03 Dec 2026 07:08:36 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Stock Market Live Updates: Sensex plunges over 250 pts, Nifty below 25,650; bank stocks slide",
+      "summary": "",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026/liveblog/136396931.cms",
       "published": "Thu, 03 Dec 2026 07:08:36 +0530",
       "freshness": "new",
@@ -29,7 +39,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
       "published": "Wed, 02 Dec 2026 14:27:33 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
@@ -142,64 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold eases after rally as focus shifts to US payrolls report",
-      "summary": "Gold prices dropped 0.4% while investors are anticipating the upcoming US nonfarm payrolls report. The report is expected to influence the Federal Reserve's interest-rate decisions for the near future. Economists predict that the Fed may raise interest rates at its meeting next week. Market participants are assessing the impact of recent US employment data on monetary policy. Other precious metals like silver, platinum, and palladium also experienced slight declines recently.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms",
-      "published": "Thu, 03 Dec 2026 07:31:00 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BSE",
-      "price": 4065.0,
-      "change_pct": 2.39,
-      "setup_quality_score": 56.09,
+      "symbol": "BEL",
+      "price": 422.70001220703125,
+      "change_pct": 1.25,
+      "setup_quality_score": 57.09,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T08:11:15.262005+00:00",
+      "chain_fetched_at_utc": "2026-12-03T09:26:36.113141+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BEL",
-      "price": 423.79998779296875,
-      "change_pct": 1.51,
-      "setup_quality_score": 55.88,
+      "symbol": "BSE",
+      "price": 4057.0,
+      "change_pct": 2.19,
+      "setup_quality_score": 55.78,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T08:11:15.711102+00:00",
+      "chain_fetched_at_utc": "2026-12-03T09:26:36.570029+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "AXISBANK",
-      "price": 1414.0999755859375,
-      "change_pct": 0.38,
-      "setup_quality_score": 45.57,
+      "symbol": "HDFCBANK",
+      "price": 862.2999877929688,
+      "change_pct": 0.48,
+      "setup_quality_score": 45.72,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T08:11:16.183109+00:00",
+      "chain_fetched_at_utc": "2026-12-03T09:26:37.043076+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
