@@ -1,28 +1,8 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-02T13:16:52.691978+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-03T01:59:53.744896+00:00",
   "news": [
-    {
-      "headline": "India bonds fall as Treasury selloff adds to caution before RBI decision",
-      "summary": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision. Analysts are increasingly suggesting a larger-than-usual interest rate hike in response to rising inflation pressures. Retail inflation in India surpassed 6% in October, potentially remaining elevated in the forthcoming quarters.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision/articleshow/136358616.cms",
-      "published": "Wed, 02 Dec 2026 10:04:34 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "December opens with a market correction, some lock in November gains",
-      "summary": "On Tuesday, Indian stock markets took a dip, with both the NSE Nifty 50 and BSE Sensex ending lower. Investors reacted by reducing their stakes in interest-sensitive sectors such as auto, banking, and real estate. The Nifty Auto index saw a decline of 2%, influenced by November sales figures indicating sluggish growth.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms",
-      "published": "Wed, 02 Dec 2026 07:32:11 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BSE"
-    },
     {
       "headline": "RBI Deputy Governor calls for broader bond market liquidity",
       "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital. Strengthening repo and derivatives markets could yield more attractive liquidity solutions. Encouraging long-term investment and leveraging household savings is crucial for broadening market participation. Subsequent endeavors should concentrate on achieving measurable improvements in both liquidity stability and investor engagement.",
@@ -44,6 +24,56 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Why Warren Buffett largely stayed away from India's booming economy",
+      "summary": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually incurred losses for Berkshire Hathaway. Despite few direct engagements, his most significant connection was with Ajit Jain, who significantly contributed to Berkshire's profits. Buffet viewed India as a promising market but encountered obstacles like strict regulations and high valuations.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+      "published": "Thu, 03 Dec 2026 05:59:29 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+      "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevelopment of economically weaker section settlements and stormwater drainage networks. The National Apex Committee confirmed the proposals aimed at easing traffic congestion and enhancing urban public spaces.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+      "published": "Wed, 02 Dec 2026 21:28:09 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Global Market Today: Asian stocks post modest gains, oil advances",
+      "summary": "The rotation out of tech shares left the Nasdaq 100 Index 0.6% lower on Wednesday, while the S&amp;P 500 was little changed. Caution persisted in early Asian trading as US equity-index futures declined after Salesforce Inc. issued a weaker-than-expected revenue forecast, sending its shares down 11% in extended trading. Contracts for the Nasdaq 100 Index slid as much as 0.8%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+      "published": "Thu, 03 Dec 2026 06:21:35 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive underscores the critical need for virtual digital asset providers to maintain vigilant transaction records and comply with financial regulations.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "published": "Wed, 02 Dec 2026 21:31:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
+      "summary": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misallocation of funds. NAREDCO's Parveen Jain called for government reforms to tackle the current housing deficit effectively. Niranjan Hiranandani forecasted robust growth in the real estate sector for the upcoming year, while NAREDCO leaders emphasized engaging the next generation in property development.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+      "published": "Wed, 02 Dec 2026 19:13:49 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Marvell stock falls after earnings: 6 key things investors need to know",
       "summary": "Marvell Technology shares fell nearly 4% in extended trading despite reporting record third-quarter fiscal 2027 revenue growth of 52%. Strong data centre demand, declining gross margins, the proposed $115-billion Lumentum acquisition and fourth-quarter guidance are among six key developments investors are assessing following the chipmaker's latest earnings announcement.",
       "source": "Economic Times Markets",
@@ -54,21 +84,31 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
-      "summary": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bullish momentum and potential upside from current levels.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
-      "published": "Tue, 01 Dec 2026 21:17:02 +0530",
+      "headline": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than $1 billion for each of the last three quarters.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+      "published": "Wed, 02 Dec 2026 21:38:00 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
-      "summary": "The Securities and Exchange Board of India has introduced new technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. This initiative is designed to improve technology risk management within the securities market framework. The established IT and Cybersecurity measures will now apply to these subsidiaries, ensuring thorough oversight. Certain exemptions may be available under specific conditions, while clearing corporations will continue under their existing regulatory frameworks.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
-      "published": "Tue, 01 Dec 2026 19:24:03 +0530",
+      "headline": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
+      "summary": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks—Ipca Laboratories, Trent and V-Mart—with technical breakouts indicating potential upside.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
+      "published": "Wed, 02 Dec 2026 21:12:08 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+      "summary": "The Securities and Exchange Board of India (SEBI) has clarified that independent directors on the boards of asset management companies (AMCs) can also serve as independent directors on the boards of their mutual fund sponsors' group companies, subject to compliance with existing regulatory provisions and independence criteria.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
+      "published": "Wed, 02 Dec 2026 19:11:56 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -112,94 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
-      "summary": "Warren Buffett, the chairman and CEO of Berkshire Hathaway, died at the age of 96. His approach to investing emphasized buying good companies at low prices and holding them. Buffett’s annual shareholder meetings drew large crowds who learned from his experiences and insights. He built a reputation for honesty and patience in investments, becoming a celebrated figure in finance.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
-      "published": "Wed, 02 Dec 2026 10:38:35 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-      "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-      "published": "Wed, 02 Dec 2026 09:54:28 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Updates",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
-      "published": "Wed, 02 Dec 2026 09:04:37 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
-      "summary": "Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
-      "published": "Tue, 01 Dec 2026 18:49:12 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "TRENT",
-      "price": 3450.0,
-      "change_pct": 3.76,
-      "setup_quality_score": 54.64,
+      "symbol": "BSE",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T13:17:07.440211+00:00",
+      "chain_fetched_at_utc": "2026-12-03T02:00:05.470465+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "MARUTI",
-      "price": 13640.0,
-      "change_pct": 0.29,
-      "setup_quality_score": 45.44,
+      "symbol": "BEL",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T13:17:07.997315+00:00",
+      "chain_fetched_at_utc": "2026-12-03T02:00:06.065097+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ICICIBANK",
-      "price": 1650.0,
-      "change_pct": 0.24,
-      "setup_quality_score": 45.36,
+      "symbol": "RELIANCE",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-02T13:17:08.467861+00:00",
+      "chain_fetched_at_utc": "2026-12-03T02:00:06.546351+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
