@@ -1,8 +1,38 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-04T06:19:38.272445+00:00",
+  "generated_at_utc": "2026-12-04T15:19:20.704566+00:00",
   "news": [
+    {
+      "headline": "India bonds steady, shrug off outsized RBI rate hike",
+      "summary": "Indian government bonds ended steady after the Reserve Bank of India announced a 50 basis-point rate hike. The benchmark 6.94% 2036 bond yield settled slightly higher following the policy announcement. Investors are expected to shift toward longer-duration debt amid rising yields and monetary tightening. Short-term overnight index swaps also remained elevated after the repo rate hike. Traders will monitor banking system liquidity in the coming days.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
+      "published": "Fri, 04 Dec 2026 18:27:30 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
+      "summary": "The RBI raised the repo rate by 50 basis points to 6%, upgraded FY27 GDP growth projections and revised inflation estimates. Key policy changes aim to strengthen bank fundraising, expand overseas investor access to corporate debt and support India's external stability.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
+      "published": "Fri, 04 Dec 2026 17:22:24 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+      "summary": "The Indian rupee closed nearly unchanged against the dollar following a larger than expected rate hike. The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6%. This decision reflected ongoing inflationary pressures and an open-ended policy path moving forward. Economists now anticipate upcoming US non-farm payroll data that could impact Federal Reserve rate hike expectations.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms",
+      "published": "Fri, 04 Dec 2026 16:01:45 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
       "summary": "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases remain possible, leaving investors uncertain about the scale and duration of the tightening cycle.",
@@ -24,44 +54,14 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "India bonds slip as market braces for pivotal RBI verdict",
-      "summary": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded the RBI's acceptable limits adds pressure on policymakers to address inflation concerns. Furthermore, climbing US Treasury yields have made investors reconsider the attractiveness of emerging-market debt.",
+      "headline": "Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month",
+      "summary": "Four BSE 100 stocks, including Divi's Laboratories, Apollo Hospitals and Kotak Mahindra Bank, hit fresh 52-week highs, with monthly gains of up to 27%.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms",
-      "published": "Fri, 04 Dec 2026 09:49:17 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-27-in-a-month/slideshow/136454538.cms",
+      "published": "Fri, 04 Dec 2026 18:13:32 +0530",
       "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India bonds end higher as bulls step in before RBI policy decision",
-      "summary": "Indian government bonds gained on Thursday, with bond bulls stepping up purchases a day ahead of the Reserve Bank of India's",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms",
-      "published": "Thu, 03 Dec 2026 18:39:34 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
-      "summary": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a hawkish rate hike from the Reserve Bank of India in its next meeting, while the dollar index climbed to a 21-month peak, reflecting anticipated hikes by the Federal Reserve.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
-      "published": "Thu, 03 Dec 2026 16:12:57 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India bonds steady before RBI policy verdict",
-      "summary": "Indian government bonds exhibited stability as traders prepared for the Reserve Bank of India's upcoming policy decision. The Reserve Bank is expected to raise rates for the second consecutive meeting in the near future. Global market conditions, including rising US Treasury yields and Brent crude prices, have kept traders cautious. A bond sale scheduled for Friday is anticipated to add supply pressure on the market.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-      "published": "Thu, 03 Dec 2026 13:08:43 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
+      "symbols": "BSE"
     },
     {
       "headline": "FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year",
@@ -74,71 +74,41 @@
       "symbols": "POLICYBZR"
     },
     {
-      "headline": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
-      "summary": "RIL topped the list with retail shareholding worth Rs 1,14,418 crore.",
+      "headline": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+      "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval will also be sought for changes in the Memorandum of Association. Additionally, the board discussed the appointment of Jatin Kumar Nayak as Chairman and Managing Director.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-favourites-reliance-industries-hdfc-bank-among-top-10-stocks-with-highest-retail-holdings-by-value-in-q2/slideshow/136440584.cms",
-      "published": "Fri, 04 Dec 2026 09:49:52 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "RELIANCE, HDFCBANK"
-    },
-    {
-      "headline": "Rupee inches higher, forward premiums dip amid competing bets on RBI rate verdict",
-      "summary": "The rupee has experienced a rise while forward premiums have decreased ahead of the Reserve Bank of India's decision. Traders are anticipating potential interest rate increases of either 25 or 50 basis points. Economists are divided on the appropriate size of the hike, with some favoring a more aggressive approach to control inflation. A 50-basis-point increase could cause a short-term rally for the rupee in the market.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-forward-premiums-dip-amid-competing-bets-on-rbi-rate-verdict/articleshow/136440120.cms",
-      "published": "Fri, 04 Dec 2026 09:54:05 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "published": "Fri, 04 Dec 2026 20:01:16 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
-      "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InCred has reduced its fresh issue size and offer for sale volume without providing reasons. Proceeds from the IPO will strengthen capital for lending growth and regulatory requirements.",
+      "headline": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
+      "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits effectively. Investments made prior to April 1, 2017, still enjoy protections under these amendments. Assessing Officers may only examine residency claims under specific circumstances with appropriate approvals. This amendment aims to enhance clarity and reduce unnecessary scrutiny for foreign investors.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
-      "published": "Fri, 04 Dec 2026 08:12:52 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
+      "published": "Fri, 04 Dec 2026 19:59:07 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-      "summary": "The Securities and Exchange Board of India (SEBI) on Thursday eased the unitholder approval norms for the conversion of privately listed Infrastructure Investment Trusts (InvITs) into public InvITs by making the mandatory 75 per cent approval requirement applicable to the total votes cast rather than the value of all outstanding units.",
+      "headline": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage",
+      "summary": "Jefferies strategist Chris Wood has replaced Bharti Airtel with Groww in his India long-only GREED &amp; fear portfolio after booking profits on Airtel's 80% rally. The portfolio maintains significant exposure to financial stocks, alongside energy, power infrastructure and real estate.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
-      "published": "Thu, 03 Dec 2026 19:19:43 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms",
+      "published": "Fri, 04 Dec 2026 19:39:31 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "From Covid-era cuts to inflation battles: RBI’s repo rate journey since 2020",
-      "summary": "The RBI has shifted between monetary easing and tightening since 2020, taking the repo rate from 4% during the pandemic to 6.50% in 2023 before a series of cuts and a subsequent hike.",
+      "headline": "Why IBM shares are surging amid growing encryption concerns",
+      "summary": "IBM shares rally on rising demand for quantum-safe cybersecurity after NSA warnings, highlighting its post-quantum cryptography expertise, enterprise security solutions and potential growth opportunities amid accelerating encryption upgrades.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-      "published": "Thu, 03 Dec 2026 15:17:49 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "Snowflake stock jumps 8% after Q3 revenue beat: 8 key things to know",
-      "summary": "Snowflake shares surged 8% after better-than-expected quarterly results, 43% revenue growth and an upgraded annual forecast. An expanded multi-billion-dollar Microsoft Azure partnership and growing AI adoption further boosted investor confidence.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/snowflake-stock-jumps-8-after-q3-revenue-beat-8-key-things-to-know/slideshow/136403240.cms",
-      "published": "Thu, 03 Dec 2026 10:59:34 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
-      "summary": "The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's share price after listing by routing multiple funds through multiple entities.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms",
-      "published": "Thu, 03 Dec 2026 19:18:11 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/why-ibm-shares-are-surging-amid-growing-encryption-concerns/slideshow/136442612.cms",
+      "published": "Fri, 04 Dec 2026 11:10:39 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -152,54 +122,84 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Blackstone private credit fund redemption requests dip in fourth quarter",
+      "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies then experienced volatile trading, raising concerns about possible market manipulation. Nasdaq stated it did not admit wrongdoing and disputes the SEC's findings.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms",
+      "published": "Fri, 04 Dec 2026 20:26:19 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "S&amp;P drops 1%, Nasdaq tumbles 500 pts as Nvidia falls on report of delayed quarterly filing: Stock Market Live Updates",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
+      "published": "Fri, 04 Dec 2026 18:56:12 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
+      "summary": "Anthropic is set to join the Nasdaq 100 on December 21, marking a major milestone for the AI industry. The inclusion could trigger significant passive fund buying, boost liquidity and intensify investor exposure to AI stocks amid valuation concerns.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
+      "published": "Fri, 04 Dec 2026 18:40:18 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "HDFCBANK",
-      "price": 867.7999877929688,
-      "change_pct": 0.67,
-      "setup_quality_score": 53.51,
+      "symbol": "HCLTECH",
+      "price": 1438.800048828125,
+      "change_pct": 4.37,
+      "setup_quality_score": 56.44,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T06:19:47.300950+00:00",
+      "chain_fetched_at_utc": "2026-12-04T15:19:32.100897+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HCLTECH",
-      "price": 1429.699951171875,
-      "change_pct": 3.71,
-      "setup_quality_score": 50.56,
+      "symbol": "BSE",
+      "price": 4121.39990234375,
+      "change_pct": 1.05,
+      "setup_quality_score": 54.08,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T06:19:47.472330+00:00",
+      "chain_fetched_at_utc": "2026-12-04T15:19:32.570729+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "PERSISTENT",
-      "price": 6175.5,
-      "change_pct": 0.45,
-      "setup_quality_score": 50.17,
+      "symbol": "AXISBANK",
+      "price": 1443.0,
+      "change_pct": 2.52,
+      "setup_quality_score": 53.58,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T06:19:47.713566+00:00",
+      "chain_fetched_at_utc": "2026-12-04T15:19:33.073074+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
