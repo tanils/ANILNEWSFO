@@ -1,8 +1,18 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-04T04:07:04.808627+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-04T05:30:27.093817+00:00",
   "news": [
+    {
+      "headline": "India bonds slip as market braces for pivotal RBI verdict",
+      "summary": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded the RBI's acceptable limits adds pressure on policymakers to address inflation concerns. Furthermore, climbing US Treasury yields have made investors reconsider the attractiveness of emerging-market debt.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms",
+      "published": "Fri, 04 Dec 2026 09:49:17 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "India bonds end higher as bulls step in before RBI policy decision",
       "summary": "Indian government bonds gained on Thursday, with bond bulls stepping up purchases a day ahead of the Reserve Bank of India's",
@@ -34,6 +44,26 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
+      "summary": "RIL topped the list with retail shareholding worth Rs 1,14,418 crore.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-favourites-reliance-industries-hdfc-bank-among-top-10-stocks-with-highest-retail-holdings-by-value-in-q2/slideshow/136440584.cms",
+      "published": "Fri, 04 Dec 2026 09:49:52 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "RELIANCE, HDFCBANK"
+    },
+    {
+      "headline": "Rupee inches higher, forward premiums dip amid competing bets on RBI rate verdict",
+      "summary": "The rupee has experienced a rise while forward premiums have decreased ahead of the Reserve Bank of India's decision. Traders are anticipating potential interest rate increases of either 25 or 50 basis points. Economists are divided on the appropriate size of the hike, with some favoring a more aggressive approach to control inflation. A 50-basis-point increase could cause a short-term rally for the rupee in the market.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-forward-premiums-dip-amid-competing-bets-on-rbi-rate-verdict/articleshow/136440120.cms",
+      "published": "Fri, 04 Dec 2026 09:54:05 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
       "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InCred has reduced its fresh issue size and offer for sale volume without providing reasons. Proceeds from the IPO will strengthen capital for lending growth and regulatory requirements.",
       "source": "Economic Times Markets",
@@ -42,16 +72,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Stock Market Live Updates | Opening Bell: Sensex off to choppy start ahead of RBI MPC decision, Nifty below 25,600; India VIX eases 5%",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
-      "published": "Fri, 04 Dec 2026 07:18:23 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     },
     {
       "headline": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
@@ -79,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/snowflake-stock-jumps-8-after-q3-revenue-beat-8-key-things-to-know/slideshow/136403240.cms",
       "published": "Thu, 03 Dec 2026 10:59:34 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -104,12 +124,22 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Stock Market Live Updates: Sensex surges over 600 pts, Nifty above 25,750; RBI hikes repo rate by 50 bps",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+      "published": "Fri, 04 Dec 2026 07:18:23 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "State-owned Mahavitaran files DRHP for IPO worth up to Rs 10,000 crore",
       "summary": "MSEDCL, Maharashtra’s state-run power distribution utility, has filed draft papers for a Rs 10,000 crore IPO. The proposed issue is entirely fresh equity, with proceeds earmarked largely for loan repayment.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/state-owned-mahavitaran-files-drhp-for-ipo-worth-up-to-rs-10000-crore/slideshow/136403174.cms",
       "published": "Thu, 03 Dec 2026 10:48:35 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,87 +149,57 @@
       "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/time-to-bet-on-pharma-jefferies-picks-5-turnaround-plays-for-next-6-months/slideshow/136401325.cms",
       "published": "Thu, 03 Dec 2026 10:04:19 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "HDFC Life among 4 stocks closing below 200-DMA",
-      "summary": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge’s technical scan. Trading below the 200-DMA is generally considered a bearish signal, indicating weakness in a stock’s long-term price trend.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
-      "published": "Fri, 04 Dec 2026 08:41:46 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "BEL"
-    },
-    {
-      "headline": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "summary": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refinery output, impacting oil dynamics. Brent crude futures observed a minor uptick, while West Texas Intermediate showed negligible variation after declining in prior sessions.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
-      "published": "Fri, 04 Dec 2026 07:33:02 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "IEX incorporates wholly-owned subsidiary for mineral trading",
-      "summary": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
-      "published": "Thu, 03 Dec 2026 19:23:20 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "BEL, BSE"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "PERSISTENT",
-      "price": 6188.0,
-      "change_pct": 0.65,
-      "setup_quality_score": 50.48,
+      "symbol": "HDFCBANK",
+      "price": 866.0499877929688,
+      "change_pct": 0.47,
+      "setup_quality_score": 53.2,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T04:07:13.258365+00:00",
+      "chain_fetched_at_utc": "2026-12-04T05:30:34.589998+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HCLTECH",
-      "price": 1423.0,
-      "change_pct": 3.23,
-      "setup_quality_score": 49.84,
+      "symbol": "RELIANCE",
+      "price": 1341.5999755859375,
+      "change_pct": 0.44,
+      "setup_quality_score": 53.16,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T04:07:13.386059+00:00",
+      "chain_fetched_at_utc": "2026-12-04T05:30:34.694181+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "TCS",
-      "price": 2543.0,
-      "change_pct": 1.72,
-      "setup_quality_score": 47.58,
+      "symbol": "HCLTECH",
+      "price": 1429.0,
+      "change_pct": 3.66,
+      "setup_quality_score": 50.49,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T04:07:13.546286+00:00",
+      "chain_fetched_at_utc": "2026-12-04T05:30:34.811797+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
