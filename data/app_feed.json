@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-04T16:24:30.858347+00:00",
+  "generated_at_utc": "2026-12-04T17:22:32.517897+00:00",
   "news": [
     {
       "headline": "India bonds steady, shrug off outsized RBI rate hike",
@@ -107,7 +107,7 @@
       "headline": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
       "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies then experienced volatile trading, raising concerns about possible market manipulation. Nasdaq stated it did not admit wrongdoing and disputes the SEC's findings.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
       "published": "Fri, 04 Dec 2026 20:26:19 +0530",
       "freshness": "new",
       "news_type": "catalyst",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T16:24:42.561646+00:00",
+      "chain_fetched_at_utc": "2026-12-04T17:22:41.199351+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T16:24:43.040341+00:00",
+      "chain_fetched_at_utc": "2026-12-04T17:22:41.554819+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T16:24:43.548745+00:00",
+      "chain_fetched_at_utc": "2026-12-04T17:22:41.911231+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
