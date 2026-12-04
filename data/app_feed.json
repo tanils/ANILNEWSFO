@@ -1,8 +1,28 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-04T05:30:27.093817+00:00",
+  "generated_at_utc": "2026-12-04T06:19:38.272445+00:00",
   "news": [
+    {
+      "headline": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
+      "summary": "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases remain possible, leaving investors uncertain about the scale and duration of the tightening cycle.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms",
+      "published": "Fri, 04 Dec 2026 11:20:47 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
+      "summary": "At least eight Wall Street banks have initiated buy ratings on Jio Platforms, citing its wireless market dominance, digital expansion and strong cash-flow prospects. Following its record-breaking $3.1 billion IPO, analysts see further upside, supported by earnings growth, improving profitability and potential tariff hikes, despite valuation and investor selling risks.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
+      "published": "Fri, 04 Dec 2026 11:15:31 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "India bonds slip as market braces for pivotal RBI verdict",
       "summary": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded the RBI's acceptable limits adds pressure on policymakers to address inflation concerns. Furthermore, climbing US Treasury yields have made investors reconsider the attractiveness of emerging-market debt.",
@@ -42,6 +62,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year",
+      "summary": "Foreign institutional investors have steadily reduced holdings in several midcap companies over four consecutive quarters. Six stocks, including PI Industries, PB Fintech and IRCTC, have fallen more than 20% in the past year, with losses reaching 52%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-19-midcap-stocks-for-4-straight-quarters-shares-crash-up-to-52-in-a-year/slideshow/136441655.cms",
+      "published": "Fri, 04 Dec 2026 10:47:16 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "POLICYBZR"
     },
     {
       "headline": "Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2",
@@ -114,42 +144,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Brainbees Solutions among 5 stocks showing RSI Trending Up",
-      "summary": "Five Nifty 500 stocks gained over 4% and featured in StockEdge's RSI Trending Up scan for December 4. Netweb Technologies, Brainbees Solutions, Firstsource Solutions, Godawari Power &amp; Ispat and Triveni Turbine recorded RSI readings above 50, signalling improving price momentum. Here's a look at their RSI levels and share prices.",
+      "headline": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
+      "summary": "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff. Expectations of Nasdaq 100 inclusion, potential $12.7 billion in passive fund buying, cybersecurity opportunities and expanding partnerships with AWS and SpaceX are supporting investor interest. Here are seven key developments behind the stock's recovery.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms",
-      "published": "Fri, 04 Dec 2026 09:17:11 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
+      "published": "Fri, 04 Dec 2026 10:57:34 +0530",
       "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Stock Market Live Updates: Sensex surges over 600 pts, Nifty above 25,750; RBI hikes repo rate by 50 bps",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
-      "published": "Fri, 04 Dec 2026 07:18:23 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "State-owned Mahavitaran files DRHP for IPO worth up to Rs 10,000 crore",
-      "summary": "MSEDCL, Maharashtra’s state-run power distribution utility, has filed draft papers for a Rs 10,000 crore IPO. The proposed issue is entirely fresh equity, with proceeds earmarked largely for loan repayment.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/state-owned-mahavitaran-files-drhp-for-ipo-worth-up-to-rs-10000-crore/slideshow/136403174.cms",
-      "published": "Thu, 03 Dec 2026 10:48:35 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Time to bet on pharma? Jefferies picks 5 turnaround plays for next 6 months",
-      "summary": "Global brokerage Jefferies has identified 5 Indian pharmaceutical and contract development and manufacturing organisation (CDMO) stocks that could see an improvement in earnings over the next six months.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/time-to-bet-on-pharma-jefferies-picks-5-turnaround-plays-for-next-6-months/slideshow/136401325.cms",
-      "published": "Thu, 03 Dec 2026 10:04:19 +0530",
-      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -158,48 +158,48 @@
     {
       "rank": 1,
       "symbol": "HDFCBANK",
-      "price": 866.0499877929688,
-      "change_pct": 0.47,
-      "setup_quality_score": 53.2,
+      "price": 867.7999877929688,
+      "change_pct": 0.67,
+      "setup_quality_score": 53.51,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T05:30:34.589998+00:00",
+      "chain_fetched_at_utc": "2026-12-04T06:19:47.300950+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "RELIANCE",
-      "price": 1341.5999755859375,
-      "change_pct": 0.44,
-      "setup_quality_score": 53.16,
+      "symbol": "HCLTECH",
+      "price": 1429.699951171875,
+      "change_pct": 3.71,
+      "setup_quality_score": 50.56,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T05:30:34.694181+00:00",
+      "chain_fetched_at_utc": "2026-12-04T06:19:47.472330+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "HCLTECH",
-      "price": 1429.0,
-      "change_pct": 3.66,
-      "setup_quality_score": 50.49,
+      "symbol": "PERSISTENT",
+      "price": 6175.5,
+      "change_pct": 0.45,
+      "setup_quality_score": 50.17,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T05:30:34.811797+00:00",
+      "chain_fetched_at_utc": "2026-12-04T06:19:47.713566+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
