@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-03T17:30:39.367600+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-04T04:07:04.808627+00:00",
   "news": [
     {
       "headline": "India bonds end higher as bulls step in before RBI policy decision",
@@ -32,6 +32,26 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "KKR-backed InCred Holdings sets IPO price band, eyes $1 billion valuation",
+      "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InCred has reduced its fresh issue size and offer for sale volume without providing reasons. Proceeds from the IPO will strengthen capital for lending growth and regulatory requirements.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
+      "published": "Fri, 04 Dec 2026 08:12:52 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Stock Market Live Updates | Opening Bell: Sensex off to choppy start ahead of RBI MPC decision, Nifty below 25,600; India VIX eases 5%",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+      "published": "Fri, 04 Dec 2026 07:18:23 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
     },
     {
       "headline": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
@@ -74,6 +94,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Brainbees Solutions among 5 stocks showing RSI Trending Up",
+      "summary": "Five Nifty 500 stocks gained over 4% and featured in StockEdge's RSI Trending Up scan for December 4. Netweb Technologies, Brainbees Solutions, Firstsource Solutions, Godawari Power &amp; Ispat and Triveni Turbine recorded RSI readings above 50, signalling improving price momentum. Here's a look at their RSI levels and share prices.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms",
+      "published": "Fri, 04 Dec 2026 09:17:11 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "State-owned Mahavitaran files DRHP for IPO worth up to Rs 10,000 crore",
       "summary": "MSEDCL, Maharashtra’s state-run power distribution utility, has filed draft papers for a Rs 10,000 crore IPO. The proposed issue is entirely fresh equity, with proceeds earmarked largely for loan repayment.",
       "source": "Economic Times Markets",
@@ -94,6 +124,26 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "HDFC Life among 4 stocks closing below 200-DMA",
+      "summary": "Four Nifty500 stocks closed below their respective 200-day moving averages (DMA) on December 3, according to StockEdge’s technical scan. Trading below the 200-DMA is generally considered a bearish signal, indicating weakness in a stock’s long-term price trend.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-life-among-4-stocks-closing-below-200-dma/slideshow/136438834.cms",
+      "published": "Fri, 04 Dec 2026 08:41:46 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+      "summary": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refinery output, impacting oil dynamics. Brent crude futures observed a minor uptick, while West Texas Intermediate showed negligible variation after declining in prior sessions.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
+      "published": "Fri, 04 Dec 2026 07:33:02 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "BSE"
+    },
+    {
       "headline": "IEX incorporates wholly-owned subsidiary for mineral trading",
       "summary": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.",
       "source": "Economic Times Markets",
@@ -102,104 +152,54 @@
       "freshness": "new",
       "news_type": "context",
       "symbols": "BEL, BSE"
-    },
-    {
-      "headline": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
-      "summary": "Seven BSE 1000 stocks, including Navneet Education, CreditAccess Grameen and KEC International, hit fresh 52-week lows on Thursday, with shares declining up to 11% over the past month.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-      "published": "Thu, 03 Dec 2026 17:32:59 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm",
-      "summary": "Bitcoin plunged 11% to a two-year low, falling below $54,000, while ether and other major cryptocurrencies also declined sharply. The sell-off followed a joint call by OpenAI, Anthropic, Microsoft and Google urging organisations to adopt post-quantum cryptography, fuelling concerns over blockchain security and the potential threat posed by advanced quantum computers.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-      "published": "Thu, 03 Dec 2026 14:54:35 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "BEL"
-    },
-    {
-      "headline": "​Kalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
-      "summary": "Seven Nifty Midcap 150 stocks with market capitalisations above Rs 70,000 crore have recorded consistent sales growth over five years, including Kalyan Jewellers, Persistent Systems and Indian Hotels Company.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
-      "published": "Thu, 03 Dec 2026 11:14:43 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "PERSISTENT"
-    },
-    {
-      "headline": "Mapping the Market: Goldman shares ready to rebound",
-      "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
-      "published": "Thu, 03 Dec 2026 20:45:07 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "American Eagle falls as concerns around women's denim business linger",
-      "summary": "Shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday after the apparel retailer missed quarterly sales expectations, bogged down by weakness in its",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
-      "published": "Thu, 03 Dec 2026 20:42:59 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BEL",
-      "price": 424.20001220703125,
-      "change_pct": 1.6,
-      "setup_quality_score": 56.54,
+      "symbol": "PERSISTENT",
+      "price": 6188.0,
+      "change_pct": 0.65,
+      "setup_quality_score": 50.48,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T17:30:50.197537+00:00",
+      "chain_fetched_at_utc": "2026-12-04T04:07:13.258365+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BSE",
-      "price": 4078.60009765625,
-      "change_pct": 2.74,
-      "setup_quality_score": 55.27,
+      "symbol": "HCLTECH",
+      "price": 1423.0,
+      "change_pct": 3.23,
+      "setup_quality_score": 49.84,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T17:30:50.403484+00:00",
+      "chain_fetched_at_utc": "2026-12-04T04:07:13.386059+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "HDFCBANK",
-      "price": 862.0,
-      "change_pct": 0.45,
-      "setup_quality_score": 45.67,
+      "symbol": "TCS",
+      "price": 2543.0,
+      "change_pct": 1.72,
+      "setup_quality_score": 47.58,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-03T17:30:50.593896+00:00",
+      "chain_fetched_at_utc": "2026-12-04T04:07:13.546286+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
