@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-04T17:22:32.517897+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-04T18:18:20.410343+00:00",
   "news": [
     {
       "headline": "India bonds steady, shrug off outsized RBI rate hike",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T17:22:41.199351+00:00",
+      "chain_fetched_at_utc": "2026-12-04T18:18:32.687663+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T17:22:41.554819+00:00",
+      "chain_fetched_at_utc": "2026-12-04T18:18:33.167794+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T17:22:41.911231+00:00",
+      "chain_fetched_at_utc": "2026-12-04T18:18:33.631712+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
