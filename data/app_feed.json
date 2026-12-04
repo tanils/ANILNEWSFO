@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-04T18:18:20.410343+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-04T22:45:00.428728+00:00",
   "news": [
     {
       "headline": "India bonds steady, shrug off outsized RBI rate hike",
@@ -74,6 +74,16 @@
       "symbols": "POLICYBZR"
     },
     {
+      "headline": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+      "summary": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unprecedented levels, raising alarm among investors. The company's stock took a significant hit, plummeting to its lowest price point in over three years.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+      "published": "Sat, 05 Dec 2026 01:53:42 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
       "summary": "The US Securities and Exchange Commission charged Nasdaq for not adhering to its listing rules. This charge involved over 50 microcap IPO applications that faced scrutiny for volatility risks. Nasdaq reportedly had prior knowledge of concerning trading activities related to some of the companies. The exchange has settled by agreeing to pay an $8 million civil penalty without admitting wrongdoing.",
       "source": "Economic Times Markets",
@@ -99,6 +109,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
       "published": "Fri, 04 Dec 2026 19:59:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+      "summary": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual withdrawal from the crypto space without major disruptions. Although the stablecoin market has expanded swiftly, it is still modest when compared to the extensive $7 trillion Treasury market.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
+      "published": "Sat, 05 Dec 2026 02:15:00 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -132,74 +152,54 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-      "summary": "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff. Expectations of Nasdaq 100 inclusion, potential $12.7 billion in passive fund buying, cybersecurity opportunities and expanding partnerships with AWS and SpaceX are supporting investor interest. Here are seven key developments behind the stock's recovery.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-      "published": "Fri, 04 Dec 2026 10:57:34 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Blackstone private credit fund redemption requests dip in fourth quarter",
-      "summary": "In a noteworthy shift, withdrawal requests for the Blackstone Private Credit Fund saw a minor decline in the fourth quarter's tender offer, with investors looking to redeem approximately 9% of shares compared to the previous quarter's 10%. As the world's largest private credit fund at $74.5 billion, BCRED signals a broader trend of decreasing withdrawal pressures in the private credit market, reflecting a stabilizing sentiment post-market fluctuations.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms",
-      "published": "Fri, 04 Dec 2026 21:29:42 +0530",
-      "freshness": "new",
-      "news_type": "context",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "HCLTECH",
-      "price": 1438.800048828125,
-      "change_pct": 4.37,
-      "setup_quality_score": 56.44,
+      "symbol": "POLICYBZR",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T18:18:32.687663+00:00",
+      "chain_fetched_at_utc": "2026-12-04T22:45:09.805422+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "BSE",
-      "price": 4121.39990234375,
-      "change_pct": 1.05,
-      "setup_quality_score": 54.08,
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T18:18:33.167794+00:00",
+      "chain_fetched_at_utc": "2026-12-04T22:45:10.258504+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "AXISBANK",
-      "price": 1443.0,
-      "change_pct": 2.52,
-      "setup_quality_score": 53.58,
+      "symbol": "RELIANCE",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-04T18:18:33.631712+00:00",
+      "chain_fetched_at_utc": "2026-12-04T22:45:10.795891+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
