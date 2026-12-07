@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-07T13:05:25.029046+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-07T16:05:56.991079+00:00",
   "news": [
     {
       "headline": "India bonds track Treasuries higher, RBI cash infusion bets rise",
@@ -9,6 +9,16 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms",
       "published": "Mon, 07 Dec 2026 18:13:24 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+      "summary": "AssetGro Fintech Ltd has secured approval from the Securities and Exchange Board of India (Sebi) for its upcoming initial public offering, aiming to raise between Rs 2,000 and Rs 2,500 crore. This IPO will feature about Rs 800 crore in new issues alongside an offer-for-sale from current shareholders. With its platform StockGro, AssetGro provides valuable stock analysis and tools for investors, coinciding with a vibrant IPO landscape in India.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms",
+      "published": "Mon, 07 Dec 2026 20:11:43 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -56,7 +66,7 @@
     {
       "headline": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
       "summary": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details.",
-      "source": "Economic Times Stocks",
+      "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
       "published": "Mon, 07 Dec 2026 18:17:06 +0530",
       "freshness": "new",
@@ -142,16 +152,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Fed rate hike seen next week, with two on tap in 2027",
-      "summary": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the recent job market decline, which raises concerns. Economists had anticipated a job gain, highlighting the volatility of payroll numbers in recent months. Traders adjusted their predictions for interest rate adjustments in light of this employment report.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
-      "published": "Sat, 05 Dec 2026 09:24:16 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T13:05:37.149176+00:00",
+      "chain_fetched_at_utc": "2026-12-07T16:06:05.828273+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T13:05:37.542914+00:00",
+      "chain_fetched_at_utc": "2026-12-07T16:06:06.210299+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T13:05:37.933677+00:00",
+      "chain_fetched_at_utc": "2026-12-07T16:06:06.577829+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
