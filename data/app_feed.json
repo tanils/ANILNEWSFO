@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-07T16:05:56.991079+00:00",
+  "generated_at_utc": "2026-12-07T17:31:15.092160+00:00",
   "news": [
     {
       "headline": "India bonds track Treasuries higher, RBI cash infusion bets rise",
@@ -114,6 +114,16 @@
       "symbols": "INFY"
     },
     {
+      "headline": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
+      "summary": "The Nasdaq and S&amp;P 500 faced setbacks as worries over artificial intelligence stunted growth in technology stocks. Tesla's share prices tanked after its merger talks with SpaceX fell apart due to valuation disagreements. Nvidia's struggles further pressured semiconductor stocks, reflecting a dampened AI sentiment. All eyes are now on the upcoming Federal Reserve meeting and inflation statistics, along with anticipated quarterly results from leading companies such as Broadcom and Adobe.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
+      "published": "Mon, 07 Dec 2026 20:08:55 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
       "summary": "Ashok Leyland, L&amp;T Technology Services and Escorts Kubota have steadily increased the share of profits distributed to shareholders over five consecutive years.",
       "source": "Economic Times Markets",
@@ -142,16 +152,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Sebi's new CAS rules kick in December 7. Here's what F&amp;O traders should know",
-      "summary": "From December 7, expiring stock and index F&amp;O contracts will be settled using volume-weighted average prices (VWAP) calculated during the 3 pm–3:30 pm trading window, instead of closing auction prices.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
-      "published": "Sat, 05 Dec 2026 10:04:46 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T16:06:05.828273+00:00",
+      "chain_fetched_at_utc": "2026-12-07T17:31:23.694343+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T16:06:06.210299+00:00",
+      "chain_fetched_at_utc": "2026-12-07T17:31:24.012833+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T16:06:06.577829+00:00",
+      "chain_fetched_at_utc": "2026-12-07T17:31:24.509778+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
