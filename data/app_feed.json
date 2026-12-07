@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-07T21:00:13.651939+00:00",
+  "generated_at_utc": "2026-12-07T22:05:54.601021+00:00",
   "news": [
     {
       "headline": "India bonds track Treasuries higher, RBI cash infusion bets rise",
@@ -157,7 +157,7 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "TATASTEEL",
+      "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T21:00:26.513267+00:00",
+      "chain_fetched_at_utc": "2026-12-07T22:06:02.608493+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T21:00:27.102281+00:00",
+      "chain_fetched_at_utc": "2026-12-07T22:06:03.125890+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-07T21:00:27.709935+00:00",
+      "chain_fetched_at_utc": "2026-12-07T22:06:03.515504+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
