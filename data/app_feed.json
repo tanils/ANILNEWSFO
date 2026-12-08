@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-08T14:12:21.815776+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-08T15:51:27.129527+00:00",
   "news": [
     {
       "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
@@ -39,7 +39,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/articleshow/136533081.cms",
       "published": "Mon, 07 Dec 2026 20:11:43 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -82,6 +82,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "TATAMOTORS"
+    },
+    {
+      "headline": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
+      "summary": "Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
+      "published": "Tue, 08 Dec 2026 20:50:14 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
@@ -142,16 +152,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Karur Vysya Bank among 3 stocks that closed above VWAP",
-      "summary": "Three Nifty500 stocks, including Karur Vysya Bank, Onesource Specialty Pharma and Black Box, closed more than 2% above their respective volume weighted average prices (VWAP) on December 7. StockEdge's technical scan identified the stocks based on their closing prices relative to their volume-weighted average traded prices during the session.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/karur-vysya-bank-among-3-stocks-that-closed-above-vwap/slideshow/136547468.cms",
-      "published": "Tue, 08 Dec 2026 09:35:11 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-08T14:12:30.754036+00:00",
+      "chain_fetched_at_utc": "2026-12-08T15:51:38.226139+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-08T14:12:31.194579+00:00",
+      "chain_fetched_at_utc": "2026-12-08T15:51:38.605764+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-08T14:12:31.617203+00:00",
+      "chain_fetched_at_utc": "2026-12-08T15:51:39.088469+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
