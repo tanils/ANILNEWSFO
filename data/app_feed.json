@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-09T16:24:46.154724+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-09T18:20:13.044985+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-09T16:24:59.833974+00:00",
+      "chain_fetched_at_utc": "2026-12-09T18:20:22.902245+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-09T16:25:00.317630+00:00",
+      "chain_fetched_at_utc": "2026-12-09T18:20:23.294998+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-09T16:25:00.814821+00:00",
+      "chain_fetched_at_utc": "2026-12-09T18:20:23.650936+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
