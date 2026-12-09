@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-08T21:32:27.683985+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-09T01:28:01.187284+00:00",
   "news": [
     {
       "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
@@ -84,6 +84,16 @@
       "symbols": "TATAMOTORS"
     },
     {
+      "headline": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+      "summary": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+      "published": "Wed, 09 Dec 2026 06:21:02 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
       "summary": "Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.",
       "source": "Economic Times Markets",
@@ -142,22 +152,12 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Indian bonds rally alongside Treasuries as oil slips",
-      "summary": "Declining crude oil prices and stronger US Treasuries are boosting confidence in Indian government bonds. The benchmark 10-year bond yield is nearing a two-week low, igniting optimism among investors. As traders keenly await the Federal Reserve's policy announcement this Wednesday, several Indian states are set to auction approximately 320 billion rupees of bonds today, while New Delhi plans to introduce a new 10-year note on Friday.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
-      "published": "Tue, 08 Dec 2026 11:38:43 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "TATASTEEL",
+      "symbol": "INFY",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -167,13 +167,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-08T21:32:38.378167+00:00",
+      "chain_fetched_at_utc": "2026-12-09T01:28:09.226903+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BEL",
+      "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -183,13 +183,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-08T21:32:38.818930+00:00",
+      "chain_fetched_at_utc": "2026-12-09T01:28:09.585487+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "TATAPOWER",
+      "symbol": "ADANIPOWER",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-08T21:32:39.256614+00:00",
+      "chain_fetched_at_utc": "2026-12-09T01:28:10.023687+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
