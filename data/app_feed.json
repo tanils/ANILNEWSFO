@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-10T00:19:36.181783+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-10T05:57:25.539565+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -14,14 +14,24 @@
       "symbols": "BSE"
     },
     {
-      "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
-      "summary": "The Indian rupee closed at its strongest level in a week, influenced by foreign buying of local stocks. Dollar sales from foreign banks increased, aiding the rupee alongside lower oil prices below $90 per barrel. Policymakers are considering tax incentives to attract foreign investors to corporate debt. Meanwhile, Asian currencies traded mixed as the dollar index rose, ahead of the Federal Reserve's anticipated policy decision.",
+      "headline": "Indian bonds lose steam ahead of new 10-year supply",
+      "summary": "Indian government bonds saw an initial uptick but soon stabilized ahead of the anticipated 10-year bond auction. The benchmark yield for the 6.94% 2036 India bond climbed to 7.259%, highlighting previous two-week lows. Traders are exercising caution due to liquidity challenges and the Reserve Bank of India's absence of supportive measures.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms",
-      "published": "Tue, 08 Dec 2026 16:09:46 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
+      "published": "Thu, 10 Dec 2026 10:44:51 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "BSE"
+    },
+    {
+      "headline": "KKR’s Wood sees pig-in-a-python problem in private equity",
+      "summary": "KKR &amp; Co partner Alisa Wood highlighted the exit difficulties faced by private equity firms amid current market conditions. There are approximately 32,000 unrealized private equity-backed companies valued at around $4 trillion currently. Despite uncertainty in the macroeconomic environment, record levels of deal-making and capital raising have been observed recently. November marked a successful month for mergers and acquisitions, reaching the highest total since 1999.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms",
+      "published": "Thu, 10 Dec 2026 07:04:56 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BSE"
     },
     {
       "headline": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
@@ -39,7 +49,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
       "published": "Wed, 09 Dec 2026 11:14:17 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -49,29 +59,19 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
       "published": "Wed, 09 Dec 2026 10:00:10 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK"
     },
     {
       "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
       "summary": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remarkable surge of over threefold since GQG's entry in August 2023. Notably, twelve analysts still advocate for purchasing the stock, envisioning a rebound boosted by the anticipated rise in electricity tariffs, which could enhance Adani Power's profitability.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
       "published": "Tue, 08 Dec 2026 16:16:35 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "ADANIPOWER"
-    },
-    {
-      "headline": "Tata Motors among 5 stocks showing White Marubozu pattern",
-      "summary": "Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's White Marubozu bullish scanner on December 7, indicating strong buying momentum during the session.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
-      "published": "Mon, 07 Dec 2026 09:35:16 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "TATAMOTORS"
     },
     {
       "headline": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
@@ -99,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bat-sees-profit-growth-at-lower-end-of-target-as-taxes-inflation-bite/articleshow/136578089.cms",
       "published": "Wed, 09 Dec 2026 08:07:09 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -109,7 +109,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/junk-bond-investors-call-it-a-year-after-suffering-bruising-losses/articleshow/136577788.cms",
       "published": "Wed, 09 Dec 2026 07:58:34 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,7 +119,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
       "published": "Wed, 09 Dec 2026 07:35:08 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -129,14 +129,14 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
       "published": "Wed, 09 Dec 2026 06:21:02 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
       "summary": "Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
       "published": "Tue, 08 Dec 2026 20:50:14 +0530",
       "freshness": "recent",
@@ -144,11 +144,11 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Tesla-SpaceX mega-merger falls through after months of talks. What went wrong?",
-      "summary": "Tesla and SpaceX have abandoned merger talks after failing to agree on valuation and deal terms. The collapse raises questions about Tesla's standalone growth prospects and Musk's broader AI ambitions.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-mega-merger-falls-through-after-months-of-talks-what-went-wrong/slideshow/136562390.cms",
-      "published": "Tue, 08 Dec 2026 18:29:30 +0530",
+      "headline": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
+      "summary": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
+      "published": "Mon, 07 Dec 2026 18:17:06 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "HDFCBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BEL",
+      "price": 416.20001220703125,
+      "change_pct": 1.09,
+      "setup_quality_score": 51.13,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T00:19:47.767663+00:00",
+      "chain_fetched_at_utc": "2026-12-10T05:57:38.895859+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "SUNPHARMA",
+      "price": 1941.5,
+      "change_pct": 1.12,
+      "setup_quality_score": 46.68,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T00:19:48.224431+00:00",
+      "chain_fetched_at_utc": "2026-12-10T05:57:39.344537+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ADANIPOWER",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "ITC",
+      "price": 302.79998779296875,
+      "change_pct": 0.77,
+      "setup_quality_score": 46.16,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T00:19:48.823547+00:00",
+      "chain_fetched_at_utc": "2026-12-10T05:57:39.842588+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
