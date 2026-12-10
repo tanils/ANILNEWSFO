@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-10T21:19:23.276487+00:00",
+  "generated_at_utc": "2026-12-10T23:28:59.744190+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -157,7 +157,7 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "ADANIPOWER",
+      "symbol": "BEL",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -167,28 +167,12 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T21:19:34.646800+00:00",
+      "chain_fetched_at_utc": "2026-12-10T23:29:12.675321+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T21:19:35.056264+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
       "symbol": "HFCL",
       "price": NaN,
       "change_pct": NaN,
@@ -199,7 +183,23 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T21:19:35.475272+00:00",
+      "chain_fetched_at_utc": "2026-12-10T23:29:13.313937+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
+      "symbol": "ADANIPOWER",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-10T23:29:13.869983+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
