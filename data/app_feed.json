@@ -1,15 +1,15 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-10T05:57:25.539565+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-10T17:57:44.512221+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
       "summary": "SAT mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested crucial documents for its defense through India's Securities Appellate Tribunal. The firm asserts that these documents play a significant role in resolving the case.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms",
       "published": "Wed, 09 Dec 2026 11:44:27 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
@@ -22,6 +22,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "BSE"
+    },
+    {
+      "headline": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+      "summary": "In the letter, Tata Sons specifies that on November 30, its board has voted to move ahead and comply with the RBI's norms on November 30, but added that the resolution is subject to the outcome of a suit filed in the Bombay High Court by two of the Tata Trusts and shareholder approval in a general meeting.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
+      "published": "Thu, 10 Dec 2026 21:32:56 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "KKR’s Wood sees pig-in-a-python problem in private equity",
@@ -39,24 +49,14 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
       "published": "Wed, 09 Dec 2026 17:43:34 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
     {
-      "headline": "India bonds bolted in place as Fed decision looms",
-      "summary": "Indian government bond yields remained steady while traders anticipated the Federal Reserve's policy decision. The Reserve Bank of India recently raised rates, which affects market expectations. Elevated oil prices and upcoming bond auctions create cautious sentiment among investors. Central banks globally are tightening policies due to the US-Iran war's impact on inflation and fiscal pressures. The upcoming November CPI data will provide important insights into the domestic economic climate.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
-      "published": "Wed, 09 Dec 2026 11:14:17 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
       "summary": "Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
       "published": "Wed, 09 Dec 2026 10:00:10 +0530",
       "freshness": "recent",
@@ -74,12 +74,42 @@
       "symbols": "ADANIPOWER"
     },
     {
+      "headline": "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
+      "summary": "Venture capital firms Sequoia Capital and Peak XV Partners on Thursday sold shares of Indian brokerage Groww worth 23.12 billion rupees ($249.23 million) via block deals, according to data from BSE.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms",
+      "published": "Thu, 10 Dec 2026 21:03:47 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BSE"
+    },
+    {
+      "headline": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+      "summary": "A large state-run lender was seen bidding for dollars through most of the session, while foreign banks, which had been offering dollars in early trade, also turned buyers in the latter half, traders said.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms",
+      "published": "Thu, 10 Dec 2026 15:53:12 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
+      "summary": "Textile stocks have rallied up to 33% in a month, with Kitex Garments, Gokaldas Exports, Trident, Welspun Living and Indo Count Industries among the biggest gainers. The rally comes amid labour unrest in Bangladesh, order shifts to India and expectations of a five-year extension of the RoSCTL export incentive scheme.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms",
+      "published": "Thu, 10 Dec 2026 14:20:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
       "summary": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
       "published": "Wed, 09 Dec 2026 21:02:55 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -89,46 +119,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
       "published": "Wed, 09 Dec 2026 16:53:58 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "BAT sees profit growth at lower end of target as taxes, inflation bite",
-      "summary": "British American Tobacco is forecasting a profit growth of 4% to 6% for the current fiscal year. The company is facing challenges from rising costs and a decline in smoking rates globally. It will also implement a £1.5 billion share buyback program in the upcoming year. Demand for traditional cigarettes is decreasing, prompting a shift towards smokeless products like vapes and nicotine pouches.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bat-sees-profit-growth-at-lower-end-of-target-as-taxes-inflation-bite/articleshow/136578089.cms",
-      "published": "Wed, 09 Dec 2026 08:07:09 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Junk bond investors call it a year after suffering bruising losses",
-      "summary": "Investors are currently reluctant to engage in leveraged finance due to economic uncertainties. There has been a notable decline in the bonds of various telecom companies and airlines. The situation leads to increased risk premiums across both European and US markets, reflecting investor caution. Banks are also postponing risky corporate debt sales until next year to mitigate potential losses.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/junk-bond-investors-call-it-a-year-after-suffering-bruising-losses/articleshow/136577788.cms",
-      "published": "Wed, 09 Dec 2026 07:58:34 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
-      "summary": "The dollar continues to trade near a 21-month high ahead of the Federal Reserve's interest rate decision. Analysts expect a small rate hike, but the projections could influence currency movements significantly. The Japanese yen has slightly weakened against the dollar, while the euro remains stable. Additionally, the Reserve Bank of New Zealand has raised its cash rate, signaling potential future increases.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
-      "published": "Wed, 09 Dec 2026 07:35:08 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
-      "summary": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
-      "published": "Wed, 09 Dec 2026 06:21:02 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -144,12 +134,22 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Oyo's Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
-      "summary": "Oyo parent Prism's Rs 3,350-crore IPO opens December 11, with a price band of Rs 12-13 per share. Here's a look at key dates, valuation, financials and issue details.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
-      "published": "Mon, 07 Dec 2026 18:17:06 +0530",
-      "freshness": "recent",
+      "headline": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from both foreign and domestic institutional investors was noted during the fundraise process. The issue price was set at Rs 960 per share, reflecting a minor discount on the closing share price.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
+      "published": "Thu, 10 Dec 2026 23:06:57 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "SAT asks Sebi to share additional data sought by Jane Street",
+      "summary": "The Securities Appellate Tribunal has determined that the Securities and Exchange Board of India (Sebi) must furnish additional materials to Jane Street, the hedge fund. Jane Street claimed that crucial documents for its defence were withheld by Sebi, which priorly imposed a massive Rs 4,843 crore penalty on four of its entities.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms",
+      "published": "Thu, 10 Dec 2026 22:56:45 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -158,48 +158,48 @@
     {
       "rank": 1,
       "symbol": "BEL",
-      "price": 416.20001220703125,
-      "change_pct": 1.09,
-      "setup_quality_score": 51.13,
+      "price": 419.29998779296875,
+      "change_pct": 1.85,
+      "setup_quality_score": 56.2,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T05:57:38.895859+00:00",
+      "chain_fetched_at_utc": "2026-12-10T17:57:55.104259+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "SUNPHARMA",
-      "price": 1941.5,
-      "change_pct": 1.12,
-      "setup_quality_score": 46.68,
+      "symbol": "MARUTI",
+      "price": 13659.0,
+      "change_pct": 1.18,
+      "setup_quality_score": 46.77,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T05:57:39.344537+00:00",
+      "chain_fetched_at_utc": "2026-12-10T17:57:55.549826+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ITC",
-      "price": 302.79998779296875,
-      "change_pct": 0.77,
-      "setup_quality_score": 46.16,
+      "symbol": "TITAN",
+      "price": 4813.7001953125,
+      "change_pct": 1.01,
+      "setup_quality_score": 46.52,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-10T05:57:39.842588+00:00",
+      "chain_fetched_at_utc": "2026-12-10T17:57:56.018954+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
