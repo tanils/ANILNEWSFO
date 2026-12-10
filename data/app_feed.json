@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-09T23:40:50.122481+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-10T00:19:36.181783+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -157,6 +157,22 @@
   "fno_candidates": [
     {
       "rank": 1,
+      "symbol": "HDFCBANK",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-10T00:19:47.767663+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 2,
       "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
@@ -167,12 +183,12 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-09T23:40:59.859458+00:00",
+      "chain_fetched_at_utc": "2026-12-10T00:19:48.224431+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
-      "rank": 2,
+      "rank": 3,
       "symbol": "ADANIPOWER",
       "price": NaN,
       "change_pct": NaN,
@@ -183,23 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-09T23:41:00.270976+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
-      "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-09T23:41:00.722618+00:00",
+      "chain_fetched_at_utc": "2026-12-10T00:19:48.823547+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
