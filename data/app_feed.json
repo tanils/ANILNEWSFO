@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-11T02:51:34.168245+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-11T07:48:37.683639+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -19,7 +19,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
       "published": "Thu, 10 Dec 2026 10:44:51 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
@@ -34,19 +34,9 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "KKR’s Wood sees pig-in-a-python problem in private equity",
-      "summary": "KKR &amp; Co partner Alisa Wood highlighted the exit difficulties faced by private equity firms amid current market conditions. There are approximately 32,000 unrealized private equity-backed companies valued at around $4 trillion currently. Despite uncertainty in the macroeconomic environment, record levels of deal-making and capital raising have been observed recently. November marked a successful month for mergers and acquisitions, reaching the highest total since 1999.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms",
-      "published": "Thu, 10 Dec 2026 07:04:56 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BSE"
-    },
-    {
       "headline": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
       "summary": "Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
       "published": "Wed, 09 Dec 2026 17:43:34 +0530",
       "freshness": "recent",
@@ -64,14 +54,34 @@
       "symbols": "HDFCBANK"
     },
     {
-      "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
-      "summary": "In a significant market maneuver, GQG Partners Inc. offloaded close to 694 million shares of Adani Power for $1.35 billion, triggering a 5.5% decline in the stock’s value. This decline follows a remarkable surge of over threefold since GQG's entry in August 2023. Notably, twelve analysts still advocate for purchasing the stock, envisioning a rebound boosted by the anticipated rise in electricity tariffs, which could enhance Adani Power's profitability.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
-      "published": "Tue, 08 Dec 2026 16:16:35 +0530",
-      "freshness": "recent",
+      "headline": "India bonds ride Treasury rally before new 10-year sale",
+      "summary": "Rising US Treasury yields have positively impacted Indian government bonds on Friday morning as investors await the auction. The benchmark bond yield fell by 3 basis points, reflecting increased market optimism. Analysts suggest future demand for Indian debt may grow as the AI trade shifts. Upcoming inflation data will be crucial to understanding the Reserve Bank of India's rate trajectory.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-ride-treasury-rally-before-new-10-year-sale/articleshow/136645142.cms",
+      "published": "Fri, 11 Dec 2026 11:51:30 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "ADANIPOWER"
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Nasdaq readies for 23x7 digital trading",
+      "summary": "Nasdaq is preparing to introduce a new trading venue for tokenised equities in the coming year. This platform will be launched in collaboration with Bank of New York and cryptocurrency exchange Kraken. The anticipated debut is scheduled for the second quarter of next year. Nasdaq's acquisition of LeveL Markets earlier this year has facilitated this initiative. LeveL is known as an alternative trading system that operates outside of public exchanges.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-readies-for-23x7-digital-trading/articleshow/136642680.cms",
+      "published": "Fri, 11 Dec 2026 10:04:46 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
+      "published": "Fri, 11 Dec 2026 08:53:22 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "King dollar reigns as AI trade turns sour",
@@ -116,7 +126,7 @@
     {
       "headline": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
       "summary": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
       "published": "Wed, 09 Dec 2026 21:02:55 +0530",
       "freshness": "recent",
@@ -126,7 +136,7 @@
     {
       "headline": "Investors pile into Adani’s latest retail bond sale on first day",
       "summary": "Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher returns. The issue also offers Adani another opportunity to tap individual investors and diversify its funding sources, while adding momentum to India’s public corporate bond market.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
       "published": "Wed, 09 Dec 2026 16:53:58 +0530",
       "freshness": "recent",
@@ -142,64 +152,54 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold heads for weekly drop as Fed signals more rate hikes",
-      "summary": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
-      "published": "Fri, 11 Dec 2026 08:00:57 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BEL",
-      "price": 419.29998779296875,
-      "change_pct": 1.85,
-      "setup_quality_score": 56.03,
+      "symbol": "BSE",
+      "price": 4106.10009765625,
+      "change_pct": 1.66,
+      "setup_quality_score": 57.99,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T02:51:46.449138+00:00",
+      "chain_fetched_at_utc": "2026-12-11T07:48:45.383011+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "INDUSINDBK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "HDFCBANK",
+      "price": 866.25,
+      "change_pct": 1.43,
+      "setup_quality_score": 54.64,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T02:51:47.008786+00:00",
+      "chain_fetched_at_utc": "2026-12-11T07:48:45.738560+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BAJFINANCE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BEL",
+      "price": 420.75,
+      "change_pct": 0.35,
+      "setup_quality_score": 50.02,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T02:51:47.494279+00:00",
+      "chain_fetched_at_utc": "2026-12-11T07:48:46.118956+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
