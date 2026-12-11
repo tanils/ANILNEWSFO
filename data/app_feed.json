@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-11T07:48:37.683639+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-11T19:19:50.574807+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -14,14 +14,24 @@
       "symbols": "BSE"
     },
     {
-      "headline": "Indian bonds lose steam ahead of new 10-year supply",
-      "summary": "Indian government bonds saw an initial uptick but soon stabilized ahead of the anticipated 10-year bond auction. The benchmark yield for the 6.94% 2036 India bond climbed to 7.259%, highlighting previous two-week lows. Traders are exercising caution due to liquidity challenges and the Reserve Bank of India's absence of supportive measures.",
+      "headline": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
+      "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
-      "published": "Thu, 10 Dec 2026 10:44:51 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms",
+      "published": "Fri, 11 Dec 2026 17:50:43 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BSE"
+      "symbols": "AXISBANK, BSE"
+    },
+    {
+      "headline": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
+      "summary": "Ten Nifty stocks, including Tata Motors PV, Jio Financial Services, ITC, Infosys and HDFC Bank, have emerged as the benchmark's biggest laggards in 2026, declining up to 30%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
+      "published": "Fri, 11 Dec 2026 14:26:55 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "HDFCBANK, TATAMOTORS, INFY"
     },
     {
       "headline": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
@@ -29,7 +39,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
       "published": "Thu, 10 Dec 2026 21:32:56 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -54,6 +64,16 @@
       "symbols": "HDFCBANK"
     },
     {
+      "headline": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+      "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+      "published": "Fri, 11 Dec 2026 20:12:25 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "ADANIPOWER"
+    },
+    {
       "headline": "India bonds ride Treasury rally before new 10-year sale",
       "summary": "Rising US Treasury yields have positively impacted Indian government bonds on Friday morning as investors await the auction. The benchmark bond yield fell by 3 basis points, reflecting increased market optimism. Analysts suggest future demand for Indian debt may grow as the AI trade shifts. Upcoming inflation data will be crucial to understanding the Reserve Bank of India's rate trajectory.",
       "source": "Economic Times Markets",
@@ -74,7 +94,7 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "OYO IPO Allotment Live Updates: OYO's Rs 3,350 crore IPO opens for subscription. Check price band, valuation and other key details",
+      "headline": "OYO IPO Live Updates: OYO's Rs 3,350 crore IPO booked 40% on Day 1. Check price band, valuation and other key details",
       "summary": "",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
@@ -99,7 +119,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms",
       "published": "Thu, 10 Dec 2026 21:03:47 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
@@ -109,7 +129,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms",
       "published": "Thu, 10 Dec 2026 15:53:12 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms",
       "published": "Thu, 10 Dec 2026 14:20:07 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -132,74 +152,54 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Investors pile into Adani’s latest retail bond sale on first day",
-      "summary": "Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher returns. The issue also offers Adani another opportunity to tap individual investors and diversify its funding sources, while adding momentum to India’s public corporate bond market.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
-      "published": "Wed, 09 Dec 2026 16:53:58 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
-      "summary": "Analysts recommend five stocks for Wednesday, including Gabriel India, Voltas, LTM, Syngene and Bank of India. Technical breakouts, improving momentum and bullish indicators support these trading ideas, with specified entry levels, stop losses and upside targets.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
-      "published": "Tue, 08 Dec 2026 20:50:14 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BSE",
-      "price": 4106.10009765625,
-      "change_pct": 1.66,
-      "setup_quality_score": 57.99,
+      "symbol": "HDFCBANK",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T07:48:45.383011+00:00",
+      "chain_fetched_at_utc": "2026-12-11T19:19:59.480424+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HDFCBANK",
-      "price": 866.25,
-      "change_pct": 1.43,
-      "setup_quality_score": 54.64,
+      "symbol": "AXISBANK",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T07:48:45.738560+00:00",
+      "chain_fetched_at_utc": "2026-12-11T19:19:59.874426+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BEL",
-      "price": 420.75,
-      "change_pct": 0.35,
-      "setup_quality_score": 50.02,
+      "symbol": "INFY",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T07:48:46.118956+00:00",
+      "chain_fetched_at_utc": "2026-12-11T19:20:00.199585+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
