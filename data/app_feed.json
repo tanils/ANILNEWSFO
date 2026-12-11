@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-11T00:40:34.828465+00:00",
+  "generated_at_utc": "2026-12-11T01:57:43.773146+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -39,7 +39,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms",
       "published": "Thu, 10 Dec 2026 07:04:56 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
@@ -72,6 +72,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "ADANIPOWER"
+    },
+    {
+      "headline": "King dollar reigns as AI trade turns sour",
+      "summary": "The US dollar has soared to a 21-month high, driven by a global equities selloff and heightened inflation concerns. This year alone, the dollar has appreciated over 7%, outpacing currencies like the euro and pound. Investors are seeking safety, leading to declines in the Australian and New Zealand dollars. Additionally, speculations surrounding potential interest rate hikes by the Bank of Japan may further influence currency stability.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/king-dollar-reigns-as-ai-trade-turns-sour/articleshow/136640124.cms",
+      "published": "Fri, 11 Dec 2026 07:05:19 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
@@ -142,53 +152,11 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "SAT asks Sebi to share additional data sought by Jane Street",
-      "summary": "The Securities Appellate Tribunal has determined that the Securities and Exchange Board of India (Sebi) must furnish additional materials to Jane Street, the hedge fund. Jane Street claimed that crucial documents for its defence were withheld by Sebi, which priorly imposed a massive Rs 4,843 crore penalty on four of its entities.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms",
-      "published": "Thu, 10 Dec 2026 22:56:45 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T00:40:46.247741+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 2,
-      "symbol": "HFCL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T00:40:46.648257+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
       "symbol": "ADANIPOWER",
       "price": NaN,
       "change_pct": NaN,
@@ -199,7 +167,39 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T00:40:47.070496+00:00",
+      "chain_fetched_at_utc": "2026-12-11T01:57:52.023083+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 2,
+      "symbol": "HDFCBANK",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-11T01:57:52.391561+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
+      "symbol": "BEL",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-11T01:57:52.725311+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
