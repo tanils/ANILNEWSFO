@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-11T01:57:43.773146+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-11T02:51:34.168245+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -144,11 +144,11 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
-      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from both foreign and domestic institutional investors was noted during the fundraise process. The issue price was set at Rs 960 per share, reflecting a minor discount on the closing share price.",
+      "headline": "Gold heads for weekly drop as Fed signals more rate hikes",
+      "summary": "Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
-      "published": "Thu, 10 Dec 2026 23:06:57 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
+      "published": "Fri, 11 Dec 2026 08:00:57 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,23 +157,23 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "ADANIPOWER",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BEL",
+      "price": 419.29998779296875,
+      "change_pct": 1.85,
+      "setup_quality_score": 56.03,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T01:57:52.023083+00:00",
+      "chain_fetched_at_utc": "2026-12-11T02:51:46.449138+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HDFCBANK",
+      "symbol": "INDUSINDBK",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -183,13 +183,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T01:57:52.391561+00:00",
+      "chain_fetched_at_utc": "2026-12-11T02:51:47.008786+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BEL",
+      "symbol": "BAJFINANCE",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-11T01:57:52.725311+00:00",
+      "chain_fetched_at_utc": "2026-12-11T02:51:47.494279+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
