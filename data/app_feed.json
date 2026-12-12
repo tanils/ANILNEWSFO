@@ -1,18 +1,8 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-12T02:48:12.762656+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-12T07:52:08.400767+00:00",
   "news": [
-    {
-      "headline": "SAT orders Sebi to share additional documents with Jane Street",
-      "summary": "SAT mandated the Securities and Exchange Board of India to provide additional documents to Jane Street. This arises from allegations of market manipulation that led to the firm's temporary ban in July last year. Jane Street subsequently requested crucial documents for its defense through India's Securities Appellate Tribunal. The firm asserts that these documents play a significant role in resolving the case.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms",
-      "published": "Wed, 09 Dec 2026 11:44:27 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BSE"
-    },
     {
       "headline": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
       "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.",
@@ -54,14 +44,34 @@
       "symbols": "BSE"
     },
     {
-      "headline": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
-      "summary": "Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
-      "published": "Wed, 09 Dec 2026 10:00:10 +0530",
-      "freshness": "recent",
+      "headline": "Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week",
+      "summary": "After a week of losses, markets head into the next with Oracle and Micron earnings in focus. Investors will weigh cloud growth, data-centre funding, margins and order trends against worries over AI spending. Senators are set to question Commerce Secretary Howard Lutnick on export controls and oversight, while retail sales, producer prices, manufacturing, housing and consumer-company updates offer clues to economic strength and year-end sentiment.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms",
+      "published": "Sat, 12 Dec 2026 09:32:34 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "HDFCBANK"
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+      "summary": "European shares ended Friday at a two-week low, with the STOXX 600 down 0.64% on the day and 2% for the week, ending a two-week winning run. Energy and banking stocks weakened amid US inflation worries, while investors reassessed rate forecasts ahead of next week’s ECB meeting. Airlines advanced as oil prices and geopolitical risks eased; French politics and inflation data drew focus, while UK output was flat in October.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms",
+      "published": "Sat, 12 Dec 2026 09:29:39 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
+      "summary": "Gold prices rebounded on Friday as a weaker dollar and falling Treasury yields supported bullion. Prices recovered from a one-week low, but gold remained set for a 1.7% weekly decline. The Federal Reserve raised rates by 25 basis points and signalled further policy tightening next year. Dollar weakness and falling Treasury yields supported gold, while inflation sustained expectations of rate hikes.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms",
+      "published": "Sat, 12 Dec 2026 09:24:46 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
@@ -79,7 +89,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-ride-treasury-rally-before-new-10-year-sale/articleshow/136645142.cms",
       "published": "Fri, 11 Dec 2026 11:51:30 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -89,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-readies-for-23x7-digital-trading/articleshow/136642680.cms",
       "published": "Fri, 11 Dec 2026 10:04:46 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -99,7 +109,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
       "published": "Fri, 11 Dec 2026 08:53:22 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -136,19 +146,9 @@
     {
       "headline": "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
       "summary": "Textile stocks have rallied up to 33% in a month, with Kitex Garments, Gokaldas Exports, Trident, Welspun Living and Indo Count Industries among the biggest gainers. The rally comes amid labour unrest in Bangladesh, order shifts to India and expectations of a five-year extension of the RoSCTL export incentive scheme.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms",
       "published": "Thu, 10 Dec 2026 14:20:07 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
-      "summary": "The extension follows representations from merchant bankers highlighting challenges in implementing the SBU-related guidelines.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
-      "published": "Wed, 09 Dec 2026 21:02:55 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,38 +157,6 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "INFY",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-12T02:48:21.314423+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 2,
-      "symbol": "ADANIPOWER",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-12T02:48:21.728178+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
       "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
@@ -199,7 +167,39 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-12T02:48:22.238891+00:00",
+      "chain_fetched_at_utc": "2026-12-12T07:52:22.222013+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 2,
+      "symbol": "HDFCBANK",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-12T07:52:22.684250+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
+      "symbol": "INFY",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-12T07:52:23.256785+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
