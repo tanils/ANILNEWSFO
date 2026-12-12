@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-12T01:51:52.916774+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-12T02:48:12.762656+00:00",
   "news": [
     {
       "headline": "SAT orders Sebi to share additional documents with Jane Street",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-12T01:52:06.908213+00:00",
+      "chain_fetched_at_utc": "2026-12-12T02:48:21.314423+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,13 +183,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-12T01:52:07.325668+00:00",
+      "chain_fetched_at_utc": "2026-12-12T02:48:21.728178+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "HDFCBANK",
+      "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-12T01:52:07.755914+00:00",
+      "chain_fetched_at_utc": "2026-12-12T02:48:22.238891+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
