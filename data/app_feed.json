@@ -1,8 +1,48 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-14T05:54:54.284372+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-14T18:57:56.742941+00:00",
   "news": [
+    {
+      "headline": "India bonds gain as inflation print undershoots forecasts",
+      "summary": "Indian bonds rallied Monday after November inflation came in below forecasts, easing pressure for aggressive rate hikes. Traders expect the Reserve Bank to tighten by 25 basis points, not 50, over upcoming meetings. The benchmark 2036 bond yield fell nearly 2.5 basis points, and the new issue also declined. Lower oil prices and US Treasury yields lifted sentiment, while a banker sees scope for long-bond buying next month.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
+      "published": "Mon, 14 Dec 2026 18:21:19 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "India rupee hits two-week high as inflows blunt upbeat dollar",
+      "summary": "The rupee rose 0.26% to close at 92.18 per dollar Monday, after reaching a two-week high. Stock inflows and dollar sales supported it, while a stronger US dollar pressured peers. Oil below $90 a barrel lifted sentiment after retreating from October’s $118 peak. November inflation was forecast at 6.30%, potentially bolstering the RBI’s tightening stance; one-year forward yields fell to a three-week low as state banks absorbed dollar liquidity.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+      "published": "Mon, 14 Dec 2026 15:57:27 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
+      "summary": "Wall Street's main indexes climbed on Monday as technology and semiconductor shares rebounded from last week's declines. Investors revisited concerns over AI spending and financing ahead of results from Micron and Oracle. Tesla, Amazon, Alphabet, Micron and Broadcom gained, while Nvidia was nearly flat amid funding risks and export-control worries. Healthcare stocks slipped after Bristol Myers Squibb's blood thinner failed a trial, while banks bounced after ten consecutive losing sessions.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
+      "published": "Mon, 14 Dec 2026 20:09:52 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "India bonds tread water as market awaits CPI data",
+      "summary": "Indian bond yields were little changed on Monday as traders awaited November inflation figures for clues about the Reserve Bank of India’s next policy move. A poll put inflation at 6.30%, up from October’s 6.09%, reinforcing expectations of further tightening. After the RBI’s 50-basis-point increase, three major institutions projected a 6.50% terminal rate. Markets also monitored liquidity operations, rising overnight swap rates, weaker Brent, and shifting US Treasury yields.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
+      "published": "Mon, 14 Dec 2026 13:56:46 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "India rate swaps signal traders see end to RBI’s hiking cycle",
       "summary": "Indian traders expect that the RBI’s rate hike this month may signal a pause in tightening. Swaps spreads inverted at some maturities, as traders anticipate borrowing costs falling when inflation eases. RBI raised rates by half a percentage point, its biggest increase in over four years. Monday’s data may show November inflation at 6.3%, above the central bank’s inflation tolerance range.",
@@ -12,16 +52,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Stock Market Live Updates: Sensex falls over 200 points, Nifty below 25,900; PSU bank stocks drop",
-      "summary": "",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
-      "published": "Mon, 14 Dec 2026 07:09:21 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     },
     {
       "headline": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
@@ -34,24 +64,34 @@
       "symbols": "ICICIBANK"
     },
     {
-      "headline": "Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month",
-      "summary": "Five BSE 100 stocks, Apollo Hospitals, Axis Bank, Eicher Motors, InterGlobe Aviation and Marico, touched fresh 52-week highs on Friday as the Sensex rallied 765 points to close at 84,605, reflecting strong buying interest.",
+      "headline": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
+      "summary": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after finalizing its framework. The system could make trading transparent during the three-day gap between share allotment and listing, while safeguarding investors, supporting orderly markets, and preventing companies from using it to avoid going public.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eicher-motors-among-5-stocks-hitting-52-week-highs-and-rallying-up-to-9-in-a-month/slideshow/136655365.cms",
-      "published": "Fri, 11 Dec 2026 17:50:43 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
+      "published": "Mon, 14 Dec 2026 18:23:15 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "AXISBANK, BSE"
+      "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list",
-      "summary": "Ten Nifty stocks, including Tata Motors PV, Jio Financial Services, ITC, Infosys and HDFC Bank, have emerged as the benchmark's biggest laggards in 2026, declining up to 30%.",
+      "headline": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
+      "summary": "The rupee traded at 92.39 per dollar on Monday, with support from stock inflows and corporate demand. Foreign investors returned to Indian equities amid concerns over global technology trades and AI expectations. Goldman Sachs advised currency hedges, while equities’ appeal may bolster the rupee near term. Traders watched for central bank intervention and awaited November inflation data, forecast at 6.30%.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-laggards-of-2026-infosys-hdfc-bank-and-8-others-that-weighed-on-the-index-see-the-full-list/slideshow/136649745.cms",
-      "published": "Fri, 11 Dec 2026 14:26:55 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
+      "published": "Mon, 14 Dec 2026 13:57:31 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "HDFCBANK, TATAMOTORS, INFY"
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+      "summary": "SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations into evasion of minimum public shareholding rules.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
+      "published": "Mon, 14 Dec 2026 13:52:40 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "12 IPOs to track this week. Check price bands, issue sizes before subscription",
@@ -112,94 +152,54 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
-      "summary": "Gold prices rebounded on Friday as a weaker dollar and falling Treasury yields supported bullion. Prices recovered from a one-week low, but gold remained set for a 1.7% weekly decline. The Federal Reserve raised rates by 25 basis points and signalled further policy tightening next year. Dollar weakness and falling Treasury yields supported gold, while inflation sustained expectations of rate hikes.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms",
-      "published": "Sat, 12 Dec 2026 09:24:46 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
-      "summary": "GQG Partners sold a 0.84% stake in JSW Energy for Rs 713 crore, halving its holding to 0.84%. The sale follows a Rs 10,153-crore stake reduction in Adani Power, signalling further portfolio trimming in Indian equities.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
-      "published": "Fri, 11 Dec 2026 20:12:25 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "ADANIPOWER"
-    },
-    {
-      "headline": "Dollar firms as traders await slew of key central bank decisions",
-      "summary": "The dollar held close to a 21-month peak as markets braced for key central-bank decisions. Strong US activity, firm labour conditions, inflation concerns, safe-haven buying and technology investment supported the currency. The euro and pound slipped, while the yen remained near levels prompting intervention worries. Investors watched possible rate increases from the ECB, Bank of Japan and Bank of England; Australian sentiment improved, and New Zealand’s currency stayed weak.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
-      "published": "Mon, 14 Dec 2026 07:41:17 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
-      "summary": "SBI Research expects India’s 10-year government bond yield to ease to 7.1 per cent by December 2026. It forecasts a further decline to 6.75–7 per cent by March 2027, based on historical spreads. The current yield is around 7.23 per cent, versus 4.87 per cent for US Treasuries. However, additional Federal Reserve tightening could increase borrowing costs and inflationary pressure.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
-      "published": "Sun, 13 Dec 2026 11:31:25 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "SUNPHARMA",
-      "price": 1978.9000244140625,
-      "change_pct": 2.69,
-      "setup_quality_score": 55.67,
+      "symbol": "ADANIPOWER",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-14T05:55:02.785107+00:00",
+      "chain_fetched_at_utc": "2026-12-14T18:58:05.805630+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BAJAJFINSV",
-      "price": 1905.800048828125,
-      "change_pct": 2.19,
-      "setup_quality_score": 48.28,
+      "symbol": "BEL",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-14T05:55:03.108614+00:00",
+      "chain_fetched_at_utc": "2026-12-14T18:58:06.281170+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "M&M",
-      "price": 3508.699951171875,
-      "change_pct": 0.82,
-      "setup_quality_score": 46.23,
+      "symbol": "BSE",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-14T05:55:03.498833+00:00",
+      "chain_fetched_at_utc": "2026-12-14T18:58:06.810887+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
