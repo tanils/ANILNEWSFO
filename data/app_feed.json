@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-14T23:22:19.681716+00:00",
+  "generated_at_utc": "2026-12-15T02:37:40.354830+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -22,6 +22,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "BEL"
+    },
+    {
+      "headline": "Gold muted as rate-hike bets weigh; US inflation report in focus",
+      "summary": "Gold prices stayed subdued Tuesday as expectations of higher US interest rates pressured the non-yielding metal. Investors awaited the US producer price report, due at 1330 GMT, for direction. Fed official Alberto Musalem said rates should rise through spring after last week’s quarter-point hike. Markets expected rate increases from ECB and Bank of England. Silver, platinum and palladium slipped, while Norilsk Nickel forecast palladium shortages this year and next.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms",
+      "published": "Tue, 15 Dec 2026 07:30:59 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
@@ -62,6 +72,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "ICICIBANK"
+    },
+    {
+      "headline": "Dollar at one-year high; pressure ahead from central bank rate moves",
+      "summary": "The US dollar remained close to a one-year peak as markets awaited central-bank decisions and fresh economic data. The dollar index was at 105.93, while the yen weakened and the euro was little changed. Sterling, the Australian dollar and the New Zealand dollar edged lower, with the latter two hitting reported lows. Investors also weighed expected rate hikes, safe-haven demand, positioning and euro concerns as bitcoin and ether declined.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms",
+      "published": "Tue, 15 Dec 2026 07:32:11 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
@@ -109,7 +129,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
       "published": "Mon, 14 Dec 2026 07:29:47 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
       "published": "Mon, 14 Dec 2026 06:42:24 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -129,26 +149,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
       "published": "Mon, 14 Dec 2026 06:21:09 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week",
-      "summary": "After a week of losses, markets head into the next with Oracle and Micron earnings in focus. Investors will weigh cloud growth, data-centre funding, margins and order trends against worries over AI spending. Senators are set to question Commerce Secretary Howard Lutnick on export controls and oversight, while retail sales, producer prices, manufacturing, housing and consumer-company updates offer clues to economic strength and year-end sentiment.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms",
-      "published": "Sat, 12 Dec 2026 09:32:34 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
-      "summary": "European shares ended Friday at a two-week low, with the STOXX 600 down 0.64% on the day and 2% for the week, ending a two-week winning run. Energy and banking stocks weakened amid US inflation worries, while investors reassessed rate forecasts ahead of next week’s ECB meeting. Airlines advanced as oil prices and geopolitical risks eased; French politics and inflation data drew focus, while UK output was flat in October.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms",
-      "published": "Sat, 12 Dec 2026 09:29:39 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,23 +157,23 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "ICICIBANK",
+      "price": 1678.4000244140625,
+      "change_pct": 0.26,
+      "setup_quality_score": 52.89,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-14T23:22:28.342297+00:00",
+      "chain_fetched_at_utc": "2026-12-15T02:37:52.796450+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "ICICIBANK",
+      "symbol": "INDUSINDBK",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -183,23 +183,23 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-14T23:22:28.855601+00:00",
+      "chain_fetched_at_utc": "2026-12-15T02:37:53.260867+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "M&M",
+      "price": 3525.0,
+      "change_pct": 1.29,
+      "setup_quality_score": 46.94,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-14T23:22:29.395392+00:00",
+      "chain_fetched_at_utc": "2026-12-15T02:37:53.684925+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
