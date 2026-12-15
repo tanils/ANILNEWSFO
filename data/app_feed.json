@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-15T05:36:39.211520+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-15T06:59:34.566222+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -32,6 +32,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+      "summary": "Motilal Oswal’s ten-stock screen found October 2026 price-to-earnings ratios below each company’s ten-year average. India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the Sensex’s 8%. HDFC Bank, Hindustan Zinc and Britannia Industries scored minus 1.8 on valuation; the others were Nestle India, Hindustan Unilever, TCS, Asian Paints, Indian Oil, Infosys and Titan Company.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
+      "published": "Tue, 15 Dec 2026 11:49:22 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "HDFCBANK, INFY, BEL"
     },
     {
       "headline": "Central Bank of India among 3 stocks close crossing below VWAP",
@@ -142,64 +152,54 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Wall Street banks see more gains ahead for emerging-market bonds",
-      "summary": "Emerging-market bonds may outperform developed-market debt for a sixth straight year, extending their recent run of gains. Goldman Sachs projects a 10% return for local-currency debt in 2027, while Bank of America sees 11%. Through Friday, emerging-market bonds had gained 3.6% in 2026, as developed-market debt fell 3.4%. Investors point to durable growth, restrained inflation, sound fiscal positions and elevated policy rates.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
-      "published": "Mon, 14 Dec 2026 07:29:47 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "TCS",
-      "price": 2649.39990234375,
-      "change_pct": 1.33,
-      "setup_quality_score": 47.0,
+      "symbol": "HDFCBANK",
+      "price": 879.4000244140625,
+      "change_pct": 0.5,
+      "setup_quality_score": 53.25,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T05:36:48.798979+00:00",
+      "chain_fetched_at_utc": "2026-12-15T06:59:42.683335+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "PERSISTENT",
-      "price": 6411.5,
-      "change_pct": 0.79,
-      "setup_quality_score": 46.19,
+      "symbol": "TCS",
+      "price": 2663.5,
+      "change_pct": 1.87,
+      "setup_quality_score": 47.8,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T05:36:49.365931+00:00",
+      "chain_fetched_at_utc": "2026-12-15T06:59:42.988540+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "TITAN",
-      "price": 4799.7998046875,
-      "change_pct": 0.64,
-      "setup_quality_score": 45.96,
+      "symbol": "HCLTECH",
+      "price": 1533.300048828125,
+      "change_pct": 0.81,
+      "setup_quality_score": 46.22,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T05:36:50.035488+00:00",
+      "chain_fetched_at_utc": "2026-12-15T06:59:43.334299+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
