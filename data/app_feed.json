@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-15T12:13:06.630959+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-15T22:54:43.764453+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -9,7 +9,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
       "published": "Mon, 14 Dec 2026 18:21:19 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -22,6 +22,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
+    },
+    {
+      "headline": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+      "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales, bank account attachment, or arrest and detention. Separately, a Mumbai special court took cognisance of alleged non-compliance with Sebi’s earlier order for Rs 546.17 crore in refunds, plus interest, and a two-year market ban.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
+      "published": "Tue, 15 Dec 2026 20:21:50 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
@@ -69,7 +79,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
       "published": "Mon, 14 Dec 2026 20:09:52 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -86,10 +96,20 @@
     {
       "headline": "India rate swaps signal traders see end to RBI’s hiking cycle",
       "summary": "Indian traders expect that the RBI’s rate hike this month may signal a pause in tightening. Swaps spreads inverted at some maturities, as traders anticipate borrowing costs falling when inflation eases. RBI raised rates by half a percentage point, its biggest increase in over four years. Monday’s data may show November inflation at 6.3%, above the central bank’s inflation tolerance range.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
       "published": "Mon, 14 Dec 2026 08:29:18 +0530",
       "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+      "summary": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat accounts without linked trading accounts may close after seven inactive years, subject to safeguards. The proposals aim to align classifications, simplify compliance and reduce fraud risks. Public comments are due January 4; depository data will inform the recommendation.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
+      "published": "Tue, 15 Dec 2026 18:59:01 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
       "published": "Mon, 14 Dec 2026 18:23:15 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -132,74 +152,54 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-      "summary": "SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations into evasion of minimum public shareholding rules.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
-      "published": "Mon, 14 Dec 2026 13:52:40 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "12 IPOs to track this week. Check price bands, issue sizes before subscription",
-      "summary": "The primary market is set for a busy week with 12 IPOs, including Svatantra Microfin and Carlsberg India. Check issue sizes, price bands, subscription dates and lot sizes.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms",
-      "published": "Mon, 14 Dec 2026 10:47:19 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "LT",
-      "price": 4261.0,
-      "change_pct": 2.05,
-      "setup_quality_score": 56.8,
+      "symbol": "ADANIPORTS",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T12:13:15.067249+00:00",
+      "chain_fetched_at_utc": "2026-12-15T22:54:53.453042+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "SUNPHARMA",
-      "price": 2042.5999755859375,
-      "change_pct": 2.59,
-      "setup_quality_score": 55.69,
+      "symbol": "BSE",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T12:13:15.392915+00:00",
+      "chain_fetched_at_utc": "2026-12-15T22:54:53.904496+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BEL",
-      "price": 426.8999938964844,
-      "change_pct": 0.59,
-      "setup_quality_score": 48.38,
+      "symbol": "INFY",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T12:13:15.846572+00:00",
+      "chain_fetched_at_utc": "2026-12-15T22:54:54.254495+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
