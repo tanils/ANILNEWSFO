@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-15T04:02:20.077255+00:00",
+  "generated_at_utc": "2026-12-15T05:36:39.211520+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -19,6 +19,26 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
       "published": "Mon, 14 Dec 2026 15:57:27 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
+      "summary": "Indian bonds advanced on Tuesday, pushing the benchmark yield to its lowest level since late November. The rupee also gained after Donald Trump signed a trade agreement, although its tariff terms were not disclosed. The deal may bolster confidence, investment and currency stability. Investors tracked bank profit-taking, while softer oil prices eased inflation concerns; US Treasury yields hovered near 4.85%, swaps fell, and November inflation undershot forecasts.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
+      "published": "Tue, 15 Dec 2026 10:32:18 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Central Bank of India among 3 stocks close crossing below VWAP",
+      "summary": "Three Nifty500 stocks closed more than 2% below their respective volume-weighted average prices (VWAP) on December 14, signalling potential weakness, according to StockEdge technical scan data.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
+      "published": "Tue, 15 Dec 2026 09:18:28 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "BEL"
@@ -66,7 +86,7 @@
     {
       "headline": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
       "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026. Bharti Airtel, SBI and ICICI Bank led the list, creating billions in shareholder wealth.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
       "published": "Sat, 12 Dec 2026 15:20:34 +0530",
       "freshness": "recent",
@@ -119,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms",
       "published": "Mon, 14 Dec 2026 10:47:19 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -132,74 +152,54 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Tech turbulence set to fuel more volatility spikes in 2027",
-      "summary": "Markets could remain unusually composed even as investors worry about missing AI gains and question profitability. Low correlations among stocks in 2026 encouraged hedge funds to use dispersion trades, with shares beating indexes. Looking ahead, analysts see central-bank intervention limiting volatility bursts. BNP Paribas strategist Benedicte Lowe says support may influence responses to future shocks, while sector turbulence may not push the VIX to past-selloff levels.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
-      "published": "Mon, 14 Dec 2026 06:42:24 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
-      "summary": "Asian stocks rose Monday after US gains as investors awaited central-bank decisions and technology earnings. Three major central banks were expected to raise rates by 25 basis points this week. Oracle and Micron results, along with congressional testimony on Nvidia, could sway tech sentiment. Oil steadied after last week's decline; Treasury yields held and the dollar remained firm. Japan's manufacturing confidence reached its highest level since 1991.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
-      "published": "Mon, 14 Dec 2026 06:21:09 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "INDUSINDBK",
-      "price": 999.5,
-      "change_pct": 2.54,
-      "setup_quality_score": 48.81,
+      "symbol": "TCS",
+      "price": 2649.39990234375,
+      "change_pct": 1.33,
+      "setup_quality_score": 47.0,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T04:02:31.738683+00:00",
+      "chain_fetched_at_utc": "2026-12-15T05:36:48.798979+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HDFCBANK",
-      "price": 881.5999755859375,
-      "change_pct": 0.75,
-      "setup_quality_score": 46.12,
+      "symbol": "PERSISTENT",
+      "price": 6411.5,
+      "change_pct": 0.79,
+      "setup_quality_score": 46.19,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T04:02:32.174980+00:00",
+      "chain_fetched_at_utc": "2026-12-15T05:36:49.365931+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
       "symbol": "TITAN",
-      "price": 4803.2998046875,
-      "change_pct": 0.71,
-      "setup_quality_score": 46.06,
+      "price": 4799.7998046875,
+      "change_pct": 0.64,
+      "setup_quality_score": 45.96,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-15T04:02:32.608657+00:00",
+      "chain_fetched_at_utc": "2026-12-15T05:36:50.035488+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
