@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-16T14:12:43.721652+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-16T15:36:03.407617+00:00",
   "news": [
     {
       "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
@@ -49,7 +49,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
       "published": "Tue, 15 Dec 2026 20:21:50 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -66,7 +66,7 @@
     {
       "headline": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
       "summary": "Motilal Oswal’s ten-stock screen found October 2026 price-to-earnings ratios below each company’s ten-year average. India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the Sensex’s 8%. HDFC Bank, Hindustan Zinc and Britannia Industries scored minus 1.8 on valuation; the others were Nestle India, Hindustan Unilever, TCS, Asian Paints, Indian Oil, Infosys and Titan Company.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
       "published": "Tue, 15 Dec 2026 11:49:22 +0530",
       "freshness": "recent",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T14:12:58.919577+00:00",
+      "chain_fetched_at_utc": "2026-12-16T15:36:10.690330+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T14:12:59.386400+00:00",
+      "chain_fetched_at_utc": "2026-12-16T15:36:10.784595+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T14:12:59.879896+00:00",
+      "chain_fetched_at_utc": "2026-12-16T15:36:10.870599+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
