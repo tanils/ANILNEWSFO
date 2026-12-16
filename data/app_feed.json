@@ -1,8 +1,18 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-16T07:29:18.739040+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-16T14:12:43.721652+00:00",
   "news": [
+    {
+      "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
+      "summary": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than using its current accounting approach. HSBC expects its capital ratio and shareholder payouts to remain largely unchanged, while reporting dividends and market-value gains or losses instead of its share of BoCom profits.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
+      "published": "Wed, 16 Dec 2026 18:56:58 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
       "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research and assess suitability independently.",
@@ -44,17 +54,7 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
-      "summary": "Indian bonds advanced on Tuesday, pushing the benchmark yield to its lowest level since late November. The rupee also gained after Donald Trump signed a trade agreement, although its tariff terms were not disclosed. The deal may bolster confidence, investment and currency stability. Investors tracked bank profit-taking, while softer oil prices eased inflation concerns; US Treasury yields hovered near 4.85%, swaps fell, and November inflation undershot forecasts.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
-      "published": "Tue, 15 Dec 2026 10:32:18 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Stock Market Live Updates: Sensex tumbles over 800 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
+      "headline": "Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags",
       "summary": "",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
@@ -76,22 +76,12 @@
     {
       "headline": "Central Bank of India among 3 stocks close crossing below VWAP",
       "summary": "Three Nifty500 stocks closed more than 2% below their respective volume-weighted average prices (VWAP) on December 14, signalling potential weakness, according to StockEdge technical scan data.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
       "published": "Tue, 15 Dec 2026 09:18:28 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
-    },
-    {
-      "headline": "Gold muted as rate-hike bets weigh; US inflation report in focus",
-      "summary": "Gold prices stayed subdued Tuesday as expectations of higher US interest rates pressured the non-yielding metal. Investors awaited the US producer price report, due at 1330 GMT, for direction. Fed official Alberto Musalem said rates should rise through spring after last week’s quarter-point hike. Markets expected rate increases from ECB and Bank of England. Silver, platinum and palladium slipped, while Norilsk Nickel forecast palladium shortages this year and next.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms",
-      "published": "Tue, 15 Dec 2026 07:30:59 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "India rate swaps signal traders see end to RBI’s hiking cycle",
@@ -102,6 +92,36 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+      "summary": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a switch operation. The central bank reported prices ranging from 95.78 to 102.20 rupees, with shorter bonds priced at 100.12 to 101 rupees. The transaction spreads repayments as India prepares to borrow 16 trillion rupees this fiscal year.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
+      "published": "Wed, 16 Dec 2026 18:58:42 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Veritas Finance shares drop nearly 11 pc in market debut trade",
+      "summary": "Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE, it settled at Rs 312.80. BSE trading saw a low of Rs 308.50. The lender’s Rs 1,183.57-crore IPO was subscribed 1.06 times after bidding closed Friday.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
+      "published": "Wed, 16 Dec 2026 18:54:33 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL, BSE"
+    },
+    {
+      "headline": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+      "summary": "InCred Holdings shares ended higher on debut, recovering from an initial listing discount on both exchanges. The stock listed at Rs 129 on BSE and Rs 129.80 on NSE, below its Rs 130 issue price. It closed at Rs 139.70 on BSE and Rs 141.09 on NSE, rising 7.46 and 8.53 per cent respectively. The Rs 1,494-crore IPO was subscribed 4.41 times, with fresh shares and an offer for sale.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
+      "published": "Wed, 16 Dec 2026 18:51:47 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL, BSE"
     },
     {
       "headline": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
@@ -119,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
       "published": "Tue, 15 Dec 2026 18:59:01 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -129,26 +149,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
       "published": "Tue, 15 Dec 2026 17:22:16 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Dollar at one-year high; pressure ahead from central bank rate moves",
-      "summary": "The US dollar remained close to a one-year peak as markets awaited central-bank decisions and fresh economic data. The dollar index was at 105.93, while the yen weakened and the euro was little changed. Sterling, the Australian dollar and the New Zealand dollar edged lower, with the latter two hitting reported lows. Investors also weighed expected rate hikes, safe-haven demand, positioning and euro concerns as bitcoin and ether declined.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms",
-      "published": "Tue, 15 Dec 2026 07:32:11 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-      "summary": "SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations into evasion of minimum public shareholding rules.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
-      "published": "Mon, 14 Dec 2026 13:52:40 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -158,48 +158,48 @@
     {
       "rank": 1,
       "symbol": "LT",
-      "price": 4326.2998046875,
-      "change_pct": 1.53,
-      "setup_quality_score": 52.09,
+      "price": 4290.0,
+      "change_pct": 0.68,
+      "setup_quality_score": 56.82,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T07:29:28.219960+00:00",
+      "chain_fetched_at_utc": "2026-12-16T14:12:58.919577+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "INFY",
-      "price": 1119.5999755859375,
-      "change_pct": -3.82,
-      "setup_quality_score": 50.23,
+      "symbol": "HDFCBANK",
+      "price": 879.0,
+      "change_pct": 0.55,
+      "setup_quality_score": 54.83,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T07:29:28.623192+00:00",
+      "chain_fetched_at_utc": "2026-12-16T14:12:59.386400+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
       "symbol": "SUNPHARMA",
-      "price": 2059.699951171875,
-      "change_pct": 0.84,
-      "setup_quality_score": 48.5,
+      "price": 2084.300048828125,
+      "change_pct": 2.04,
+      "setup_quality_score": 49.26,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T07:29:29.166948+00:00",
+      "chain_fetched_at_utc": "2026-12-16T14:12:59.879896+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
