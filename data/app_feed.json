@@ -1,17 +1,27 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-16T04:31:05.760355+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-16T07:29:18.739040+00:00",
   "news": [
     {
-      "headline": "India bonds gain as inflation print undershoots forecasts",
-      "summary": "Indian bonds rallied Monday after November inflation came in below forecasts, easing pressure for aggressive rate hikes. Traders expect the Reserve Bank to tighten by 25 basis points, not 50, over upcoming meetings. The benchmark 2036 bond yield fell nearly 2.5 basis points, and the new issue also declined. Lower oil prices and US Treasury yields lifted sentiment, while a banker sees scope for long-bond buying next month.",
+      "headline": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
+      "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research and assess suitability independently.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
-      "published": "Mon, 14 Dec 2026 18:21:19 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
+      "published": "Wed, 16 Dec 2026 10:30:56 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "HDFCBANK, AXISBANK"
+    },
+    {
+      "headline": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+      "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits. Consumer and auto additions reflect earnings growth and expected domestic demand, while higher weights in Kotak Mahindra Bank and Axis Bank reinforce its bank preference.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+      "published": "Wed, 16 Dec 2026 10:04:30 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "AXISBANK"
     },
     {
       "headline": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
@@ -39,12 +49,12 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/articleshow/136746786.cms",
       "published": "Tue, 15 Dec 2026 10:32:18 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Stock Market Live Updates: Sensex tumbles over 700 pts, Nifty below 25,750; IT, PSU bank stocks bleed",
+      "headline": "Stock Market Live Updates: Sensex tumbles over 800 pts, Nifty below 25,700; IT, PSU bank stocks bleed",
       "summary": "",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
@@ -59,7 +69,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
       "published": "Tue, 15 Dec 2026 11:49:22 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK, INFY, BEL"
     },
@@ -79,16 +89,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms",
       "published": "Tue, 15 Dec 2026 07:30:59 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
-      "summary": "Wall Street's main indexes climbed on Monday as technology and semiconductor shares rebounded from last week's declines. Investors revisited concerns over AI spending and financing ahead of results from Micron and Oracle. Tesla, Amazon, Alphabet, Micron and Broadcom gained, while Nvidia was nearly flat amid funding risks and export-control worries. Healthcare stocks slipped after Bristol Myers Squibb's blood thinner failed a trial, while banks bounced after ten consecutive losing sessions.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
-      "published": "Mon, 14 Dec 2026 20:09:52 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -144,11 +144,11 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
-      "summary": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after finalizing its framework. The system could make trading transparent during the three-day gap between share allotment and listing, while safeguarding investors, supporting orderly markets, and preventing companies from using it to avoid going public.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
-      "published": "Mon, 14 Dec 2026 18:23:15 +0530",
+      "headline": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+      "summary": "SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations into evasion of minimum public shareholding rules.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
+      "published": "Mon, 14 Dec 2026 13:52:40 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "INFY",
-      "price": 1126.5999755859375,
-      "change_pct": -3.22,
-      "setup_quality_score": 49.33,
+      "symbol": "LT",
+      "price": 4326.2998046875,
+      "change_pct": 1.53,
+      "setup_quality_score": 52.09,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T04:31:16.998001+00:00",
+      "chain_fetched_at_utc": "2026-12-16T07:29:28.219960+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "LT",
-      "price": 4313.7001953125,
-      "change_pct": 1.24,
-      "setup_quality_score": 46.86,
+      "symbol": "INFY",
+      "price": 1119.5999755859375,
+      "change_pct": -3.82,
+      "setup_quality_score": 50.23,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T04:31:17.392055+00:00",
+      "chain_fetched_at_utc": "2026-12-16T07:29:28.623192+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "KOTAKBANK",
-      "price": 519.0,
-      "change_pct": 0.54,
-      "setup_quality_score": 45.81,
+      "symbol": "SUNPHARMA",
+      "price": 2059.699951171875,
+      "change_pct": 0.84,
+      "setup_quality_score": 48.5,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T04:31:17.801033+00:00",
+      "chain_fetched_at_utc": "2026-12-16T07:29:29.166948+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
