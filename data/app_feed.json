@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-16T02:37:36.724468+00:00",
+  "generated_at_utc": "2026-12-16T03:11:48.920412+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -94,22 +94,22 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "India bonds tread water as market awaits CPI data",
-      "summary": "Indian bond yields were little changed on Monday as traders awaited November inflation figures for clues about the Reserve Bank of India’s next policy move. A poll put inflation at 6.30%, up from October’s 6.09%, reinforcing expectations of further tightening. After the RBI’s 50-basis-point increase, three major institutions projected a 6.50% terminal rate. Markets also monitored liquidity operations, rising overnight swap rates, weaker Brent, and shifting US Treasury yields.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
-      "published": "Mon, 14 Dec 2026 13:56:46 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "India rate swaps signal traders see end to RBI’s hiking cycle",
       "summary": "Indian traders expect that the RBI’s rate hike this month may signal a pause in tightening. Swaps spreads inverted at some maturities, as traders anticipate borrowing costs falling when inflation eases. RBI raised rates by half a percentage point, its biggest increase in over four years. Monday’s data may show November inflation at 6.3%, above the central bank’s inflation tolerance range.",
       "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
       "published": "Mon, 14 Dec 2026 08:29:18 +0530",
       "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
+      "summary": "Nvidia shares fell Tuesday as reports about CEO Jensen Huang’s conduct and ongoing investigations unsettled investors. The stock closed at $119.18, roughly half its October peak. Lawmakers intensified scrutiny, while export restrictions and control concerns added uncertainty. After delaying its filing, Nvidia submitted the report; analysts still anticipate revenue and profit growth, with some investors viewing the valuation as attractive.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+      "published": "Wed, 16 Dec 2026 08:21:37 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T02:37:48.017651+00:00",
+      "chain_fetched_at_utc": "2026-12-16T03:11:59.079777+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T02:37:48.525220+00:00",
+      "chain_fetched_at_utc": "2026-12-16T03:11:59.498954+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T02:37:49.076807+00:00",
+      "chain_fetched_at_utc": "2026-12-16T03:11:59.886941+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
