@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-16T00:40:40.044245+00:00",
+  "generated_at_utc": "2026-12-16T01:31:31.549396+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -20,6 +20,16 @@
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
       "published": "Mon, 14 Dec 2026 15:57:27 +0530",
       "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
+      "summary": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares. The S&amp;P 500 neared erasing gains, while Nasdaq stayed below its October peak. Treasury yields hovered near 4.82%, oil below $76, and investors awaited retail sales. Fed officials signaled hikes as banks in Europe, Britain and Japan faced increases.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
+      "published": "Wed, 16 Dec 2026 06:16:57 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -142,22 +152,12 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
-      "summary": "The rupee traded at 92.39 per dollar on Monday, with support from stock inflows and corporate demand. Foreign investors returned to Indian equities amid concerns over global technology trades and AI expectations. Goldman Sachs advised currency hedges, while equities’ appeal may bolster the rupee near term. Traders watched for central bank intervention and awaited November inflation data, forecast at 6.30%.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
-      "published": "Mon, 14 Dec 2026 13:57:31 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "ADANIPORTS",
+      "symbol": "BEL",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -167,28 +167,12 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T00:40:50.382875+00:00",
+      "chain_fetched_at_utc": "2026-12-16T01:31:41.852020+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "INFY",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T00:40:50.947753+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
       "symbol": "HDFCBANK",
       "price": NaN,
       "change_pct": NaN,
@@ -199,7 +183,23 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T00:40:51.349965+00:00",
+      "chain_fetched_at_utc": "2026-12-16T01:31:42.338503+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
+      "symbol": "INFY",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-16T01:31:42.886006+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
