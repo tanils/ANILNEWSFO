@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-16T19:06:24.470874+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-16T19:36:19.222352+00:00",
   "news": [
     {
       "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
@@ -157,6 +157,22 @@
   "fno_candidates": [
     {
       "rank": 1,
+      "symbol": "HDFCBANK",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-16T19:36:30.955527+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 2,
       "symbol": "LUPIN",
       "price": NaN,
       "change_pct": NaN,
@@ -167,29 +183,13 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T19:06:34.200649+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 2,
-      "symbol": "AXISBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T19:06:34.559511+00:00",
+      "chain_fetched_at_utc": "2026-12-16T19:36:31.394814+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BEL",
+      "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T19:06:34.894734+00:00",
+      "chain_fetched_at_utc": "2026-12-16T19:36:31.951729+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
