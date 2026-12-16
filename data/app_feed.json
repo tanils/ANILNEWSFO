@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-16T03:54:55.822211+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-16T04:31:05.760355+00:00",
   "news": [
     {
       "headline": "India bonds gain as inflation print undershoots forecasts",
@@ -9,16 +9,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
       "published": "Mon, 14 Dec 2026 18:21:19 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
-    },
-    {
-      "headline": "India rupee hits two-week high as inflows blunt upbeat dollar",
-      "summary": "The rupee rose 0.26% to close at 92.18 per dollar Monday, after reaching a two-week high. Stock inflows and dollar sales supported it, while a stronger US dollar pressured peers. Oil below $90 a barrel lifted sentiment after retreating from October’s $118 peak. November inflation was forecast at 6.30%, potentially bolstering the RBI’s tightening stance; one-year forward yields fell to a three-week low as state banks absorbed dollar liquidity.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
-      "published": "Mon, 14 Dec 2026 15:57:27 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
@@ -52,6 +42,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Stock Market Live Updates: Sensex tumbles over 700 pts, Nifty below 25,750; IT, PSU bank stocks bleed",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+      "published": "Wed, 16 Dec 2026 07:03:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
     },
     {
       "headline": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BSE",
-      "price": 4060.89990234375,
-      "change_pct": 0.02,
-      "setup_quality_score": 49.53,
+      "symbol": "INFY",
+      "price": 1126.5999755859375,
+      "change_pct": -3.22,
+      "setup_quality_score": 49.33,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T03:55:05.385652+00:00",
+      "chain_fetched_at_utc": "2026-12-16T04:31:16.998001+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "INFY",
-      "price": 1143.0,
-      "change_pct": -1.81,
-      "setup_quality_score": 47.22,
+      "symbol": "LT",
+      "price": 4313.7001953125,
+      "change_pct": 1.24,
+      "setup_quality_score": 46.86,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T03:55:05.735530+00:00",
+      "chain_fetched_at_utc": "2026-12-16T04:31:17.392055+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "LT",
-      "price": 4275.10009765625,
-      "change_pct": 0.33,
-      "setup_quality_score": 45.5,
+      "symbol": "KOTAKBANK",
+      "price": 519.0,
+      "change_pct": 0.54,
+      "setup_quality_score": 45.81,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-16T03:55:06.210679+00:00",
+      "chain_fetched_at_utc": "2026-12-16T04:31:17.801033+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
