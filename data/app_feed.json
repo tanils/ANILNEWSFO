@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-17T15:20:38.477457+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-17T16:00:27.317304+00:00",
   "news": [
     {
       "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
@@ -10,6 +10,16 @@
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
       "published": "Wed, 16 Dec 2026 18:56:58 +0530",
       "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
+      "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its manager and four executives paid Rs 15 lakh over alleged approval-rule breaches in overseas AIF investment via an Indian acquisition vehicle.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
+      "published": "Thu, 17 Dec 2026 21:03:25 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -42,16 +52,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Why US stocks are rising: Nasdaq, S&amp;P 500 surge 1% at open as chip stocks extend rally",
-      "summary": "US stocks opened higher on Thursday as a rally in semiconductor shares extended for a second session following a recent selloff. The Dow Jones, S&amp;P 500 and Nasdaq gained at the opening bell, while investors monitored US Commerce Secretary Howard Lutnick's ongoing testimony before the Senate Banking Committee.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms",
-      "published": "Thu, 17 Dec 2026 20:09:21 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     },
     {
       "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T15:20:53.327126+00:00",
+      "chain_fetched_at_utc": "2026-12-17T16:00:40.319651+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T15:20:53.748702+00:00",
+      "chain_fetched_at_utc": "2026-12-17T16:00:40.859336+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T15:20:54.486045+00:00",
+      "chain_fetched_at_utc": "2026-12-17T16:00:41.454525+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
