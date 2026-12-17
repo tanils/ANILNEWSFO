@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-17T13:43:47.142449+00:00",
+  "generated_at_utc": "2026-12-17T14:37:00.753460+00:00",
   "news": [
     {
       "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T13:44:01.681082+00:00",
+      "chain_fetched_at_utc": "2026-12-17T14:37:10.151068+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T13:44:02.160489+00:00",
+      "chain_fetched_at_utc": "2026-12-17T14:37:10.645053+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T13:44:02.655887+00:00",
+      "chain_fetched_at_utc": "2026-12-17T14:37:11.012793+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
