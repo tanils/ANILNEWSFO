@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-17T11:54:21.932495+00:00",
+  "generated_at_utc": "2026-12-17T13:43:47.142449+00:00",
   "news": [
     {
       "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
@@ -9,14 +9,14 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
       "published": "Wed, 16 Dec 2026 18:56:58 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
       "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research and assess suitability independently.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
       "published": "Wed, 16 Dec 2026 10:30:56 +0530",
       "freshness": "recent",
@@ -26,7 +26,7 @@
     {
       "headline": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
       "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits. Consumer and auto additions reflect earnings growth and expected domestic demand, while higher weights in Kotak Mahindra Bank and Axis Bank reinforce its bank preference.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
       "published": "Wed, 16 Dec 2026 10:04:30 +0530",
       "freshness": "recent",
@@ -94,6 +94,16 @@
       "symbols": "BEL"
     },
     {
+      "headline": "How the Government of India’s top 10 stock holdings performed in 2026 so far",
+      "summary": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank leads the top 10 with 29.54% gains in 2026.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms",
+      "published": "Thu, 17 Dec 2026 18:17:06 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
       "summary": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore—about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and Rs 49,500 crore, respectively. Hindustan Unilever, Bandhan Bank, SBI Cards, Berger Paints, Asian Paints, Shree Cement, and Aditya Birla Fashion rounded out the ten biggest eroders.",
       "source": "Economic Times Markets",
@@ -119,7 +129,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
       "published": "Wed, 16 Dec 2026 18:58:42 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -129,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
       "published": "Wed, 16 Dec 2026 18:54:33 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL, BSE"
     },
@@ -139,19 +149,9 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
       "published": "Wed, 16 Dec 2026 18:51:47 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "BEL, BSE"
-    },
-    {
-      "headline": "Sebi proposes uniform dormancy rules for demat, trading accounts",
-      "summary": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat accounts without linked trading accounts may close after seven inactive years, subject to safeguards. The proposals aim to align classifications, simplify compliance and reduce fraud risks. Public comments are due January 4; depository data will inform the recommendation.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
-      "published": "Tue, 15 Dec 2026 18:59:01 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
+      "symbols": "BEL, BSE"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T11:54:28.369624+00:00",
+      "chain_fetched_at_utc": "2026-12-17T13:44:01.681082+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T11:54:28.460057+00:00",
+      "chain_fetched_at_utc": "2026-12-17T13:44:02.160489+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T11:54:28.574938+00:00",
+      "chain_fetched_at_utc": "2026-12-17T13:44:02.655887+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
