@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-18T10:46:03.778639+00:00",
+  "generated_at_utc": "2026-12-18T11:36:28.124187+00:00",
   "news": [
     {
       "headline": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T10:46:11.379607+00:00",
+      "chain_fetched_at_utc": "2026-12-18T11:36:39.083494+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T10:46:11.740182+00:00",
+      "chain_fetched_at_utc": "2026-12-18T11:36:39.818867+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T10:46:12.094770+00:00",
+      "chain_fetched_at_utc": "2026-12-18T11:36:40.206170+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
