@@ -1,8 +1,18 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-18T11:36:28.124187+00:00",
+  "generated_at_utc": "2026-12-18T13:19:18.975337+00:00",
   "news": [
+    {
+      "headline": "India bonds end week flat as oil spike spooks bulls",
+      "summary": "Indian bonds lost Friday's gains as crude prices reignited inflation concerns and weakened demand. Brent rose 4.9% amid supply fears after tanker attacks in the Middle East during the US-Iran war. November inflation reached 6.17%, above the RBI's band, reviving expectations of another rate hike. Banking liquidity deficit exceeded 3 trillion rupees as RBI continued repo funding. Overnight swaps were subdued, with benchmark rates closing lower.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
+      "published": "Fri, 18 Dec 2026 18:21:28 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
       "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its manager and four executives paid Rs 15 lakh over alleged approval-rule breaches in overseas AIF investment via an Indian acquisition vehicle.",
@@ -42,6 +52,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Rupee slips to one-week low on dollar rally, debt outflows",
+      "summary": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rates by 50 basis points, while inflation remained above its 4% goal for six months. Meanwhile, reserves slipped below $700 billion and one-year forward yields eased.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
+      "published": "Fri, 18 Dec 2026 16:39:55 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
     },
     {
       "headline": "Gold poised for second weekly fall as Fed rate concerns loom",
@@ -132,26 +152,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "How the Government of India’s top 10 stock holdings performed in 2026 so far",
-      "summary": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank leads the top 10 with 29.54% gains in 2026.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms",
-      "published": "Thu, 17 Dec 2026 18:17:06 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
-      "summary": "Between 2021 and 2026, companies erased Rs 9.2 lakh crore—about 7% of the wealth created. TCS led the losses, shedding Rs 1.172 lakh crore as its total-return CAGR fell to minus 2%. Adani Green and Adani Total Gas lost Rs 53,000 crore and Rs 49,500 crore, respectively. Hindustan Unilever, Bandhan Bank, SBI Cards, Berger Paints, Asian Paints, Shree Cement, and Aditya Birla Fashion rounded out the ten biggest eroders.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
-      "published": "Thu, 17 Dec 2026 10:09:31 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T11:36:39.083494+00:00",
+      "chain_fetched_at_utc": "2026-12-18T13:19:31.807460+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T11:36:39.818867+00:00",
+      "chain_fetched_at_utc": "2026-12-18T13:19:32.213077+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T11:36:40.206170+00:00",
+      "chain_fetched_at_utc": "2026-12-18T13:19:32.700860+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
