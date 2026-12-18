@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-18T15:17:08.896665+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-18T15:55:48.368760+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -19,7 +19,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
       "published": "Thu, 17 Dec 2026 21:03:25 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T15:17:20.032024+00:00",
+      "chain_fetched_at_utc": "2026-12-18T15:55:59.865397+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T15:17:20.418780+00:00",
+      "chain_fetched_at_utc": "2026-12-18T15:56:00.341602+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T15:17:20.779416+00:00",
+      "chain_fetched_at_utc": "2026-12-18T15:56:00.829347+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
