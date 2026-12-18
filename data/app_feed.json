@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-18T14:24:10.310479+00:00",
+  "generated_at_utc": "2026-12-18T15:17:08.896665+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -42,16 +42,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "AXISBANK"
-    },
-    {
-      "headline": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
-      "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales, bank account attachment, or arrest and detention. Separately, a Mumbai special court took cognisance of alleged non-compliance with Sebi’s earlier order for Rs 546.17 crore in refunds, plus interest, and a two-year market ban.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
-      "published": "Tue, 15 Dec 2026 20:21:50 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Rupee slips to one-week low on dollar rally, debt outflows",
@@ -124,6 +114,16 @@
       "symbols": "BEL"
     },
     {
+      "headline": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
+      "summary": "Sebi introduced a common advertising code requiring prior approval for celebrity-led promotions by regulated entities. Celebrities must clarify their appearance promotes a brand, not investment advice, recommendations, endorsements, or assurances. Advertisements require standard risk warnings, performance disclaimers, visible text and audible warnings in audiovisual promotions. The code takes effect April 8, 2027, while entities must report advertisements within three working days.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
+      "published": "Fri, 18 Dec 2026 19:56:55 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "India bonds sink further on oil spike, supply glut",
       "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. November inflation hit 6.17%, above the Reserve Bank of India's target band for a second month. Cash outflows widened the banking liquidity deficit; one private-bank trader expected the 10-year yield at 7.25%-7.30% near year-end, while swap rates were mixed.",
       "source": "Economic Times Markets",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T14:24:18.228183+00:00",
+      "chain_fetched_at_utc": "2026-12-18T15:17:20.032024+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T14:24:18.635344+00:00",
+      "chain_fetched_at_utc": "2026-12-18T15:17:20.418780+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T14:24:19.019226+00:00",
+      "chain_fetched_at_utc": "2026-12-18T15:17:20.779416+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
