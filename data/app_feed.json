@@ -1,18 +1,8 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-17T19:59:48.005851+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-18T09:24:50.481009+00:00",
   "news": [
-    {
-      "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake",
-      "summary": "HSBC plans to cut its reported equity by $8.5 billion after changing how it accounts for its 16% stake in BoCom. From January 1, 2027, the bank will value the holding at market prices rather than using its current accounting approach. HSBC expects its capital ratio and shareholder payouts to remain largely unchanged, while reporting dividends and market-value gains or losses instead of its share of BoCom profits.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms",
-      "published": "Wed, 16 Dec 2026 18:56:58 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
     {
       "headline": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
       "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its manager and four executives paid Rs 15 lakh over alleged approval-rule breaches in overseas AIF investment via an Indian acquisition vehicle.",
@@ -54,12 +44,42 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Gold poised for second weekly fall as Fed rate concerns loom",
+      "summary": "Gold fell Friday, extending weekly losses as inflation raised expectations for more Federal Reserve rate hikes. Spot prices declined as traders put the odds of a January US increase at 84% after jobless claims fell. Beth Hammack backed tightening, while claims data suggested payrolls could rebound after November’s surprise drop. The ECB raised rates, the Bank of England held steady, and platinum and palladium were set for weekly gains.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
+      "published": "Fri, 18 Dec 2026 07:35:46 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "summary": "The yen remained close to a four-month low as investors waited for the Bank of Japan’s policy announcement, with an expected rate increase drawing attention to future guidance. The dollar index extended its gains to an eighth week amid expectations of tighter Federal Reserve policy and safe-haven demand. Meanwhile, the euro and sterling fell after rate decisions, and the Australian and New Zealand dollars, bitcoin, and ether also weakened.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
+      "published": "Fri, 18 Dec 2026 07:33:18 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Bank of England holds rates, says February hike ‘possible’",
+      "summary": "Bank of England held rates at 4% after data this week reduced pressure for hikes. Governor Andrew Bailey said policymakers might raise rates in February, prompting markets to shift expectations. The bank cut its forecast for next year's peak inflation to 4%, citing fuel costs. Members debated wage and price pressures, while energy prices declined and inflation remained above target.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms",
+      "published": "Fri, 18 Dec 2026 07:30:22 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
       "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
       "published": "Thu, 17 Dec 2026 11:17:44 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -69,7 +89,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
       "published": "Thu, 17 Dec 2026 09:06:10 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK"
     },
@@ -84,24 +104,34 @@
       "symbols": "BEL"
     },
     {
-      "headline": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
-      "summary": "Motilal Oswal’s ten-stock screen found October 2026 price-to-earnings ratios below each company’s ten-year average. India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the Sensex’s 8%. HDFC Bank, Hindustan Zinc and Britannia Industries scored minus 1.8 on valuation; the others were Nestle India, Hindustan Unilever, TCS, Asian Paints, Indian Oil, Infosys and Titan Company.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
-      "published": "Tue, 15 Dec 2026 11:49:22 +0530",
-      "freshness": "recent",
+      "headline": "India bonds sink further on oil spike, supply glut",
+      "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. November inflation hit 6.17%, above the Reserve Bank of India's target band for a second month. Cash outflows widened the banking liquidity deficit; one private-bank trader expected the 10-year yield at 7.25%-7.30% near year-end, while swap rates were mixed.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+      "published": "Fri, 18 Dec 2026 11:42:28 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "HDFCBANK, INFY, BEL"
+      "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Central Bank of India among 3 stocks close crossing below VWAP",
-      "summary": "Three Nifty500 stocks closed more than 2% below their respective volume-weighted average prices (VWAP) on December 14, signalling potential weakness, according to StockEdge technical scan data.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
-      "published": "Tue, 15 Dec 2026 09:18:28 +0530",
-      "freshness": "recent",
+      "headline": "ECB raises interest rates again under ‘cloud of uncertainty’",
+      "summary": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on Thursday. The move aimed to curb inflation, which reached 4% this autumn amid energy costs and conflict in the Middle East. Christine Lagarde said inflation risks remained to the upside but had become more balanced amid uncertainty. She said policymakers would not commit to a rate path, as wage demands could reinforce price pressures.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
+      "published": "Fri, 18 Dec 2026 07:06:08 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
+      "summary": "Asian shares advanced as AI optimism followed gains in US tech stocks. Nvidia rose after Lutnick defended diversion handling, while Micron fell as its revenue forecast disappointed investors. The yen held near 161.50 per dollar ahead of Friday’s expected Bank of Japan rate increase. Oil hovered near $81; Treasury yields steadied as November housing starts and permits declined. Strategists anticipated year-end equity buying ahead of options expiry and thinner trading.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
+      "published": "Fri, 18 Dec 2026 06:18:11 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "How the Government of India’s top 10 stock holdings performed in 2026 so far",
@@ -119,87 +149,57 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
       "published": "Thu, 17 Dec 2026 10:09:31 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Market Trading Guide: Lupin, Allied Blenders among 5 stocks to buy on Thursday for strong returns",
-      "summary": "Indian equities corrected sharply amid global risk aversion, technology stock weakness, inflation concerns and monetary tightening fears. Against this uncertain backdrop, analysts recommend five stocks for Thursday, including Lupin, Allied Blenders, Lotus Developers, Swan Corp and Britannia, with specified targets and stop-loss levels.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
-      "published": "Wed, 16 Dec 2026 21:31:21 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "LUPIN"
-    },
-    {
-      "headline": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
-      "summary": "The government repurchased 1.25 trillion rupees of bonds due in 2027-28 from the Reserve Bank of India, then issued 1.28 trillion rupees in longer-term securities maturing in 2036 and 2039 through a switch operation. The central bank reported prices ranging from 95.78 to 102.20 rupees, with shorter bonds priced at 100.12 to 101 rupees. The transaction spreads repayments as India prepares to borrow 16 trillion rupees this fiscal year.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms",
-      "published": "Wed, 16 Dec 2026 18:58:42 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Veritas Finance shares drop nearly 11 pc in market debut trade",
-      "summary": "Veritas Finance shares made a weak market debut on Wednesday, closing below their Rs 351 issue price. The stock opened at Rs 325 and ended at Rs 313.25 on the BSE, a 10.75 per cent decline; on the NSE, it settled at Rs 312.80. BSE trading saw a low of Rs 308.50. The lender’s Rs 1,183.57-crore IPO was subscribed 1.06 times after bidding closed Friday.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms",
-      "published": "Wed, 16 Dec 2026 18:54:33 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL, BSE"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "LUPIN",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BSE",
+      "price": 4317.0,
+      "change_pct": 9.21,
+      "setup_quality_score": 75.0,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T19:59:58.051678+00:00",
+      "chain_fetched_at_utc": "2026-12-18T09:24:58.502002+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "SUNPHARMA",
+      "price": 2162.60009765625,
+      "change_pct": 4.22,
+      "setup_quality_score": 55.33,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T19:59:58.476328+00:00",
+      "chain_fetched_at_utc": "2026-12-18T09:24:58.910500+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "INFY",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "HDFCBANK",
+      "price": 881.9000244140625,
+      "change_pct": 0.5,
+      "setup_quality_score": 54.75,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-17T19:59:58.906745+00:00",
+      "chain_fetched_at_utc": "2026-12-18T09:24:59.462137+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
