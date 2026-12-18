@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-18T13:19:18.975337+00:00",
+  "generated_at_utc": "2026-12-18T14:24:10.310479+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T13:19:31.807460+00:00",
+      "chain_fetched_at_utc": "2026-12-18T14:24:18.228183+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T13:19:32.213077+00:00",
+      "chain_fetched_at_utc": "2026-12-18T14:24:18.635344+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T13:19:32.700860+00:00",
+      "chain_fetched_at_utc": "2026-12-18T14:24:19.019226+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
