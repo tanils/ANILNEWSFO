@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "night",
-  "generated_at_utc": "2026-12-18T20:11:24.407295+00:00",
+  "generated_at_utc": "2026-12-19T19:19:37.721500+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -9,7 +9,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
       "published": "Fri, 18 Dec 2026 18:21:28 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -24,32 +24,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-      "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research and assess suitability independently.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-      "published": "Wed, 16 Dec 2026 10:30:56 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "HDFCBANK, AXISBANK"
-    },
-    {
-      "headline": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits. Consumer and auto additions reflect earnings growth and expected domestic demand, while higher weights in Kotak Mahindra Bank and Axis Bank reinforce its bank preference.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
-      "published": "Wed, 16 Dec 2026 10:04:30 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "AXISBANK"
-    },
-    {
       "headline": "Rupee slips to one-week low on dollar rally, debt outflows",
       "summary": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rates by 50 basis points, while inflation remained above its 4% goal for six months. Meanwhile, reserves slipped below $700 billion and one-year forward yields eased.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
       "published": "Fri, 18 Dec 2026 16:39:55 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -59,7 +39,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
       "published": "Fri, 18 Dec 2026 07:35:46 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -69,7 +49,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
       "published": "Fri, 18 Dec 2026 07:33:18 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -79,16 +59,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms",
       "published": "Fri, 18 Dec 2026 07:30:22 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-      "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflation. November inflation was 6.17%, above the RBI’s tolerance band for a second month. Swap trading was subdued, and the five-year rate rose four basis points to 6.4350%.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-      "published": "Thu, 17 Dec 2026 11:17:44 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -96,7 +66,7 @@
     {
       "headline": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
       "summary": "Jefferies expects Indian equities to outperform emerging markets in 2027, citing earnings growth and resilient domestic demand. Its December 2027 Nifty target of 29,500 signals roughly 12% upside, with foreign investor inflows offering further support. The brokerage favors financials, telecom and power utilities, highlighting HDFC Bank, Bharti Airtel, Adani Energy and others, while maintaining a slight underweight position in materials.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
       "published": "Thu, 17 Dec 2026 09:06:10 +0530",
       "freshness": "recent",
@@ -104,12 +74,62 @@
       "symbols": "HDFCBANK"
     },
     {
-      "headline": "Stock Market Highlights: Sensex tanks 922 pts post CAS, Nifty below 25,700; bank, auto stocks among top drags",
-      "summary": "",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
-      "published": "Wed, 16 Dec 2026 07:03:07 +0530",
-      "freshness": "recent",
+      "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
+      "summary": "Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Technical indicators signal resilience but no decisive breakout. Financial services, IT and PSU banks retain relative strength, while selective stock picking and profit protection remain key strategies.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
+      "published": "Sat, 19 Dec 2026 15:17:47 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
+      "summary": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, geopolitical risks and industrial demand support a constructive long-term outlook.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
+      "published": "Sat, 19 Dec 2026 11:44:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+      "summary": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dollar index climbed toward an eighth straight weekly gain, its longest streak since July 2023. The euro and sterling slipped after central-bank decisions, while investors monitored Japanese intervention near the 160-per-dollar threshold.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+      "published": "Sat, 19 Dec 2026 09:49:31 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "European shares gain as investors digest ECB rate decision",
+      "summary": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB’s quarter-point rate hike and its signal that another increase could come next year. Banks extended their rebound for a second session, while Societe Generale and Banco BPM each rose 2.3%. Verisure climbed on takeover reports, MTU declined, and oil prices advanced this week.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
+      "published": "Sat, 19 Dec 2026 09:48:43 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "summary": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter data-centre regulations. Japan’s rate hike strengthened the yen; the dollar advanced against currencies. Treasury yields edged higher, oil prices diverged and gold declined amid policy and economic uncertainty.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "published": "Sat, 19 Dec 2026 09:43:14 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "summary": "Investors are looking to Wednesday’s inflation report for signals about Federal Reserve policy and the outlook for rates in 2027. The S&amp;P 500 advanced this week after volatile sessions, though it remains 6% below its October high. Concerns over AI infrastructure costs, unclear returns and rising financing needs persist, while a potentially 3.3% core PCE reading and thin Christmas trading could fuel further swings.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+      "published": "Sat, 19 Dec 2026 09:12:49 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -119,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
       "published": "Fri, 18 Dec 2026 19:56:55 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -129,27 +149,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
       "published": "Fri, 18 Dec 2026 11:42:28 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "ECB raises interest rates again under ‘cloud of uncertainty’",
-      "summary": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on Thursday. The move aimed to curb inflation, which reached 4% this autumn amid energy costs and conflict in the Middle East. Christine Lagarde said inflation risks remained to the upside but had become more balanced amid uncertainty. She said policymakers would not commit to a rate path, as wage demands could reinforce price pressures.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
-      "published": "Fri, 18 Dec 2026 07:06:08 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
-      "summary": "Asian shares advanced as AI optimism followed gains in US tech stocks. Nvidia rose after Lutnick defended diversion handling, while Micron fell as its revenue forecast disappointed investors. The yen held near 161.50 per dollar ahead of Friday’s expected Bank of Japan rate increase. Oil hovered near $81; Treasury yields steadied as November housing starts and permits declined. Strategists anticipated year-end equity buying ahead of options expiry and thinner trading.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
-      "published": "Fri, 18 Dec 2026 06:18:11 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BSE",
+      "price": 4317.10009765625,
+      "change_pct": 9.21,
+      "setup_quality_score": 73.5,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T20:11:49.051076+00:00",
+      "chain_fetched_at_utc": "2026-12-19T19:19:48.303910+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "SUNPHARMA",
+      "price": 2170.800048828125,
+      "change_pct": 4.62,
+      "setup_quality_score": 55.93,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T20:11:51.140323+00:00",
+      "chain_fetched_at_utc": "2026-12-19T19:19:48.831517+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "AXISBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "INDUSINDBK",
+      "price": 1015.4500122070312,
+      "change_pct": 3.02,
+      "setup_quality_score": 54.65,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-18T20:11:53.607887+00:00",
+      "chain_fetched_at_utc": "2026-12-19T19:19:49.226518+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
