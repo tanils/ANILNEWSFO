@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "night",
-  "generated_at_utc": "2026-12-19T19:19:37.721500+00:00",
+  "generated_at_utc": "2026-12-20T19:36:18.001883+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -9,16 +9,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
       "published": "Fri, 18 Dec 2026 18:21:28 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
-      "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its manager and four executives paid Rs 15 lakh over alleged approval-rule breaches in overseas AIF investment via an Indian acquisition vehicle.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
-      "published": "Thu, 17 Dec 2026 21:03:25 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -64,22 +54,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027",
-      "summary": "Jefferies expects Indian equities to outperform emerging markets in 2027, citing earnings growth and resilient domestic demand. Its December 2027 Nifty target of 29,500 signals roughly 12% upside, with foreign investor inflows offering further support. The brokerage favors financials, telecom and power utilities, highlighting HDFC Bank, Bharti Airtel, Adani Energy and others, while maintaining a slight underweight position in materials.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-hdfc-bank-to-groww-jefferies-bets-on-these-10-stocks-for-2027/slideshow/136808495.cms",
-      "published": "Thu, 17 Dec 2026 09:06:10 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "HDFCBANK"
-    },
-    {
       "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
       "summary": "Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Technical indicators signal resilience but no decisive breakout. Financial services, IT and PSU banks retain relative strength, while selective stock picking and profit protection remain key strategies.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
       "published": "Sat, 19 Dec 2026 15:17:47 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -89,7 +69,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
       "published": "Sat, 19 Dec 2026 11:44:07 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -99,7 +79,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
       "published": "Sat, 19 Dec 2026 09:49:31 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -109,7 +89,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
       "published": "Sat, 19 Dec 2026 09:48:43 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
       "published": "Sat, 19 Dec 2026 09:43:14 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -129,7 +109,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
       "published": "Sat, 19 Dec 2026 09:12:49 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -152,6 +132,26 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "ECB raises interest rates again under ‘cloud of uncertainty’",
+      "summary": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on Thursday. The move aimed to curb inflation, which reached 4% this autumn amid energy costs and conflict in the Middle East. Christine Lagarde said inflation risks remained to the upside but had become more balanced amid uncertainty. She said policymakers would not commit to a rate path, as wage demands could reinforce price pressures.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
+      "published": "Fri, 18 Dec 2026 07:06:08 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
+      "summary": "Asian shares advanced as AI optimism followed gains in US tech stocks. Nvidia rose after Lutnick defended diversion handling, while Micron fell as its revenue forecast disappointed investors. The yen held near 161.50 per dollar ahead of Friday’s expected Bank of Japan rate increase. Oil hovered near $81; Treasury yields steadied as November housing starts and permits declined. Strategists anticipated year-end equity buying ahead of options expiry and thinner trading.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
+      "published": "Fri, 18 Dec 2026 06:18:11 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-19T19:19:48.303910+00:00",
+      "chain_fetched_at_utc": "2026-12-20T19:36:28.824180+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-19T19:19:48.831517+00:00",
+      "chain_fetched_at_utc": "2026-12-20T19:36:29.215604+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-19T19:19:49.226518+00:00",
+      "chain_fetched_at_utc": "2026-12-20T19:36:29.538664+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
