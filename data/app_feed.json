@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-21T13:30:20.817664+00:00",
+  "generated_at_utc": "2026-12-21T16:08:29.620938+00:00",
   "news": [
     {
       "headline": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
@@ -124,16 +124,6 @@
       "symbols": "BEL"
     },
     {
-      "headline": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
-      "summary": "Sebi introduced a common advertising code requiring prior approval for celebrity-led promotions by regulated entities. Celebrities must clarify their appearance promotes a brand, not investment advice, recommendations, endorsements, or assurances. Advertisements require standard risk warnings, performance disclaimers, visible text and audible warnings in audiovisual promotions. The code takes effect April 8, 2027, while entities must report advertisements within three working days.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
-      "published": "Fri, 18 Dec 2026 19:56:55 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Groww among 5 stocks showing White Marubozu Pattern",
       "summary": "Five Nifty200 stocks appeared on StockEdge's White Marubozu bullish scanner on December 21, indicating strong buying momentum during the session. Sun Pharma, Cipla and Bank of India were among the stocks showing the candlestick pattern.",
       "source": "Economic Times Markets",
@@ -152,6 +142,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Gold rises as markets await US inflation data for Fed rate clues",
+      "summary": "Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall, while US futures gained 0.5 per cent. Bullion remained nearly 2 per cent lower for the week. Investors awaited Wednesday’s US PCE inflation data, as traders saw an 84 per cent chance of a January rate hike. Fed official John Williams backed tighter policy. Asian demand stayed subdued, but lower prices drew Indian buyers.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
+      "published": "Mon, 21 Dec 2026 07:31:00 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T13:30:30.513239+00:00",
+      "chain_fetched_at_utc": "2026-12-21T16:08:40.866622+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T13:30:30.904329+00:00",
+      "chain_fetched_at_utc": "2026-12-21T16:08:41.302193+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T13:30:31.322443+00:00",
+      "chain_fetched_at_utc": "2026-12-21T16:08:41.813110+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
