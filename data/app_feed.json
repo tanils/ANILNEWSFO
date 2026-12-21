@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-20T19:36:18.001883+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-21T10:23:28.220666+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -14,6 +14,56 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+      "summary": "Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
+      "published": "Mon, 21 Dec 2026 12:54:37 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "HDFCBANK"
+    },
+    {
+      "headline": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+      "summary": "Nirmal Bang remains bullish on six stocks across banking, consumer goods, electronics, metals, rental services and pharmaceuticals, citing earnings growth, strong business fundamentals and structural opportunities, with potential upside of up to 36%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+      "published": "Mon, 21 Dec 2026 12:43:40 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "HDFCBANK"
+    },
+    {
+      "headline": "India bonds tread water; oil rally keeps traders wary",
+      "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and inflation. November retail inflation rose to 6.17%, above the target band for a second month. Holiday-shortened trading limited activity; the benchmark yield hovered near 7.21%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "published": "Mon, 21 Dec 2026 12:33:23 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
+      "summary": "On 21 December, the RSI Trending Up scan flagged five Nifty500 stocks that gained over 3.5%, based on StockEdge data. Each saw its RSI cross above 50 from below, a sign of strengthening price momentum.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
+      "published": "Mon, 21 Dec 2026 09:54:42 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Fed to look beyond moderation in preferred inflation gauge",
+      "summary": "US inflation is forecast to cool in November but stay above the Federal Reserve’s target, with policymakers tracking energy costs, tariffs, demand and a surge in AI investment. In Asia, Tokyo inflation could climb as traders assess policy decisions and semiconductor figures. European markets await cues following the ECB’s rate hike and data from Britain and Spain. Chile and Colombia raised rates, while Brazil and Mexico prepare inflation reports.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
+      "published": "Mon, 21 Dec 2026 06:53:52 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Rupee slips to one-week low on dollar rally, debt outflows",
       "summary": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rates by 50 basis points, while inflation remained above its 4% goal for six months. Meanwhile, reserves slipped below $700 billion and one-year forward yields eased.",
       "source": "Economic Times Markets",
@@ -22,36 +72,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
-    },
-    {
-      "headline": "Gold poised for second weekly fall as Fed rate concerns loom",
-      "summary": "Gold fell Friday, extending weekly losses as inflation raised expectations for more Federal Reserve rate hikes. Spot prices declined as traders put the odds of a January US increase at 84% after jobless claims fell. Beth Hammack backed tightening, while claims data suggested payrolls could rebound after November’s surprise drop. The ECB raised rates, the Bank of England held steady, and platinum and palladium were set for weekly gains.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
-      "published": "Fri, 18 Dec 2026 07:35:46 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "summary": "The yen remained close to a four-month low as investors waited for the Bank of Japan’s policy announcement, with an expected rate increase drawing attention to future guidance. The dollar index extended its gains to an eighth week amid expectations of tighter Federal Reserve policy and safe-haven demand. Meanwhile, the euro and sterling fell after rate decisions, and the Australian and New Zealand dollars, bitcoin, and ether also weakened.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
-      "published": "Fri, 18 Dec 2026 07:33:18 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Bank of England holds rates, says February hike ‘possible’",
-      "summary": "Bank of England held rates at 4% after data this week reduced pressure for hikes. Governor Andrew Bailey said policymakers might raise rates in February, prompting markets to shift expectations. The bank cut its forecast for next year's peak inflation to 4%, citing fuel costs. Members debated wage and price pressures, while energy prices declined and inflation remained above target.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms",
-      "published": "Fri, 18 Dec 2026 07:30:22 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
@@ -124,32 +144,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "India bonds sink further on oil spike, supply glut",
-      "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. November inflation hit 6.17%, above the Reserve Bank of India's target band for a second month. Cash outflows widened the banking liquidity deficit; one private-bank trader expected the 10-year yield at 7.25%-7.30% near year-end, while swap rates were mixed.",
+      "headline": "Groww among 5 stocks showing White Marubozu Pattern",
+      "summary": "Five Nifty200 stocks appeared on StockEdge's White Marubozu bullish scanner on December 21, indicating strong buying momentum during the session. Sun Pharma, Cipla and Bank of India were among the stocks showing the candlestick pattern.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
-      "published": "Fri, 18 Dec 2026 11:42:28 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "ECB raises interest rates again under ‘cloud of uncertainty’",
-      "summary": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on Thursday. The move aimed to curb inflation, which reached 4% this autumn amid energy costs and conflict in the Middle East. Christine Lagarde said inflation risks remained to the upside but had become more balanced amid uncertainty. She said policymakers would not commit to a rate path, as wage demands could reinforce price pressures.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
-      "published": "Fri, 18 Dec 2026 07:06:08 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
-      "summary": "Asian shares advanced as AI optimism followed gains in US tech stocks. Nvidia rose after Lutnick defended diversion handling, while Micron fell as its revenue forecast disappointed investors. The yen held near 161.50 per dollar ahead of Friday’s expected Bank of Japan rate increase. Oil hovered near $81; Treasury yields steadied as November housing starts and permits declined. Strategists anticipated year-end equity buying ahead of options expiry and thinner trading.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
-      "published": "Fri, 18 Dec 2026 06:18:11 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
+      "published": "Mon, 21 Dec 2026 09:39:55 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BSE",
-      "price": 4317.10009765625,
-      "change_pct": 9.21,
-      "setup_quality_score": 73.5,
+      "symbol": "BEL",
+      "price": 426.1499938964844,
+      "change_pct": 1.66,
+      "setup_quality_score": 54.99,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-20T19:36:28.824180+00:00",
+      "chain_fetched_at_utc": "2026-12-21T10:23:43.296034+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "SUNPHARMA",
-      "price": 2170.800048828125,
-      "change_pct": 4.62,
-      "setup_quality_score": 55.93,
+      "symbol": "HFCL",
+      "price": 175.77000427246094,
+      "change_pct": -2.39,
+      "setup_quality_score": 53.09,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-20T19:36:29.215604+00:00",
+      "chain_fetched_at_utc": "2026-12-21T10:23:43.750704+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "INDUSINDBK",
-      "price": 1015.4500122070312,
-      "change_pct": 3.02,
-      "setup_quality_score": 54.65,
+      "symbol": "TITAN",
+      "price": 4742.0,
+      "change_pct": 1.7,
+      "setup_quality_score": 48.67,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-20T19:36:29.538664+00:00",
+      "chain_fetched_at_utc": "2026-12-21T10:23:44.289983+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
