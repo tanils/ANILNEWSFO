@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-21T10:23:28.220666+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-21T12:15:42.601721+00:00",
   "news": [
     {
       "headline": "India bonds end week flat as oil spike spooks bulls",
@@ -62,16 +62,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rupee slips to one-week low on dollar rally, debt outflows",
-      "summary": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rates by 50 basis points, while inflation remained above its 4% goal for six months. Meanwhile, reserves slipped below $700 billion and one-year forward yields eased.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
-      "published": "Fri, 18 Dec 2026 16:39:55 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     },
     {
       "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
@@ -152,6 +142,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Dollar off highs but supported as traders prepare to stand down for holidays",
+      "summary": "The dollar eased from recent highs Monday but remained supported as traders awaited inflation data and central-bank minutes. The euro and pound edged higher; the yen gained, while Australian and New Zealand dollars barely moved. Fed remarks and firm inflation bolstered the US currency. Markets watched US core PCE and Tokyo CPI; the dollar index stayed near a 21-month high, futures favored a January hike, and Treasury yields held steady.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
+      "published": "Mon, 21 Dec 2026 07:33:09 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T10:23:43.296034+00:00",
+      "chain_fetched_at_utc": "2026-12-21T12:15:52.608256+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T10:23:43.750704+00:00",
+      "chain_fetched_at_utc": "2026-12-21T12:15:52.971575+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T10:23:44.289983+00:00",
+      "chain_fetched_at_utc": "2026-12-21T12:15:53.359969+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
