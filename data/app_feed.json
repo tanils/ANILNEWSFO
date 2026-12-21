@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-21T19:23:41.648360+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-21T22:45:29.710601+00:00",
   "news": [
     {
       "headline": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
@@ -157,6 +157,22 @@
   "fno_candidates": [
     {
       "rank": 1,
+      "symbol": "BEL",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-21T22:45:40.158632+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 2,
       "symbol": "HDFCBANK",
       "price": NaN,
       "change_pct": NaN,
@@ -167,12 +183,12 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T19:23:51.588811+00:00",
+      "chain_fetched_at_utc": "2026-12-21T22:45:40.725996+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
-      "rank": 2,
+      "rank": 3,
       "symbol": "BSE",
       "price": NaN,
       "change_pct": NaN,
@@ -183,23 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T19:23:51.979446+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
-      "symbol": "HFCL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T19:23:52.380525+00:00",
+      "chain_fetched_at_utc": "2026-12-21T22:45:41.377543+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
