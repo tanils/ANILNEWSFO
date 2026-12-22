@@ -1,15 +1,55 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-21T22:45:29.710601+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-22T10:00:40.958894+00:00",
   "news": [
+    {
+      "headline": "Dollar holds ground ahead of key US inflation reading",
+      "summary": "After profit-taking, the dollar steadied near a 21-month high as investors awaited US inflation data. The euro and pound rose slightly, while the dollar index recovered after falling in the prior session. Markets still anticipated further Federal Reserve rate hikes, with November core inflation forecast at 3.4% annually. The yen weakened despite Bank of Japan tightening signals; Australian and New Zealand dollars were nearly unchanged.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+      "published": "Tue, 22 Dec 2026 07:47:04 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "India bonds find footing after supply fears trigger selloff",
+      "summary": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in additional spending before the fiscal year ends in March. Rising rates, oil prices and US yields heightened funding concerns. The 2036 benchmark yield eased to 7.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
+      "published": "Tue, 22 Dec 2026 12:05:06 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
+      "summary": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
+      "published": "Tue, 22 Dec 2026 08:58:27 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "From Pimco to BlackRock, the top emerging-market trades for 2027",
+      "summary": "Investors will turn selective as stronger dollars and US rates pressure emerging-market returns in 2027. Managers will favour dollar-denominated bonds, limiting currency losses and protecting against political and economic shocks. Other investors will target markets with attractive yields or reforms, while weighing US yields and central bank policy. Pimco will favour local rates in Brazil and Colombia, plus steep curves in South Africa and Peru.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+      "published": "Tue, 22 Dec 2026 07:46:14 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
       "summary": "Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
       "published": "Mon, 21 Dec 2026 12:54:37 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK"
     },
@@ -19,7 +59,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
       "published": "Mon, 21 Dec 2026 12:43:40 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK"
     },
@@ -29,7 +69,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
       "published": "Mon, 21 Dec 2026 12:33:23 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -39,7 +79,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
       "published": "Mon, 21 Dec 2026 09:54:42 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -49,9 +89,29 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
       "published": "Mon, 21 Dec 2026 06:53:52 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
+      "summary": "Aiming to join India’s busy IPO market, Acko has submitted draft papers for a planned early 2027 listing on the BSE and NSE. The offering would raise 12.5 billion rupees through new shares and include sales of up to 19 million shares by investors. Acko says proceeds will support insurer capital and technology-team salaries. Its motor, health and life insurance products compete with those of ICICI Lombard and Go Digit.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
+      "published": "Tue, 22 Dec 2026 08:32:52 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BSE"
+    },
+    {
+      "headline": "Bond traders look beyond holidays and expect testing January",
+      "summary": "Bond traders are watching January’s jobs and inflation data for clues about whether ten-year Treasury yields will stay near 5%. With inflation still above the Federal Reserve’s 2% goal, markets see some possibility of another rate hike after increases in September and this month. Falling technology shares have revived Treasuries’ role as a portfolio hedge, while slower growth and easing inflation could eventually push yields below 5%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Michael MacKenzie",
+      "published": "Tue, 22 Dec 2026 08:14:25 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BEL"
     },
     {
       "headline": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
@@ -64,64 +124,24 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
-      "summary": "Nifty ended the week 0.75% lower, remaining trapped in a 25,000-26,100 consolidation range. Technical indicators signal resilience but no decisive breakout. Financial services, IT and PSU banks retain relative strength, while selective stock picking and profit protection remain key strategies.",
+      "headline": "Gold hits near three-week low; US inflation data in focus",
+      "summary": "Gold prices slid to a nearly three-week low on Tuesday as traders priced in the prospect of more Federal Reserve rate hikes. Spot gold and US futures each lost 0.1%, with markets assigning an 85% chance to a January increase. Elevated Treasury yields weighed on bullion, while investors awaited Wednesday’s US PCE data for clues about inflation and future policy.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
-      "published": "Sat, 19 Dec 2026 15:17:47 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+      "published": "Tue, 22 Dec 2026 07:50:56 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
-      "summary": "Gold and silver witnessed record rallies in 2026 before sharp corrections amid a stronger dollar, rising yields and profit-booking. While near-term prospects remain cautious, central bank purchases, geopolitical risks and industrial demand support a constructive long-term outlook.",
+      "headline": "US regulators shelve plan to revamp liquidity rules",
+      "summary": "Following the 2023 collapse of Silicon Valley Bank and other lenders, the Federal Reserve said bank regulators would overhaul liquidity rules introduced after the 2007-09 financial crisis. The project advanced under Republican President Donald Trump's administration and in March a Treasury Department official said it was the \"next big-ticket item\" for regulators.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
-      "published": "Sat, 19 Dec 2026 11:44:07 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-regulators-shelve-plan-to-revamp-liquidity-rules/articleshow/136937559.cms",
+      "published": "Mon, 21 Dec 2026 23:27:40 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-      "summary": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dollar index climbed toward an eighth straight weekly gain, its longest streak since July 2023. The euro and sterling slipped after central-bank decisions, while investors monitored Japanese intervention near the 160-per-dollar threshold.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
-      "published": "Sat, 19 Dec 2026 09:49:31 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "European shares gain as investors digest ECB rate decision",
-      "summary": "European shares ended higher on Friday, supported by gains in banking, telecom and technology stocks. The STOXX 600 closed at 643.73 as investors weighed the ECB’s quarter-point rate hike and its signal that another increase could come next year. Banks extended their rebound for a second session, while Societe Generale and Banco BPM each rose 2.3%. Verisure climbed on takeover reports, MTU declined, and oil prices advanced this week.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
-      "published": "Sat, 19 Dec 2026 09:48:43 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-      "summary": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter data-centre regulations. Japan’s rate hike strengthened the yen; the dollar advanced against currencies. Treasury yields edged higher, oil prices diverged and gold declined amid policy and economic uncertainty.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
-      "published": "Sat, 19 Dec 2026 09:43:14 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-      "summary": "Investors are looking to Wednesday’s inflation report for signals about Federal Reserve policy and the outlook for rates in 2027. The S&amp;P 500 advanced this week after volatile sessions, though it remains 6% below its October high. Concerns over AI infrastructure costs, unclear returns and rising financing needs persist, while a potentially 3.3% core PCE reading and thin Christmas trading could fuel further swings.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
-      "published": "Sat, 19 Dec 2026 09:12:49 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     },
     {
       "headline": "Groww among 5 stocks showing White Marubozu Pattern",
@@ -129,27 +149,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
       "published": "Mon, 21 Dec 2026 09:39:55 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Dollar off highs but supported as traders prepare to stand down for holidays",
-      "summary": "The dollar eased from recent highs Monday but remained supported as traders awaited inflation data and central-bank minutes. The euro and pound edged higher; the yen gained, while Australian and New Zealand dollars barely moved. Fed remarks and firm inflation bolstered the US currency. Markets watched US core PCE and Tokyo CPI; the dollar index stayed near a 21-month high, futures favored a January hike, and Treasury yields held steady.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
-      "published": "Mon, 21 Dec 2026 07:33:09 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Gold rises as markets await US inflation data for Fed rate clues",
-      "summary": "Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall, while US futures gained 0.5 per cent. Bullion remained nearly 2 per cent lower for the week. Investors awaited Wednesday’s US PCE inflation data, as traders saw an 84 per cent chance of a January rate hike. Fed official John Williams backed tighter policy. Asian demand stayed subdued, but lower prices drew Indian buyers.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
-      "published": "Mon, 21 Dec 2026 07:31:00 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "TITAN",
+      "price": 4800.0,
+      "change_pct": 1.22,
+      "setup_quality_score": 48.19,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T22:45:40.158632+00:00",
+      "chain_fetched_at_utc": "2026-12-22T10:00:47.490606+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "HDFCBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "JINDALSTEL",
+      "price": 1089.5999755859375,
+      "change_pct": -0.25,
+      "setup_quality_score": 46.17,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T22:45:40.725996+00:00",
+      "chain_fetched_at_utc": "2026-12-22T10:00:47.585859+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "TATASTEEL",
+      "price": 160.1300048828125,
+      "change_pct": -0.48,
+      "setup_quality_score": 45.72,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-21T22:45:41.377543+00:00",
+      "chain_fetched_at_utc": "2026-12-22T10:00:47.689962+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
