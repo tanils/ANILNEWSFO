@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-22T12:57:39.977607+00:00",
+  "generated_at_utc": "2026-12-22T14:34:51.098435+00:00",
   "news": [
     {
       "headline": "Dollar holds ground ahead of key US inflation reading",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-22T12:57:49.982063+00:00",
+      "chain_fetched_at_utc": "2026-12-22T14:35:02.208912+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-22T12:57:50.349989+00:00",
+      "chain_fetched_at_utc": "2026-12-22T14:35:02.653702+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-22T12:57:50.754140+00:00",
+      "chain_fetched_at_utc": "2026-12-22T14:35:03.102600+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
