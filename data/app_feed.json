@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-22T14:34:51.098435+00:00",
+  "generated_at_utc": "2026-12-22T15:17:59.710310+00:00",
   "news": [
     {
       "headline": "Dollar holds ground ahead of key US inflation reading",
@@ -94,6 +94,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
+      "summary": "India's market regulator, SEBI, is investigating the resignation of SpiceJet's auditors, who said they struggled to obtain sufficient evidence. The watchdog is also reviewing the airline's accounts, financial results, and use of company funds in recent years. SpiceJet is seeking to raise 55 billion rupees, while its shares remain suspended after a failed appeal. It has extended its scheduled-flight suspension through December 31.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
+      "published": "Tue, 22 Dec 2026 20:05:20 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
       "summary": "Aiming to join India’s busy IPO market, Acko has submitted draft papers for a planned early 2027 listing on the BSE and NSE. The offering would raise 12.5 billion rupees through new shares and include sales of up to 19 million shares by investors. Acko says proceeds will support insurer capital and technology-team salaries. Its motor, health and life insurance products compete with those of ICICI Lombard and Go Digit.",
       "source": "Economic Times Markets",
@@ -142,16 +152,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Groww among 5 stocks showing White Marubozu Pattern",
-      "summary": "Five Nifty200 stocks appeared on StockEdge's White Marubozu bullish scanner on December 21, indicating strong buying momentum during the session. Sun Pharma, Cipla and Bank of India were among the stocks showing the candlestick pattern.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
-      "published": "Mon, 21 Dec 2026 09:39:55 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-22T14:35:02.208912+00:00",
+      "chain_fetched_at_utc": "2026-12-22T15:18:09.517576+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-22T14:35:02.653702+00:00",
+      "chain_fetched_at_utc": "2026-12-22T15:18:10.001614+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-22T14:35:03.102600+00:00",
+      "chain_fetched_at_utc": "2026-12-22T15:18:10.443715+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
