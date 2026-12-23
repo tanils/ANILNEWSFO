@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-23T15:12:07.282179+00:00",
+  "generated_at_utc": "2026-12-23T15:58:28.039976+00:00",
   "news": [
     {
       "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
@@ -64,16 +64,6 @@
       "symbols": "BEL"
     },
     {
-      "headline": "From Pimco to BlackRock, the top emerging-market trades for 2027",
-      "summary": "Investors will turn selective as stronger dollars and US rates pressure emerging-market returns in 2027. Managers will favour dollar-denominated bonds, limiting currency losses and protecting against political and economic shocks. Other investors will target markets with attractive yields or reforms, while weighing US yields and central bank policy. Pimco will favour local rates in Brazil and Colombia, plus steep curves in South Africa and Peru.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
-      "published": "Tue, 22 Dec 2026 07:46:14 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
       "summary": "Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.",
       "source": "Economic Times Stocks",
@@ -102,6 +92,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
+    },
+    {
+      "headline": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+      "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+      "published": "Wed, 23 Dec 2026 20:52:34 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T15:12:16.811886+00:00",
+      "chain_fetched_at_utc": "2026-12-23T15:58:39.296009+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T15:12:17.160749+00:00",
+      "chain_fetched_at_utc": "2026-12-23T15:58:39.844683+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T15:12:17.658693+00:00",
+      "chain_fetched_at_utc": "2026-12-23T15:58:40.460178+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
