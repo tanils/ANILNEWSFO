@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-23T15:58:28.039976+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-23T16:50:26.348898+00:00",
   "news": [
     {
       "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
@@ -10,16 +10,6 @@
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
       "published": "Wed, 23 Dec 2026 06:17:27 +0530",
       "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Dollar holds ground ahead of key US inflation reading",
-      "summary": "After profit-taking, the dollar steadied near a 21-month high as investors awaited US inflation data. The euro and pound rose slightly, while the dollar index recovered after falling in the prior session. Markets still anticipated further Federal Reserve rate hikes, with November core inflation forecast at 3.4% annually. The yen weakened despite Bank of Japan tightening signals; Australian and New Zealand dollars were nearly unchanged.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
-      "published": "Tue, 22 Dec 2026 07:47:04 +0530",
-      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -152,6 +142,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
+    },
+    {
+      "headline": "Bond traders look beyond holidays and expect testing January",
+      "summary": "Bond traders are watching January’s jobs and inflation data for clues about whether ten-year Treasury yields will stay near 5%. With inflation still above the Federal Reserve’s 2% goal, markets see some possibility of another rate hike after increases in September and this month. Falling technology shares have revived Treasuries’ role as a portfolio hedge, while slower growth and easing inflation could eventually push yields below 5%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Michael MacKenzie",
+      "published": "Tue, 22 Dec 2026 08:14:25 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "BEL"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T15:58:39.296009+00:00",
+      "chain_fetched_at_utc": "2026-12-23T16:50:39.188231+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T15:58:39.844683+00:00",
+      "chain_fetched_at_utc": "2026-12-23T16:50:39.621872+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T15:58:40.460178+00:00",
+      "chain_fetched_at_utc": "2026-12-23T16:50:40.077700+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
