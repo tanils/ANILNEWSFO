@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-23T14:18:04.134482+00:00",
+  "generated_at_utc": "2026-12-23T15:12:07.282179+00:00",
   "news": [
     {
       "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
@@ -139,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
       "published": "Tue, 22 Dec 2026 20:05:20 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T14:18:17.144094+00:00",
+      "chain_fetched_at_utc": "2026-12-23T15:12:16.811886+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T14:18:17.770150+00:00",
+      "chain_fetched_at_utc": "2026-12-23T15:12:17.160749+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T14:18:18.409472+00:00",
+      "chain_fetched_at_utc": "2026-12-23T15:12:17.658693+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
