@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-23T12:39:57.553374+00:00",
+  "generated_at_utc": "2026-12-23T14:18:04.134482+00:00",
   "news": [
     {
       "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
@@ -104,6 +104,16 @@
       "symbols": "BEL"
     },
     {
+      "headline": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+      "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its issue price.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+      "published": "Wed, 23 Dec 2026 17:58:09 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Tata Capital eyes dollar debt sale in 2027, bankers say",
       "summary": "Tata Capital may return to the dollar bond market next year with a $500 million sale, provided funding costs ease. It is considering shorter-duration borrowing, but elevated hedging expenses currently reduce the appeal of dollar financing. The company raised its medium-term note programme limit to $3 billion. In July, it secured $400 million through dollar bonds at a 5.332 per cent coupon, amid $22.",
       "source": "Economic Times Markets",
@@ -142,16 +152,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
-    },
-    {
-      "headline": "Bond traders look beyond holidays and expect testing January",
-      "summary": "Bond traders are watching January’s jobs and inflation data for clues about whether ten-year Treasury yields will stay near 5%. With inflation still above the Federal Reserve’s 2% goal, markets see some possibility of another rate hike after increases in September and this month. Falling technology shares have revived Treasuries’ role as a portfolio hedge, while slower growth and easing inflation could eventually push yields below 5%.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Michael MacKenzie",
-      "published": "Tue, 22 Dec 2026 08:14:25 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T12:40:08.308769+00:00",
+      "chain_fetched_at_utc": "2026-12-23T14:18:17.144094+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T12:40:08.757851+00:00",
+      "chain_fetched_at_utc": "2026-12-23T14:18:17.770150+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T12:40:09.220758+00:00",
+      "chain_fetched_at_utc": "2026-12-23T14:18:18.409472+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
