@@ -1,11 +1,11 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-24T15:53:46.049942+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-24T16:49:01.685510+00:00",
   "news": [
     {
-      "headline": "SEBI proposes wider automatic trading curbs to prevent insider trading",
-      "summary": "The Securities and Exchange Board of India (SEBI) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and fundraising plans, to strengthen the prevention of insider trading.",
+      "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
+      "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and fundraising plans, to strengthen the prevention of insider trading.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
       "published": "Thu, 24 Dec 2026 20:38:14 +0530",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T15:53:57.459459+00:00",
+      "chain_fetched_at_utc": "2026-12-24T16:49:12.617920+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T15:53:57.922786+00:00",
+      "chain_fetched_at_utc": "2026-12-24T16:49:13.031603+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T15:53:58.414493+00:00",
+      "chain_fetched_at_utc": "2026-12-24T16:49:13.521199+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
