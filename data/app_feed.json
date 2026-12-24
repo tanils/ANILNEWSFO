@@ -1,15 +1,15 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-24T11:53:35.200767+00:00",
+  "generated_at_utc": "2026-12-24T12:46:52.342629+00:00",
   "news": [
     {
-      "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
-      "summary": "Asian shares and US futures climbed after Donald Trump questioned Congress’s chip export restrictions. South Korea’s Kospi rose 1.9%, while Nasdaq futures advanced, recovering from technology losses tied to Nvidia’s downgrade and fears of Chinese retaliation. Oil gained, Treasury yields stayed above 5%, and Japan’s inflation supported further Bank of Japan rate hikes. Falling US consumer confidence left Wednesday’s spending and inflation data in focus for Fed policy clues.",
+      "headline": "India bonds post first weekly loss in three on oil spike",
+      "summary": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record cash shortages and plans for spending. November inflation hit 6.17%, above the Reserve Bank's tolerance ceiling for a second month. Officials cited seasonal liquidity strain and possible central-bank support as swaps rose.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
-      "published": "Wed, 23 Dec 2026 06:17:27 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+      "published": "Thu, 24 Dec 2026 17:55:00 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -64,6 +64,16 @@
       "symbols": "BEL"
     },
     {
+      "headline": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+      "summary": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported auctions because the securities match long-term liabilities and help finance infrastructure. A greenium returned with 30-year issuance in 2025, modestly reducing borrowing costs, while foreign investors remain absent.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
+      "published": "Thu, 24 Dec 2026 17:52:10 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "BSE"
+    },
+    {
       "headline": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
       "summary": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027. Healthcare, industrial and banking shares also supported the broader market.",
       "source": "Economic Times Markets",
@@ -89,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
       "published": "Wed, 23 Dec 2026 17:58:09 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -134,16 +144,6 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
-      "summary": "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise Rs 4,089 crore. Check issue dates, sizes and price bands.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
-      "published": "Mon, 21 Dec 2026 17:47:48 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
       "summary": "",
       "source": "Economic Times Markets",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T11:53:45.317200+00:00",
+      "chain_fetched_at_utc": "2026-12-24T12:47:01.616463+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T11:53:45.679673+00:00",
+      "chain_fetched_at_utc": "2026-12-24T12:47:01.987824+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T11:53:46.069609+00:00",
+      "chain_fetched_at_utc": "2026-12-24T12:47:02.371347+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
