@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-24T14:19:23.835031+00:00",
+  "generated_at_utc": "2026-12-24T15:06:48.151635+00:00",
   "news": [
     {
       "headline": "India bonds post first weekly loss in three on oil spike",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T14:19:37.457078+00:00",
+      "chain_fetched_at_utc": "2026-12-24T15:06:59.430215+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T14:19:37.885130+00:00",
+      "chain_fetched_at_utc": "2026-12-24T15:06:59.967090+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T14:19:38.342951+00:00",
+      "chain_fetched_at_utc": "2026-12-24T15:07:00.519984+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
