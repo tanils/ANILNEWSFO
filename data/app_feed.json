@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-23T20:54:36.805253+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-24T10:06:21.435792+00:00",
   "news": [
     {
       "headline": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
@@ -9,9 +9,29 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
       "published": "Wed, 23 Dec 2026 06:17:27 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "India bonds hemmed in by debt supply, oil-led caution",
+      "summary": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wednesday's close, up about 2.5 basis points this week. Brent crude hovered near $90, raising concerns about India's current account, currency, and inflation pressures.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+      "published": "Thu, 24 Dec 2026 10:48:37 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
+      "summary": "Emkay sees room for improvement in Indian equities, citing earnings, valuations, corporate and banking balance sheets, and foreign inflows. Its preferred stocks include HDFC Bank, Axis Bank, State Bank of India, Eternal, SBI Funds Management, Vedanta Aluminium Metal, L&amp;T, Adani Ports, Jindal Steel, Eicher Motors and Britannia Industries. Price targets reflect earnings, capacity plans, market conditions and valuations; themes include credit growth, quick commerce, infrastructure, metals and consumer expansion.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+      "published": "Thu, 24 Dec 2026 09:59:06 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "HDFCBANK, SBIN, AXISBANK, ADANIPORTS"
     },
     {
       "headline": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
@@ -19,7 +39,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
       "published": "Wed, 23 Dec 2026 10:26:50 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "ICICIBANK, AXISBANK"
     },
@@ -29,16 +49,6 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
       "published": "Wed, 23 Dec 2026 10:19:15 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India bonds find footing after supply fears trigger selloff",
-      "summary": "Indian government bonds steadied on Tuesday after fiscal concerns drove a selloff in the previous session, though investors remained wary of further borrowing. The government sought parliamentary approval for 1.1 trillion rupees in additional spending before the fiscal year ends in March. Rising rates, oil prices and US yields heightened funding concerns. The 2036 benchmark yield eased to 7.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
-      "published": "Tue, 22 Dec 2026 12:05:06 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -46,7 +56,7 @@
     {
       "headline": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
       "summary": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
       "published": "Tue, 22 Dec 2026 08:58:27 +0530",
       "freshness": "recent",
@@ -54,34 +64,14 @@
       "symbols": "BEL"
     },
     {
-      "headline": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
-      "summary": "Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
-      "published": "Mon, 21 Dec 2026 12:54:37 +0530",
-      "freshness": "recent",
+      "headline": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
+      "summary": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027. Healthcare, industrial and banking shares also supported the broader market.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+      "published": "Thu, 24 Dec 2026 02:36:28 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "HDFCBANK"
-    },
-    {
-      "headline": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
-      "summary": "Nirmal Bang remains bullish on six stocks across banking, consumer goods, electronics, metals, rental services and pharmaceuticals, citing earnings growth, strong business fundamentals and structural opportunities, with potential upside of up to 36%.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
-      "published": "Mon, 21 Dec 2026 12:43:40 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "HDFCBANK"
-    },
-    {
-      "headline": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
-      "summary": "On 21 December, the RSI Trending Up scan flagged five Nifty500 stocks that gained over 3.5%, based on StockEdge data. Each saw its RSI cross above 50 from below, a sign of strengthening price momentum.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
-      "published": "Mon, 21 Dec 2026 09:54:42 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
@@ -109,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
       "published": "Wed, 23 Dec 2026 09:52:54 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -119,7 +109,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-ground-ahead-of-us-inflation-data/articleshow/136966961.cms",
       "published": "Wed, 23 Dec 2026 07:36:43 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -134,72 +124,82 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
-      "summary": "Aiming to join India’s busy IPO market, Acko has submitted draft papers for a planned early 2027 listing on the BSE and NSE. The offering would raise 12.5 billion rupees through new shares and include sales of up to 19 million shares by investors. Acko says proceeds will support insurer capital and technology-team salaries. Its motor, health and life insurance products compete with those of ICICI Lombard and Go Digit.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
-      "published": "Tue, 22 Dec 2026 08:32:52 +0530",
+      "headline": "Jhunjhunwala-backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
+      "summary": "Akasa Air plans additional aircraft orders within two years and aims to list publicly by 2030. CEO Vinay Dube says the airline is assessing deliveries after 2032, when its current aircraft order book should be complete. It operates 47 Boeing 737 MAX aircraft, expects 50 by early 2027, and has not yet reported a profit. Akasa’s domestic share reached 6.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136967246.cms",
+      "published": "Tue, 22 Dec 2026 07:06:20 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
-      "symbols": "BSE"
+      "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Bond traders look beyond holidays and expect testing January",
-      "summary": "Bond traders are watching January’s jobs and inflation data for clues about whether ten-year Treasury yields will stay near 5%. With inflation still above the Federal Reserve’s 2% goal, markets see some possibility of another rate hike after increases in September and this month. Falling technology shares have revived Treasuries’ role as a portfolio hedge, while slower growth and easing inflation could eventually push yields below 5%.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Michael MacKenzie",
-      "published": "Tue, 22 Dec 2026 08:14:25 +0530",
+      "headline": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+      "summary": "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise Rs 4,089 crore. Check issue dates, sizes and price bands.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+      "published": "Mon, 21 Dec 2026 17:47:48 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+      "published": "Thu, 24 Dec 2026 12:34:03 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
       "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "price": 411.3999938964844,
+      "change_pct": -2.96,
+      "setup_quality_score": 47.78,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T20:54:46.132514+00:00",
+      "chain_fetched_at_utc": "2026-12-24T10:06:31.320839+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "INFY",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "TATASTEEL",
+      "price": 158.08999633789062,
+      "change_pct": -0.77,
+      "setup_quality_score": 46.16,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T20:54:46.469488+00:00",
+      "chain_fetched_at_utc": "2026-12-24T10:06:31.714743+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ICICIBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "JINDALSTEL",
+      "price": 1089.9000244140625,
+      "change_pct": -0.37,
+      "setup_quality_score": 45.55,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-23T20:54:46.846835+00:00",
+      "chain_fetched_at_utc": "2026-12-24T10:06:32.056021+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
