@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-25T12:35:35.510084+00:00",
+  "generated_at_utc": "2026-12-25T14:15:55.142169+00:00",
   "news": [
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -79,7 +79,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
       "published": "Thu, 24 Dec 2026 18:13:01 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T12:35:45.702004+00:00",
+      "chain_fetched_at_utc": "2026-12-25T14:16:05.094778+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T12:35:46.101743+00:00",
+      "chain_fetched_at_utc": "2026-12-25T14:16:05.566125+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T12:35:46.467479+00:00",
+      "chain_fetched_at_utc": "2026-12-25T14:16:05.915962+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
