@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-25T10:15:58.275328+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-25T11:45:22.217369+00:00",
   "news": [
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T10:16:08.376550+00:00",
+      "chain_fetched_at_utc": "2026-12-25T11:45:31.727539+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T10:16:08.711991+00:00",
+      "chain_fetched_at_utc": "2026-12-25T11:45:32.164612+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T10:16:09.060485+00:00",
+      "chain_fetched_at_utc": "2026-12-25T11:45:32.559923+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
