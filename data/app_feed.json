@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-25T11:45:22.217369+00:00",
+  "generated_at_utc": "2026-12-25T12:35:35.510084+00:00",
   "news": [
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -19,7 +19,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
       "published": "Thu, 24 Dec 2026 17:55:00 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -89,7 +89,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
       "published": "Thu, 24 Dec 2026 17:52:10 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BSE"
     },
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T11:45:31.727539+00:00",
+      "chain_fetched_at_utc": "2026-12-25T12:35:45.702004+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T11:45:32.164612+00:00",
+      "chain_fetched_at_utc": "2026-12-25T12:35:46.101743+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T11:45:32.559923+00:00",
+      "chain_fetched_at_utc": "2026-12-25T12:35:46.467479+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
