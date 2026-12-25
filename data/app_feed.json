@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-25T16:48:51.880176+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-25T20:53:44.506210+00:00",
   "news": [
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -139,7 +139,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
       "published": "Fri, 25 Dec 2026 00:14:27 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T16:49:07.302077+00:00",
+      "chain_fetched_at_utc": "2026-12-25T20:53:53.995965+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T16:49:07.802492+00:00",
+      "chain_fetched_at_utc": "2026-12-25T20:53:54.451839+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T16:49:08.273919+00:00",
+      "chain_fetched_at_utc": "2026-12-25T20:53:54.944440+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
