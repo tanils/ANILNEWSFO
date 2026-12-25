@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-25T14:15:55.142169+00:00",
+  "generated_at_utc": "2026-12-25T15:11:20.835813+00:00",
   "news": [
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -9,7 +9,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
       "published": "Thu, 24 Dec 2026 20:38:14 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -124,16 +124,6 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
-      "summary": "India's market regulator, SEBI, is investigating the resignation of SpiceJet's auditors, who said they struggled to obtain sufficient evidence. The watchdog is also reviewing the airline's accounts, financial results, and use of company funds in recent years. SpiceJet is seeking to raise 55 billion rupees, while its shares remain suspended after a failed appeal. It has extended its scheduled-flight suspension through December 31.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
-      "published": "Tue, 22 Dec 2026 20:05:20 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
       "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
       "source": "Economic Times Markets",
@@ -152,6 +142,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "summary": "",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+      "published": "Thu, 24 Dec 2026 12:34:03 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T14:16:05.094778+00:00",
+      "chain_fetched_at_utc": "2026-12-25T15:11:33.160584+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T14:16:05.566125+00:00",
+      "chain_fetched_at_utc": "2026-12-25T15:11:33.892369+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T14:16:05.915962+00:00",
+      "chain_fetched_at_utc": "2026-12-25T15:11:34.952702+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
