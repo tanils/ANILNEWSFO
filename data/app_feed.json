@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-24T20:52:39.879154+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2026-12-25T10:15:58.275328+00:00",
   "news": [
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
@@ -29,7 +29,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
       "published": "Thu, 24 Dec 2026 10:48:37 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -39,14 +39,14 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
       "published": "Thu, 24 Dec 2026 09:59:06 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK, SBIN, AXISBANK, ADANIPORTS"
     },
     {
       "headline": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
       "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-cap favourites include Axis Bank, Bharti Airtel, ICICI Bank, JSW Steel, L&amp;T and SBI, among others. Mid-cap selections are Aditya Birla Capital, Minda Corporation and Bharat Dynamics, spanning finance, auto components and defence.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
       "published": "Wed, 23 Dec 2026 10:26:50 +0530",
       "freshness": "recent",
@@ -54,24 +54,24 @@
       "symbols": "ICICIBANK, AXISBANK"
     },
     {
-      "headline": "India bonds boxed in; oil spike adds to caution",
-      "summary": "Indian government bonds traded in a narrow range as rising oil prices and thin year-end activity shaped sentiment. The 2036 yield eased to 7.2757% from 7.2821%, though traders warned it could climb further if crude advanced. Brent topped $93 after Middle East attacks fueled supply concerns, threatening India’s external balance, currency, inflation outlook and the Reserve Bank’s policy choices. November inflation was 6.17%, while the liquidity deficit exceeded 3.",
+      "headline": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+      "summary": "Japan’s Nikkei slipped 0.3% Friday as semiconductor shares mirrored overnight losses among US chip stocks. Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points, more than the index’s overall 161-point decline. Still, market breadth was positive: 123 components rose, 99 fell and three were unchanged. Oil prices and bond yields lent support, with Brent near $90 per barrel.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
-      "published": "Wed, 23 Dec 2026 10:19:15 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+      "published": "Fri, 25 Dec 2026 09:43:29 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
-      "summary": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
-      "published": "Tue, 22 Dec 2026 08:58:27 +0530",
-      "freshness": "recent",
+      "headline": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+      "summary": "The yuan weakened Friday as proposed US restrictions on Chinese AI chips unsettled currency markets. China’s central bank set its daily reference rate at a near four-and-a-half-year high after the currency’s strong advance Thursday. Up nearly five per cent this year on trade surpluses and exporters converting dollars, the yuan faces pressure from a stronger dollar, widening yield gaps, trade tensions and cautious central bank policy.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
+      "published": "Fri, 25 Dec 2026 09:38:27 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BEL"
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
@@ -99,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
       "published": "Thu, 24 Dec 2026 02:36:28 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -124,16 +124,6 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Tata Capital eyes dollar debt sale in 2027, bankers say",
-      "summary": "Tata Capital may return to the dollar bond market next year with a $500 million sale, provided funding costs ease. It is considering shorter-duration borrowing, but elevated hedging expenses currently reduce the appeal of dollar financing. The company raised its medium-term note programme limit to $3 billion. In July, it secured $400 million through dollar bonds at a 5.332 per cent coupon, amid $22.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
-      "published": "Wed, 23 Dec 2026 09:52:54 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
       "summary": "India's market regulator, SEBI, is investigating the resignation of SpiceJet's auditors, who said they struggled to obtain sufficient evidence. The watchdog is also reviewing the airline's accounts, financial results, and use of company funds in recent years. SpiceJet is seeking to raise 55 billion rupees, while its shares remain suspended after a failed appeal. It has extended its scheduled-flight suspension through December 31.",
       "source": "Economic Times Stocks",
@@ -144,12 +134,22 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Jhunjhunwala-backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
-      "summary": "Akasa Air plans additional aircraft orders within two years and aims to list publicly by 2030. CEO Vinay Dube says the airline is assessing deliveries after 2032, when its current aircraft order book should be complete. It operates 47 Boeing 737 MAX aircraft, expects 50 by early 2027, and has not yet reported a profit. Akasa’s domestic share reached 6.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136967246.cms",
-      "published": "Tue, 22 Dec 2026 07:06:20 +0530",
-      "freshness": "recent",
+      "headline": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+      "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+      "published": "Fri, 25 Dec 2026 09:41:15 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "summary": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh share sale and an offer for sale by existing investors. The engineering services provider plans to use fresh proceeds to repay loans and fund acquisitions.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+      "published": "Fri, 25 Dec 2026 00:14:27 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "AXISBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "TATAPOWER",
+      "price": 316.8999938964844,
+      "change_pct": -0.63,
+      "setup_quality_score": 50.45,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T20:52:51.165104+00:00",
+      "chain_fetched_at_utc": "2026-12-25T10:16:08.376550+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
       "symbol": "BEL",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "price": 412.3999938964844,
+      "change_pct": -2.72,
+      "setup_quality_score": 46.08,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T20:52:51.571120+00:00",
+      "chain_fetched_at_utc": "2026-12-25T10:16:08.711991+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ADANIPORTS",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "JINDALSTEL",
+      "price": 1086.699951171875,
+      "change_pct": -0.67,
+      "setup_quality_score": 46.0,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-24T20:52:52.011173+00:00",
+      "chain_fetched_at_utc": "2026-12-25T10:16:09.060485+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
