@@ -1,8 +1,18 @@
 {
   "app_version": 1,
   "phase": "night",
-  "generated_at_utc": "2026-12-25T20:53:44.506210+00:00",
+  "generated_at_utc": "2026-12-26T19:43:35.445145+00:00",
   "news": [
+    {
+      "headline": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "summary": "Here are the biggest laggards that have dragged the index down this year.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+      "published": "Sat, 26 Dec 2026 10:22:06 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "HDFCBANK, INFY"
+    },
     {
       "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
       "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and fundraising plans, to strengthen the prevention of insider trading.",
@@ -44,14 +54,14 @@
       "symbols": "HDFCBANK, SBIN, AXISBANK, ADANIPORTS"
     },
     {
-      "headline": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
-      "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-cap favourites include Axis Bank, Bharti Airtel, ICICI Bank, JSW Steel, L&amp;T and SBI, among others. Mid-cap selections are Aditya Birla Capital, Minda Corporation and Bharat Dynamics, spanning finance, auto components and defence.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
-      "published": "Wed, 23 Dec 2026 10:26:50 +0530",
-      "freshness": "recent",
+      "headline": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+      "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+      "published": "Sat, 26 Dec 2026 14:26:56 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "ICICIBANK, AXISBANK"
+      "symbols": "INFY"
     },
     {
       "headline": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
@@ -59,7 +69,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
       "published": "Fri, 25 Dec 2026 09:43:29 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -69,7 +79,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
       "published": "Fri, 25 Dec 2026 09:38:27 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -104,32 +114,12 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-      "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-      "published": "Wed, 23 Dec 2026 20:52:34 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-      "summary": "Ananya Birla recalled how Kotak was the first bank to lend to her when she was 18, as Svatantra Microfin made its stock market debut. The microfinance lender raised Rs 2,115 crore through its IPO and listed at a nearly 2% premium over its issue price.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-      "published": "Wed, 23 Dec 2026 17:58:09 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
       "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
       "published": "Fri, 25 Dec 2026 09:41:15 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -152,6 +142,16 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+      "summary": "Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and easing inflation supported sentiment, though traders still expected Federal Reserve rate hikes. Chip stocks rebounded, but export curbs and Chinese rare-earth controls unsettled investors. Oil hovered near $81; Nissan rose on renewed Honda merger reports.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
+      "published": "Thu, 24 Dec 2026 06:19:50 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,12 +167,28 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T20:53:53.995965+00:00",
+      "chain_fetched_at_utc": "2026-12-26T19:43:45.223508+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
+      "symbol": "INFY",
+      "price": 1083.5,
+      "change_pct": -2.03,
+      "setup_quality_score": 47.55,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-26T19:43:45.646797+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
       "symbol": "BEL",
       "price": 412.3999938964844,
       "change_pct": -2.72,
@@ -183,23 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T20:53:54.451839+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
-      "symbol": "JINDALSTEL",
-      "price": 1086.699951171875,
-      "change_pct": -0.67,
-      "setup_quality_score": 46.0,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-25T20:53:54.944440+00:00",
+      "chain_fetched_at_utc": "2026-12-26T19:43:46.068808+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
