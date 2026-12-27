@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "night",
-  "generated_at_utc": "2026-12-26T19:43:35.445145+00:00",
+  "generated_at_utc": "2026-12-27T20:04:10.735233+00:00",
   "news": [
     {
       "headline": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
@@ -9,49 +9,19 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
       "published": "Sat, 26 Dec 2026 10:22:06 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "HDFCBANK, INFY"
     },
     {
-      "headline": "Sebi proposes extending automated trading restrictions to all UPSI events",
-      "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including mergers, acquisitions, dividend announcements and fundraising plans, to strengthen the prevention of insider trading.",
+      "headline": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+      "summary": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex, AI, consumption, commodities and exports, alongside stock picks, market targets and portfolio allocation tips.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
-      "published": "Thu, 24 Dec 2026 20:38:14 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+      "published": "Sun, 27 Dec 2026 14:16:22 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India bonds post first weekly loss in three on oil spike",
-      "summary": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record cash shortages and plans for spending. November inflation hit 6.17%, above the Reserve Bank's tolerance ceiling for a second month. Officials cited seasonal liquidity strain and possible central-bank support as swaps rose.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
-      "published": "Thu, 24 Dec 2026 17:55:00 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "India bonds hemmed in by debt supply, oil-led caution",
-      "summary": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near Wednesday's close, up about 2.5 basis points this week. Brent crude hovered near $90, raising concerns about India's current account, currency, and inflation pressures.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
-      "published": "Thu, 24 Dec 2026 10:48:37 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-      "summary": "Emkay sees room for improvement in Indian equities, citing earnings, valuations, corporate and banking balance sheets, and foreign inflows. Its preferred stocks include HDFC Bank, Axis Bank, State Bank of India, Eternal, SBI Funds Management, Vedanta Aluminium Metal, L&amp;T, Adani Ports, Jindal Steel, Eicher Motors and Britannia Industries. Price targets reflect earnings, capacity plans, market conditions and valuations; themes include credit growth, quick commerce, infrastructure, metals and consumer expansion.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
-      "published": "Thu, 24 Dec 2026 09:59:06 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "HDFCBANK, SBIN, AXISBANK, ADANIPORTS"
     },
     {
       "headline": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
@@ -59,7 +29,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
       "published": "Sat, 26 Dec 2026 14:26:56 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "INFY"
     },
@@ -84,36 +54,6 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
-      "summary": "The rupee ended Friday at 92.93 per dollar, slipping 0.1% on the day and 0.7% over the week. Traders cited firm oil prices, a stronger dollar and corporate demand, including royalty and dividend payments. Holiday-thinned trading amplified modest flows. US inflation and anticipated Federal Reserve hikes supported the dollar, while one-year forward premiums dropped below 4% amid year-end balance-sheet and liquidity pressures.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
-      "published": "Thu, 24 Dec 2026 18:13:01 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
-    },
-    {
-      "headline": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-      "summary": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees. Insurer demand has supported auctions because the securities match long-term liabilities and help finance infrastructure. A greenium returned with 30-year issuance in 2025, modestly reducing borrowing costs, while foreign investors remain absent.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
-      "published": "Thu, 24 Dec 2026 17:52:10 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BSE"
-    },
-    {
-      "headline": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-      "summary": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027. Healthcare, industrial and banking shares also supported the broader market.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-      "published": "Thu, 24 Dec 2026 02:36:28 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
       "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
       "source": "Economic Times Markets",
@@ -124,55 +64,99 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Carlyle-backed Quest Global files for $1.2 billion IPO",
-      "summary": "Carlyle-backed Quest Global has filed draft papers with India's market regulator to raise up to Rs 10,766 crore through an initial public offering. The issue comprises a fresh share sale and an offer for sale by existing investors. The engineering services provider plans to use fresh proceeds to repay loans and fund acquisitions.",
+      "headline": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
+      "summary": "Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra’s lower-duty MML category pressured mass IMFL brands, it said, adding that Telangana’s payment delays highlighted working capital risks.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
-      "published": "Fri, 25 Dec 2026 00:14:27 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+      "published": "Sat, 26 Dec 2026 15:30:42 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-      "summary": "",
+      "headline": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "summary": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
-      "published": "Thu, 24 Dec 2026 12:34:03 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+      "published": "Sat, 26 Dec 2026 09:50:11 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
-      "summary": "Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and easing inflation supported sentiment, though traders still expected Federal Reserve rate hikes. Chip stocks rebounded, but export curbs and Chinese rare-earth controls unsettled investors. Oil hovered near $81; Nissan rose on renewed Honda merger reports.",
+      "headline": "EM stocks, currencies gain as US-China trade truce extended",
+      "summary": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI’s emerging-market index gained 1%, while Taiwan’s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022. Turkey’s lira slipped amid slow-growth forecasts.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
-      "published": "Thu, 24 Dec 2026 06:19:50 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+      "published": "Sat, 26 Dec 2026 08:38:11 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "summary": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&amp;P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios across bonds, health care and natural gas.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/Lu Wang",
+      "published": "Sat, 26 Dec 2026 08:29:32 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+      "summary": "India’s growth story needs a broader push. Ahead of the Union Budget, this article outlines ten ideas to unlock capital, strengthen energy security, improve the investment climate and make trade agreements more effective. From sustaining public capex and easing regulatory hurdles to boosting FTA utilisation, the proposals aim to attract investment, support innovation and strengthen India’s long-term growth potential.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
+      "published": "Fri, 25 Dec 2026 14:08:23 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
+      "summary": "India’s retail sector could grow around 10% in 2027 after expanding an estimated 7-8% in 2026, supported by demand from smaller cities, digital commerce, quick commerce and continued investment in retail infrastructure. But profitability will remain a key challenge as higher input, labour and rental costs squeeze margins, while retailers increase their use of AI and focus on affordability, operational efficiency and customer retention.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-retail-sector-is-chasing-10-growth-in-2027-but-shoppers-may-have-other-plans/articleshow/137052560.cms",
+      "published": "Fri, 25 Dec 2026 10:33:53 +0530",
+      "freshness": "recent",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "4 penny stocks plunge up to 71% in six months. Do you own any?",
+      "summary": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks with market capitalisation below Rs 1,000 crore.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+      "published": "Sun, 27 Dec 2026 09:50:35 +0530",
+      "freshness": "new",
+      "news_type": "context",
+      "symbols": "BEL, BSE"
+    },
+    {
+      "headline": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+      "summary": "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness. Analysts identify resistance at 25,750–26,000 and support around 25,000, with a break below that level risking further declines.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+      "published": "Sat, 26 Dec 2026 15:07:44 +0530",
+      "freshness": "recent",
+      "news_type": "context",
+      "symbols": "BEL"
+    },
+    {
+      "headline": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+      "published": "Sat, 26 Dec 2026 12:30:41 +0530",
+      "freshness": "recent",
+      "news_type": "context",
+      "symbols": "BSE"
     }
   ],
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "TATAPOWER",
-      "price": 316.8999938964844,
-      "change_pct": -0.63,
-      "setup_quality_score": 50.45,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-26T19:43:45.223508+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 2,
       "symbol": "INFY",
       "price": 1083.5,
       "change_pct": -2.03,
@@ -183,23 +167,39 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-26T19:43:45.646797+00:00",
+      "chain_fetched_at_utc": "2026-12-27T20:04:23.828928+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
-      "rank": 3,
-      "symbol": "BEL",
-      "price": 412.3999938964844,
-      "change_pct": -2.72,
-      "setup_quality_score": 46.08,
+      "rank": 2,
+      "symbol": "JINDALSTEL",
+      "price": 1086.699951171875,
+      "change_pct": -0.67,
+      "setup_quality_score": 46.0,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-26T19:43:46.068808+00:00",
+      "chain_fetched_at_utc": "2026-12-27T20:04:24.340026+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
+      "symbol": "TATASTEEL",
+      "price": 158.41000366210938,
+      "change_pct": -0.57,
+      "setup_quality_score": 45.86,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-27T20:04:24.879046+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
