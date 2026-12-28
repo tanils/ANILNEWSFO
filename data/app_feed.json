@@ -1,8 +1,18 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-28T13:37:53.344616+00:00",
+  "generated_at_utc": "2026-12-28T14:49:43.127364+00:00",
   "news": [
+    {
+      "headline": "India bonds hemmed in by oil risks, cash crunch",
+      "summary": "Indian government bonds barely moved Monday as high oil prices and a cash squeeze kept traders cautious. Banking-system liquidity showed a 3.53 trillion rupee deficit, while Brent crude stayed above $90 a barrel. The 2036 bond yield was 7.2736%, following a six-basis-point weekly rise in the 10-year yield. Investors awaited state borrowing and Treasury bill schedules amid supply concerns and expectations of tighter rates after the RBI’s 50-basis-point hike.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms",
+      "published": "Mon, 28 Dec 2026 18:54:44 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
     {
       "headline": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
       "summary": "The rupee fell 0.6% to 93.4950 per dollar on Monday, its biggest one-day fall since July. Risk aversion lifted the dollar after President Donald Trump said US forces struck sites in Havana. Demand from oil companies and business clients added pressure, while currencies across Asia also weakened. Forward premiums on dollar-rupee contracts fell to 3.89%, as traders linked bank swaps to the RBI.",
@@ -142,16 +152,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Euro set for worst year since 2015; yen on intervention watch",
-      "summary": "The euro edged higher Monday but still headed for its worst annual fall against the dollar since 2015. Traders expected Fed hikes, while ECB officials were seen holding rates steady in February. The dollar index remained at 106.13, and markets assigned an 85% chance to a quarter-point Fed increase in January. The yen stayed near 162 per dollar; sterling, Australian and New Zealand dollars were poised for annual losses.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
-      "published": "Mon, 28 Dec 2026 07:46:15 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T13:38:04.005136+00:00",
+      "chain_fetched_at_utc": "2026-12-28T14:49:51.820035+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T13:38:04.516726+00:00",
+      "chain_fetched_at_utc": "2026-12-28T14:49:52.179746+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T13:38:05.100341+00:00",
+      "chain_fetched_at_utc": "2026-12-28T14:49:52.562660+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
