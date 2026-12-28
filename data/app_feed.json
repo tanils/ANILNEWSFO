@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-28T14:49:43.127364+00:00",
+  "generated_at_utc": "2026-12-28T17:12:58.507941+00:00",
   "news": [
     {
       "headline": "India bonds hemmed in by oil risks, cash crunch",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T14:49:51.820035+00:00",
+      "chain_fetched_at_utc": "2026-12-28T17:13:07.048810+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T14:49:52.179746+00:00",
+      "chain_fetched_at_utc": "2026-12-28T17:13:07.407936+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T14:49:52.562660+00:00",
+      "chain_fetched_at_utc": "2026-12-28T17:13:07.797047+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
