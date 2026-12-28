@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-28T11:11:28.615623+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-28T13:37:53.344616+00:00",
   "news": [
     {
       "headline": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T11:11:38.669068+00:00",
+      "chain_fetched_at_utc": "2026-12-28T13:38:04.005136+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T11:11:39.027049+00:00",
+      "chain_fetched_at_utc": "2026-12-28T13:38:04.516726+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T11:11:39.420428+00:00",
+      "chain_fetched_at_utc": "2026-12-28T13:38:05.100341+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
