@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "final_session",
-  "generated_at_utc": "2026-12-28T20:17:08.264669+00:00",
+  "phase": "night",
+  "generated_at_utc": "2026-12-29T00:18:48.789948+00:00",
   "news": [
     {
       "headline": "India bonds hemmed in by oil risks, cash crunch",
@@ -157,7 +157,7 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "INFY",
+      "symbol": "HDFCBANK",
       "price": NaN,
       "change_pct": NaN,
       "setup_quality_score": NaN,
@@ -167,28 +167,12 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T20:17:21.506346+00:00",
+      "chain_fetched_at_utc": "2026-12-29T00:18:59.561849+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "BSE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
-      "option_chain_available": false,
-      "expiry": null,
-      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
-      "calls": [],
-      "puts": [],
-      "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T20:17:21.960594+00:00",
-      "chain_provider_timestamp": null,
-      "chain_warning": null
-    },
-    {
-      "rank": 3,
       "symbol": "BEL",
       "price": NaN,
       "change_pct": NaN,
@@ -199,7 +183,23 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-28T20:17:22.435608+00:00",
+      "chain_fetched_at_utc": "2026-12-29T00:19:00.085108+00:00",
+      "chain_provider_timestamp": null,
+      "chain_warning": null
+    },
+    {
+      "rank": 3,
+      "symbol": "ADANIPORTS",
+      "price": NaN,
+      "change_pct": NaN,
+      "setup_quality_score": NaN,
+      "option_chain_available": false,
+      "expiry": null,
+      "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
+      "calls": [],
+      "puts": [],
+      "chain_source": "unavailable",
+      "chain_fetched_at_utc": "2026-12-29T00:19:00.470762+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
