@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-29T13:56:56.172775+00:00",
+  "generated_at_utc": "2026-12-29T15:24:49.828281+00:00",
   "news": [
     {
       "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
@@ -124,6 +124,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
+      "summary": "From April 8, 2027, SEBI will require online bond platforms to warn investors that fixed debt returns are not guaranteed. Under the revised advertising rules, every ad must carry a risk warning, and return-related language cannot suggest assured payments. Promotions must disclose issuer, maturity, credit-rating, interest-rate and yield details, plus a Credit Risk-o-meter. Platforms cannot advertise holdings; website disclosures are allowed, while exchanges must implement the rules.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+      "published": "Tue, 29 Dec 2026 20:01:22 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "India bonds slide as US debt selloff compounds supply pain",
       "summary": "Indian government bonds fell on Tuesday as rising US Treasury yields pushed domestic yields higher. The 2036 benchmark yield climbed nearly three basis points to 7.3025%, its highest level since December 4. Borrowing concerns grew after lawmakers were asked to approve an additional 1.1 trillion rupees in spending. Traders also watched for heavier bill sales and upcoming government and state debt calendars, amid tight liquidity and thin trading.",
       "source": "Economic Times Markets",
@@ -142,16 +152,6 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Alphabet Stock: Why Google parent shares are under pressure",
-      "summary": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports, due from January 1, and year-end profit-booking amid geopolitical tensions added to the pressure on tech stocks.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
-      "published": "Tue, 29 Dec 2026 11:35:12 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-29T13:57:04.579446+00:00",
+      "chain_fetched_at_utc": "2026-12-29T15:25:01.499556+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-29T13:57:05.207632+00:00",
+      "chain_fetched_at_utc": "2026-12-29T15:25:02.067042+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-29T13:57:05.660344+00:00",
+      "chain_fetched_at_utc": "2026-12-29T15:25:02.621391+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
