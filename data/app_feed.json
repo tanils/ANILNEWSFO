@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-30T12:11:32.529640+00:00",
+  "generated_at_utc": "2026-12-30T13:08:34.146964+00:00",
   "news": [
     {
       "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
@@ -12,6 +12,26 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL, BSE"
+    },
+    {
+      "headline": "India's 10-year bond posts best day in a week as oil retreats",
+      "summary": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+      "published": "Wed, 30 Dec 2026 17:58:01 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
+      "summary": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+      "published": "Wed, 30 Dec 2026 17:49:09 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Softer oil, US yields buoy India bonds ahead of New Year",
@@ -132,26 +152,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-      "summary": "The rupee slipped two paise to 93.65 against the US dollar in Wednesday’s morning trade. Rising tensions in the Middle East and Cuba weighed on sentiment, though equity gains and foreign inflows cushioned losses. The dollar index climbed to 106.8 on safe-haven demand, Fed tightening expectations and higher Treasury yields. Brent crude traded at USD 88.48, while Sensex and Nifty advanced. FIIs were net buyers of Rs 4,731.02 crore Tuesday.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
-      "published": "Wed, 30 Dec 2026 14:26:10 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-      "summary": "South Korea’s Fair Trade Commission blocked Naver Financial’s planned acquisition of Dunamu, operator of Upbit, citing competition risks. Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms’ combined influence in crypto, payments, and search. Officials also warned of possible control over won-based stablecoin services. Both companies said they would review the veto and consider ways to limit its business impact.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
-      "published": "Wed, 30 Dec 2026 14:20:53 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T12:11:43.802983+00:00",
+      "chain_fetched_at_utc": "2026-12-30T13:08:46.161045+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T12:11:44.196859+00:00",
+      "chain_fetched_at_utc": "2026-12-30T13:08:46.669014+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T12:11:44.586557+00:00",
+      "chain_fetched_at_utc": "2026-12-30T13:08:47.111236+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
