@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-30T14:41:22.961734+00:00",
+  "generated_at_utc": "2026-12-30T15:34:08.221715+00:00",
   "news": [
     {
       "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T14:41:34.786305+00:00",
+      "chain_fetched_at_utc": "2026-12-30T15:34:21.321415+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T14:41:35.366496+00:00",
+      "chain_fetched_at_utc": "2026-12-30T15:34:21.768189+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T14:41:35.842785+00:00",
+      "chain_fetched_at_utc": "2026-12-30T15:34:22.242293+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
