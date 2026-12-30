@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "pre_market",
-  "generated_at_utc": "2026-12-30T10:33:31.908125+00:00",
+  "phase": "live_scan",
+  "generated_at_utc": "2026-12-30T12:11:32.529640+00:00",
   "news": [
     {
       "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
@@ -27,16 +27,6 @@
       "headline": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags",
       "summary": "",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
-      "published": "Wed, 30 Dec 2026 07:03:58 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "ICICIBANK, BEL"
-    },
-    {
-      "headline": "Stock Market Live Updates | Closing Bell: Sensex ends volatile trade 311 pts lower; Nifty below 25,150; HDFC, ICICI Bank top drags",
-      "summary": "",
-      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
       "published": "Wed, 30 Dec 2026 07:03:58 +0530",
       "freshness": "new",
@@ -152,6 +142,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+      "summary": "South Korea’s Fair Trade Commission blocked Naver Financial’s planned acquisition of Dunamu, operator of Upbit, citing competition risks. Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms’ combined influence in crypto, payments, and search. Officials also warned of possible control over won-based stablecoin services. Both companies said they would review the veto and consider ways to limit its business impact.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+      "published": "Wed, 30 Dec 2026 14:20:53 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T10:33:39.816227+00:00",
+      "chain_fetched_at_utc": "2026-12-30T12:11:43.802983+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T10:33:40.183893+00:00",
+      "chain_fetched_at_utc": "2026-12-30T12:11:44.196859+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-30T10:33:40.517447+00:00",
+      "chain_fetched_at_utc": "2026-12-30T12:11:44.586557+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
