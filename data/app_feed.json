@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-31T14:52:58.720307+00:00",
+  "generated_at_utc": "2026-12-31T15:44:38.862848+00:00",
   "news": [
     {
       "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
@@ -84,6 +84,16 @@
       "symbols": "MARKET/SECTOR"
     },
     {
+      "headline": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
+      "summary": "Sebi has overhauled IPO rules, halving the minimum SME IPO application size to Rs 1 lakh from Rs 2 lakh and introducing market capitalisation-based listing criteria. The revised framework also tightens profitability norms, increases the minimum number of allottees and makes monitoring of IPO proceeds mandatory, subject to specified exemptions.",
+      "source": "Economic Times Stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+      "published": "Thu, 31 Dec 2026 17:31:07 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "India bonds buckle on last day of worst year in four",
       "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy. Traders are split on a 2027 rate increase, while state borrowing, Treasury bills and liquidity remain key market drivers.",
       "source": "Economic Times Markets",
@@ -134,21 +144,11 @@
       "symbols": "BSE"
     },
     {
-      "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-      "summary": "Indian bonds posted their worst performance in four years in 2026, as yields climbed amid higher oil prices, rising US yields and inflation. Oil surged 47% on fears of conflict involving Iran, and the RBI raised rates by 75 basis points in the final quarter after inflation exceeded its tolerance threshold. Analysts predict another hike in 2027, with ten-year yields at 7% to 7.5%, while investors favour quality bonds.",
+      "headline": "Dollar may wrong-foot bears again in 2027, say investors",
+      "summary": "The dollar's 2026 rise caught investors off guard, as expectations of higher interest rates helped deliver annual gains. Analysts point to rate outlooks, economic growth, and overseas buying of US stocks and bonds as key supports. After two rate hikes, Federal Reserve officials signaled more increases in 2027. Still, forecasts of cheaper oil and European debt relief suggest weakness ahead, though the timing of any reversal remains unclear.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
-      "published": "Thu, 31 Dec 2026 18:38:02 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
-      "summary": "Smallcap mutual funds topped equity category returns in 2026, averaging 11.4%. TRUSTMF Small Cap Fund led the pack with 30.8% gains, followed by Samco and Bank of India.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
-      "published": "Thu, 31 Dec 2026 18:28:34 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+      "published": "Thu, 31 Dec 2026 20:37:10 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T14:53:07.689555+00:00",
+      "chain_fetched_at_utc": "2026-12-31T15:44:49.629588+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T14:53:08.060364+00:00",
+      "chain_fetched_at_utc": "2026-12-31T15:44:50.093035+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T14:53:08.419996+00:00",
+      "chain_fetched_at_utc": "2026-12-31T15:44:50.678521+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
