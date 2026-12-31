@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "live_scan",
-  "generated_at_utc": "2026-12-31T16:42:15.295720+00:00",
+  "phase": "final_session",
+  "generated_at_utc": "2026-12-31T17:28:52.534181+00:00",
   "news": [
     {
       "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T16:42:25.368376+00:00",
+      "chain_fetched_at_utc": "2026-12-31T17:29:04.948016+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T16:42:25.705668+00:00",
+      "chain_fetched_at_utc": "2026-12-31T17:29:05.454864+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T16:42:26.058091+00:00",
+      "chain_fetched_at_utc": "2026-12-31T17:29:05.890638+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
