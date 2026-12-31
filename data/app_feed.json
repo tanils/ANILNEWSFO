@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-31T15:44:38.862848+00:00",
+  "generated_at_utc": "2026-12-31T16:42:15.295720+00:00",
   "news": [
     {
       "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
@@ -74,19 +74,9 @@
       "symbols": "ICICIBANK, BEL"
     },
     {
-      "headline": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
-      "summary": "Sebi notified SME IPO rules, lowering the minimum application to Rs 1 lakh from Rs 2 lakh. Investors must apply for four lots, each worth at least Rs 25,000. Issuers need average annual operating profit of Rs 3 crore over three years or a QIB-based alternative. Market-cap eligibility, migration, underwriting and minimum subscription rules change; general-purpose funds and offer-for-sale portions remain capped. Amendments take effect 30 days after Gazette publication.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
-      "published": "Thu, 31 Dec 2026 17:31:07 +0530",
-      "freshness": "new",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
       "summary": "Sebi has overhauled IPO rules, halving the minimum SME IPO application size to Rs 1 lakh from Rs 2 lakh and introducing market capitalisation-based listing criteria. The revised framework also tightens profitability norms, increases the minimum number of allottees and makes monitoring of IPO proceeds mandatory, subject to specified exemptions.",
-      "source": "Economic Times Stocks",
+      "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
       "published": "Thu, 31 Dec 2026 17:31:07 +0530",
       "freshness": "new",
@@ -152,6 +142,16 @@
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "summary": "Indian bonds posted their worst performance in four years in 2026, as yields climbed amid higher oil prices, rising US yields and inflation. Oil surged 47% on fears of conflict involving Iran, and the RBI raised rates by 75 basis points in the final quarter after inflation exceeded its tolerance threshold. Analysts predict another hike in 2027, with ten-year yields at 7% to 7.5%, while investors favour quality bonds.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+      "published": "Thu, 31 Dec 2026 18:38:02 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     }
   ],
   "fno_candidates": [
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T15:44:49.629588+00:00",
+      "chain_fetched_at_utc": "2026-12-31T16:42:25.368376+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T15:44:50.093035+00:00",
+      "chain_fetched_at_utc": "2026-12-31T16:42:25.705668+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T15:44:50.678521+00:00",
+      "chain_fetched_at_utc": "2026-12-31T16:42:26.058091+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
