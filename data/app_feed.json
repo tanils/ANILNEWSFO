@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2026-12-31T12:39:58.912036+00:00",
+  "generated_at_utc": "2026-12-31T13:28:10.679671+00:00",
   "news": [
     {
       "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
@@ -66,7 +66,7 @@
     {
       "headline": "Stock Market Highlights: Sensex tumbles 636 pts; Nifty below 25,100; HDFC, ICICI Bank top drags",
       "summary": "",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
       "published": "Wed, 30 Dec 2026 07:03:58 +0530",
       "freshness": "recent",
@@ -134,22 +134,22 @@
       "symbols": "BSE"
     },
     {
-      "headline": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
-      "summary": "NTPC Green Energy plans to raise around 30 billion rupees through a 10-year bond sale in January, its second debt issuance this financial year, two merchant bankers said. The renewable energy subsidiary has secured commitments from long-only investors but has not commented publicly. Its notes carry AAA ratings from Crisil and India Ratings, supported by its parentage and long-term power purchase agreements.",
+      "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+      "summary": "Indian bonds posted their worst performance in four years in 2026, as yields climbed amid higher oil prices, rising US yields and inflation. Oil surged 47% on fears of conflict involving Iran, and the RBI raised rates by 75 basis points in the final quarter after inflation exceeded its tolerance threshold. Analysts predict another hike in 2027, with ten-year yields at 7% to 7.5%, while investors favour quality bonds.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
-      "published": "Thu, 31 Dec 2026 09:28:29 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+      "published": "Thu, 31 Dec 2026 18:38:02 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-      "summary": "The rupee weakened Wednesday as a stronger dollar and state-run oil firms’ purchases added pressure. The RBI let refiners source most dollars in markets, reducing direct reserve sales but leaving recovery more exposed to demand. Despite a 2% quarterly gain, the currency remained on track for an annual loss near 4%. The dollar reached a 22-month high, while markets saw an 80% chance of a January Fed hike.",
+      "headline": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
+      "summary": "Smallcap mutual funds topped equity category returns in 2026, averaging 11.4%. TRUSTMF Small Cap Fund led the pack with 30.8% gains, followed by Samco and Bank of India.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
-      "published": "Wed, 30 Dec 2026 15:56:48 +0530",
-      "freshness": "recent",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
+      "published": "Thu, 31 Dec 2026 18:28:34 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     }
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T12:40:10.426224+00:00",
+      "chain_fetched_at_utc": "2026-12-31T13:28:22.062237+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T12:40:10.825739+00:00",
+      "chain_fetched_at_utc": "2026-12-31T13:28:22.516975+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T12:40:11.269977+00:00",
+      "chain_fetched_at_utc": "2026-12-31T13:28:23.007893+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
