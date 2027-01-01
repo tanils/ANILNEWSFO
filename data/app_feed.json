@@ -1,7 +1,7 @@
 {
   "app_version": 1,
   "phase": "live_scan",
-  "generated_at_utc": "2027-01-01T15:20:38.991682+00:00",
+  "generated_at_utc": "2027-01-01T16:04:06.963392+00:00",
   "news": [
     {
       "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
@@ -54,6 +54,16 @@
       "symbols": "ICICIBANK, BEL"
     },
     {
+      "headline": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+      "summary": "Sebi approved IPO plans for Royal Chain and Shreejikrupa Project, together seeking Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh capital and Rs 150 crore through an offer for sale, using proceeds to repay debt. Shreejikrupa plans to fund equipment, working capital and infrastructure needs. Royal Chain makes gold jewellery. Shreejikrupa reported FY26 revenue of Rs 1,385.68 crore and profit of Rs 79.34 crore.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+      "published": "Fri, 01 Jan 2027 20:44:25 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
       "headline": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
       "summary": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yielding 10-11%.",
       "source": "Economic Times Markets",
@@ -102,16 +112,6 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-      "summary": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this year, the currency has rebounded from record lows. Dealers expect RBI support below 94 per dollar, while higher Brent and year-end balance-sheet limits shape market activity.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
-      "published": "Thu, 31 Dec 2026 08:40:08 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "BEL"
     },
     {
       "headline": "Investors seek new winners on D-Street as blue-chip bets unravel",
@@ -167,7 +167,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2027-01-01T15:20:48.751162+00:00",
+      "chain_fetched_at_utc": "2027-01-01T16:04:20.127879+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -183,7 +183,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2027-01-01T15:20:49.160471+00:00",
+      "chain_fetched_at_utc": "2027-01-01T16:04:20.705603+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
@@ -199,7 +199,7 @@
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2027-01-01T15:20:49.616914+00:00",
+      "chain_fetched_at_utc": "2027-01-01T16:04:21.138434+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
