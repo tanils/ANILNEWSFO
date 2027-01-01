@@ -1,7 +1,7 @@
 {
   "app_version": 1,
-  "phase": "night",
-  "generated_at_utc": "2026-12-31T21:33:11.438634+00:00",
+  "phase": "pre_market",
+  "generated_at_utc": "2027-01-01T10:54:40.150212+00:00",
   "news": [
     {
       "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
@@ -14,14 +14,14 @@
       "symbols": "AXISBANK"
     },
     {
-      "headline": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-      "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting gains of 21% and 18%, respectively, from Monday's closes.",
-      "source": "Economic Times Stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
-      "published": "Tue, 29 Dec 2026 12:15:11 +0530",
-      "freshness": "recent",
+      "headline": "Oil, US yield surge to weigh on India bonds at 2027 start",
+      "summary": "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment. The benchmark 2036 yield ended Thursday at 7.304%, up roughly 71 basis points in 2026. Inflation, costly energy and Reserve Bank rate hikes drove the rise, while upcoming state borrowing and Treasury bill plans could tighten liquidity and lift swap rates.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms",
+      "published": "Fri, 01 Jan 2027 09:01:59 +0530",
+      "freshness": "new",
       "news_type": "catalyst",
-      "symbols": "BEL, BSE"
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Rupee falls for ninth year as oil, outflows test RBI defences",
@@ -34,31 +34,11 @@
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "India's 10-year bond posts best day in a week as oil retreats",
-      "summary": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-      "published": "Wed, 30 Dec 2026 17:58:01 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
       "summary": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
       "published": "Wed, 30 Dec 2026 17:49:09 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
-      "headline": "Softer oil, US yields buoy India bonds ahead of New Year",
-      "summary": "Indian government bonds advanced on Wednesday as lower crude prices and falling US Treasury yields lifted year-end sentiment. The benchmark yield dropped 2.5 basis points to 7.2782 per cent in morning trade, retreating from a three-week high. However, government spending approval raised borrowing concerns, while traders anticipated Rs 320 billion in weekly Treasury bill supply as the RBI held a 14-day repo auction amid a liquidity deficit.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
-      "published": "Wed, 30 Dec 2026 14:30:08 +0530",
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -72,6 +52,36 @@
       "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "ICICIBANK, BEL"
+    },
+    {
+      "headline": "Beyond Rate Cuts: What will shape India's fixed income markets in 2027?",
+      "summary": "IndiaBonds co-founder Vishal Goenka expects at least 50 bps more RBI tightening, taking the repo rate to 6.5% or higher before a prolonged pause. He prefers 5-7 year government securities and select two-to-three-year corporate bonds yielding 10-11%.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
+      "published": "Fri, 01 Jan 2027 11:43:51 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+      "summary": "With rising oil prices and capital flight clouding sentiment, the rupee finished Thursday at 93.46 per dollar and is expected to open Friday around 93.55–93.60. Dealers anticipate official dollar sales if it approaches 94. The currency shed about four per cent in 2026 as Iran discussions and Houthi strikes lifted oil, while state-bank sales and currency swaps helped ease liquidity and forward-premium pressures.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms",
+      "published": "Fri, 01 Jan 2027 09:02:38 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
+    },
+    {
+      "headline": "SpiceJet delays overdue June-quarter results amid funding crisis",
+      "summary": "SpiceJet has pushed its June-quarter results to January 30 while auditor SRGA reviews the statements; September-quarter earnings are due after that review. The delay follows an extension through December 31. Kalyaniwalla &amp; Mistry LLP resigned on December 5, citing missing evidence and doubts about the airline’s future. SpiceJet seeks 55 billion rupees from investors, amid 55.46 billion rupees in June dues, suspended flights, unpaid salaries, lessor claims and mounting losses.",
+      "source": "Economic Times Markets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms",
+      "published": "Fri, 01 Jan 2027 07:22:32 +0530",
+      "freshness": "new",
+      "news_type": "catalyst",
+      "symbols": "MARKET/SECTOR"
     },
     {
       "headline": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
@@ -89,7 +99,7 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
       "published": "Thu, 31 Dec 2026 11:14:38 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
@@ -99,24 +109,14 @@
       "source": "Economic Times Markets",
       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
       "published": "Thu, 31 Dec 2026 08:40:08 +0530",
-      "freshness": "new",
+      "freshness": "recent",
       "news_type": "catalyst",
       "symbols": "BEL"
     },
     {
-      "headline": "China issues $6 billion in special bonds for goods trade-in funds",
-      "summary": "China has issued 40 billion yuan in bonds for 2027 to support consumer-goods replacement, equipment upgrades and public projects. The plan includes initial funding for the trade-in programme and upgrade initiatives, with about 49 billion yuan set aside for roughly 2,500 elevator and public-service projects. Investment will also refurbish residential elevators and improve services in transport, education and healthcare.",
-      "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
-      "published": "Wed, 30 Dec 2026 14:25:23 +0530",
-      "freshness": "recent",
-      "news_type": "catalyst",
-      "symbols": "MARKET/SECTOR"
-    },
-    {
       "headline": "Investors seek new winners on D-Street as blue-chip bets unravel",
       "summary": "Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance Industries struggled. Investors will watch earnings recovery, foreign inflows, government spending and AI opportunities to determine market leadership in 2027.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
       "published": "Wed, 30 Dec 2026 10:28:44 +0530",
       "freshness": "recent",
@@ -126,7 +126,7 @@
     {
       "headline": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
       "summary": "​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover, broadening potential earnings drivers. It maintained buy ratings on NSE, BSE, Groww and Angel One, setting targets of Rs 3,000, Rs 5,100, Rs 280 and Rs 460, respectively, while raising FY27 and FY28 estimates for select companies.",
-      "source": "Economic Times Markets",
+      "source": "Economic Times Stocks",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
       "published": "Wed, 30 Dec 2026 09:08:48 +0530",
       "freshness": "recent",
@@ -134,21 +134,21 @@
       "symbols": "BSE"
     },
     {
-      "headline": "Dollar may wrong-foot bears again in 2027, say investors",
-      "summary": "The dollar's 2026 rise caught investors off guard, as expectations of higher interest rates helped deliver annual gains. Analysts point to rate outlooks, economic growth, and overseas buying of US stocks and bonds as key supports. After two rate hikes, Federal Reserve officials signaled more increases in 2027. Still, forecasts of cheaper oil and European debt relief suggest weakness ahead, though the timing of any reversal remains unclear.",
+      "headline": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
+      "summary": "US earnings rose an estimated 34% in 2026, yet the S&amp;P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-year yield, tariffs and the LRS rules are the main risks. The piece suggests spreading exposure across sectors, countries and currencies.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
-      "published": "Thu, 31 Dec 2026 20:37:10 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+      "published": "Fri, 01 Jan 2027 11:05:39 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
     },
     {
-      "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-      "summary": "Indian bonds posted their worst performance in four years in 2026, as yields climbed amid higher oil prices, rising US yields and inflation. Oil surged 47% on fears of conflict involving Iran, and the RBI raised rates by 75 basis points in the final quarter after inflation exceeded its tolerance threshold. Analysts predict another hike in 2027, with ten-year yields at 7% to 7.5%, while investors favour quality bonds.",
+      "headline": "India bonds extend losses into 2027, track US Treasury yields, debt auction",
+      "summary": "Indian government bonds fell in 2027 as US Treasury yields climbed and oil prices rose, weakening sentiment. The 2036 bond yield reached 7.3376%, while New Delhi planned an auction of 360 billion rupees later that day. A trader said volumes would remain thin and the auction could proceed, as yields stood at levels considered decent. US Treasury yields ended 2026 at 5.",
       "source": "Economic Times Markets",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
-      "published": "Thu, 31 Dec 2026 18:38:02 +0530",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+      "published": "Fri, 01 Jan 2027 10:09:46 +0530",
       "freshness": "new",
       "news_type": "catalyst",
       "symbols": "MARKET/SECTOR"
@@ -157,49 +157,49 @@
   "fno_candidates": [
     {
       "rank": 1,
-      "symbol": "HEROMOTOCO",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "BSE",
+      "price": 4170.0,
+      "change_pct": 0.48,
+      "setup_quality_score": 51.72,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T21:33:26.181667+00:00",
+      "chain_fetched_at_utc": "2027-01-01T10:54:52.239249+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 2,
-      "symbol": "RELIANCE",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "HEROMOTOCO",
+      "price": 5260.0,
+      "change_pct": -1.31,
+      "setup_quality_score": 51.7,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T21:33:26.660002+00:00",
+      "chain_fetched_at_utc": "2027-01-01T10:54:52.659158+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     },
     {
       "rank": 3,
-      "symbol": "ICICIBANK",
-      "price": NaN,
-      "change_pct": NaN,
-      "setup_quality_score": NaN,
+      "symbol": "AXISBANK",
+      "price": 1423.199951171875,
+      "change_pct": 1.53,
+      "setup_quality_score": 48.3,
       "option_chain_available": false,
       "expiry": null,
       "option_summary": "Expiry: None | PCR OI: n/a | Call OI: n/a | Put OI: n/a | Highest Call OI: n/a | Highest Put OI: n/a",
       "calls": [],
       "puts": [],
       "chain_source": "unavailable",
-      "chain_fetched_at_utc": "2026-12-31T21:33:27.101253+00:00",
+      "chain_fetched_at_utc": "2027-01-01T10:54:53.077435+00:00",
       "chain_provider_timestamp": null,
       "chain_warning": null
     }
